@@ -1218,7 +1218,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "SRO",
-    "自主机器人 SRO"
+    "知能机械有机体 SRO"
   ],
   [
     "Kalo",

@@ -221,11 +221,11 @@
     },
     "6S8la9YRD0bjLHdM": {
       "name": "机体 Frame",
-      "description": "<p>没有两个自主机器人完全相同。选择你的体型：小型、中型或大型。小型自主机器人获得敏捷属性提升，大型自主机器人获得力量属性提升，中型自主机器人可选择获得敏捷或力量属性提升。一经选择，便不能更改。</p>"
+      "description": "<p>不存在两个完全一样的SRO。选择你的体型：小型、中型或大型。小型SRO获得敏捷属性提升，大型SRO获得力量属性提升，中型SRO则可以在敏捷或力量属性提升中选择其一。一旦做出选择，该选项就无法更改了。</p>"
     },
     "9VUP63tlnSxhS7CB": {
-      "name": "治疗回路 Healing Circuits",
-      "description": "<p>你的机器人机体中装有强大却尚未被充分理解的治疗回路，其中容纳着你的灵魂与生命能量。治疗回路像某些类人生物的血液一样流遍你的身体。因此，你是活物。你不具有构装体通常的免疫能力，会受到以活物为目标的效果影响，能通过休息自然治疗，也能通过命能正常恢复生命值。你可以通过@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}和修理恢复生命值。生命值降至0时，你不会被摧毁，而是陷入@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}并开始濒死。</p>"
+      "name": "愈合电路 Healing Circuits",
+      "description": "<p>你的机械机体内含强大但难以理解的愈合电路，这其中包含着你的灵魂与生命能量。你的愈合电路在体内流通，就好像部分类人生物的血液一般。因此你是活物。你不具有常规的构装体免疫，可以被以活物为目标的效果影响，通过休息得到自然恢复，并且能够正常通过命能能量恢复生命值。你能通过@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]和修理恢复生命值。当你的生命值降低至0点时，不会被摧毁。取而代之的是，你会被击败并@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]，并在生命值降低至0点时陷入濒死。</p>"
     },
     "BLGfR2qmVYSy1NLt": {
       "name": "缺刻耳 Notched Ears",
@@ -272,8 +272,8 @@
       "description": "<p>你可以暂时将实体物品转化为数字数据，储存在核心内。你可以交互，从核心的虚拟存储器中取用、存入或移出物品。核心至多储存10负载物品，不会增加核心的负载。物品存于核心时，除已注能物品与殖装的恒定效果外，不提供任何益处。</p>"
     },
     "WFqV4kP1Kw7Uy8BQ": {
-      "name": "机器人身躯 Robotic Body",
-      "description": "<p>作为构装体，你的生理需求与有机生物不同。你无需进食、饮水、呼吸或睡眠，但每天仍需一段休息时间。在此期间，你进入待机模式2小时。这类似睡眠，但你仍能察觉周围环境，且不因@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}而承受减值。</p>"
+      "name": "机械身躯 Robotic Body",
+      "description": "<p>作为构装体，你的生理需求和有机生物不同。你不需要进食、饮水、呼吸或睡眠。你仍旧需要每日周期性地休息。在这段休息时间中，你会进入2小时的待机模式，这类似于睡觉，不过你能意识到周遭环境，而且不会由于@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]而遭到惩罚。</p>"
     },
     "ZsvWlWr1FrZzlsdF": {
       "name": "植物营养（莱西） Plant Nourishment (Leshy)",

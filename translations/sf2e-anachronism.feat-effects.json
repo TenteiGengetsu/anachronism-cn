@@ -824,6 +824,50 @@
     "yNCAi4KGVSur8i26": {
       "name": "效果：老练领袖 Effect: Practiced Leader",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.jLcgJnDgWMkD2HF3]赋予</p>\n<p>你从@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{跟随专家}获得的环境加值增加1。</p>"
+    },
+    "71OPOpHcFFl7pTt4": {
+      "name": "效果: 超频护甲 Effect: Overclock Armor",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.KrIiXedjHfKTDUIS]赋予</p>\n<p>你在AC上获得+2状态加值，并获得等于你等级一半的临时生命值，向上取整。</p>"
+    },
+    "73fhZn7GghPif7eJ": {
+      "name": "效果: 超频提升（科技仆从） Effect: Overclock Boost (Tech Minion)",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.YAK0MtCcXeDuGmGw]赋予</p>\n<p>若你是科技仆从，你的攻击掷骰和AC获得+1物品加值。施加此效果的生物达到10级时，该加值提高至+2，达到15级时提高至+3。</p>"
+    },
+    "9Q4SPXlivshInnUN": {
+      "name": "效果: 纳米骑士形态（电击弱点） Effect: Naknight Form (Electricity Weakness)",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.JlbYIWIRm3KSz07U]赋予</p>\n<p>若你正受金或水<em>元素形态</em>的效果影响，你获得电击弱点10。</p>"
+    },
+    "IZjP3Gwd8SmJiGH6": {
+      "name": "效果: 超频装备 Effect: Overclock Gear",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.YAK0MtCcXeDuGmGw]赋予</p>\n<p>你就获得你编程语言的超频增益，并可以使用其独特的超频脉冲动作。</p>"
+    },
+    "Lb9PWI8S69OkXMaB": {
+      "name": "效果: 复原协议 Effect: Restoration Protocol",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.ROptw8TAQLBxOsP2]赋予</p>\n<p>你获得等同于施加此效果的生物等级的临时生命值。</p>"
+    },
+    "VuukEElqLYTju6RA": {
+      "name": "效果: 超频提升（降低掩蔽） Effect: Overclock Boost (Reduce Cover)",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.YAK0MtCcXeDuGmGw]通过临时效果赋予</p>\n<p>你从掩蔽获得的环境加值降低。</p>"
+    },
+    "bOS1wS9snUG7Qug6": {
+      "name": "效果: 修复阵列 Effect: Repair Array",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.w3yI7Iipbx67HXoK]赋予</p>\n<p>你获得@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.fJSNOw4zHGbIm4bZ]，数值等于施加此效果的生物等级的一半。</p>"
+    },
+    "e6Z1CbTHMfhZRlCx": {
+      "name": "效果: 超频机器人 Effect: Overclock Bot",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.XoyXIwWhsdlcr6Pu]赋予</p>\n<p>若你是科技仆从，你获得临时生命值，数值等于施加此效果的生物等级的一半，向上取整。</p>"
+    },
+    "nWTTqdpkA3GHbJE9": {
+      "name": "效果: 变形阵列 Effect: Alteration Array",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.tSyGA5F9nuPP1nnN]赋予</p>\n<p>你获得一种纳米体无武装攻击。</p>"
+    },
+    "vub9mkdFUAy1FXwS": {
+      "name": "效果: 铁流体防御 Effect: Ferrofluid Defense",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.sSNCFGpdOgP5PMQj]赋予</p>\n<p>你获得等于你等级的临时生命值。</p>"
+    },
+    "w8GL7J6aZ60bHIsh": {
+      "name": "效果: 超频武器 Effect: Overclock Weapon",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.TgBnkipg673oarl5]赋予</p>\n<p>你在攻击掷骰上获得+1状态加值，以及在伤害在获得等于你等级一半的状态加值，向上取整。</p>"
     }
   }
 }

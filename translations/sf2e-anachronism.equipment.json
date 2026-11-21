@@ -63,7 +63,7 @@
       "description": "<p>太阳镜让任何人都显得更酷。</p>"
     },
     "0fCtNDWpCpuR0AtI": {
-      "name": "精英型内爆手雷 Implosion grenade (Elite)",
+      "name": "精英型内爆手雷 Implosion Grenade (Elite)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d6[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成10d8点钝击伤害，范围为 @Template[type:burst|distance:15] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "0fZ9jBVvpljgAZC8": {
@@ -139,7 +139,7 @@
       "description": "<p><strong>强化模块</strong> 1</p><hr /><p>脊椎棘（vertebralis thorn）是在尸骸舰队（Corpse Fleet）军械库中锻造的武器，以阵亡敌人的脊柱改造而成，并装有特制光缆。尸骸舰队军官偏爱此武器，主要因为他们在第一次取得重大征服胜利后会获赠一把礼仪版本，通常以其亲手杀死的生物的脊柱制成。</p>"
     },
     "1xAS2zLz58kRSMSS": {
-      "name": "完美型内爆手雷 Implosion grenade (Paragon)",
+      "name": "完美型内爆手雷 Implosion Grenade (Paragon)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d8[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成14d8点钝击伤害，范围为 @Template[type:burst|distance:20] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "20MrfbsA9c1LN2Is": {
@@ -684,7 +684,7 @@
       "description": "<p>一枚植入你神经系统的微芯片会在你入睡时激活，让你沉浸在持续的清醒梦中，除非你选择正常睡眠。每天一次，当你在进行完整8小时睡眠后醒来时，你视做花费了一天休整期时间进行重训。梦来自于自身的经历，所以你不能用这些时间来进行需要导师或特殊知识的重训。</p>"
     },
     "AiLWERaBnTx0bdWB": {
-      "name": "终极型内爆手雷 Implosion grenade (Ultimate)",
+      "name": "终极型内爆手雷 Implosion Grenade (Ultimate)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d8[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成12d8点钝击伤害，范围为 @Template[type:burst|distance:20] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "AlRslI3YH2h1B4xY": {
@@ -1022,7 +1022,7 @@
     },
     "HxM46aH3fwzwguE6": {
       "name": "阈限激光步枪 Liminal Laser Rifle",
-      "description": "<p>一个手工制作的魔法科技装置安装在此 @UUID[Compendium.sf2e-anachronism.equipment.Item.0TSUahGsoVnDZ6kv]，由带支架的发光宝石与电线组成，电线将宝石上雕刻的符文连接到步枪的击发机构。</p>\n<p><strong>启动—边界锁定</strong> <span class=\"action-glyph\">1</span> <strong>费用</strong> 2充能</p><hr /><p><strong>效果</strong> 下次你对受益于掩蔽的目标进行远程打击时，其从掩蔽获得的AC环境加值减少1。</p><hr /><p><strong>特殊</strong> 如果你具有 @UUID[Compendium.sf2e-anachronism.actions.Item.sLikawnrJJzHMYeC]，你可以将瞄准作为边界锁定动作的一部分，且瞄准额外使目标从掩蔽获得的加值减少1。</p>"
+      "description": "<p>一个手工制作的魔法科技装置安装在此 @UUID[Compendium.sf2e-anachronism.equipment.Item.0TSUahGsoVnDZ6kv]，由带支架的发光宝石与电线组成，电线将宝石上雕刻的符文连接到步枪的击发机构。</p>\n<p><strong>启动—边界锁定</strong> <span class=\"action-glyph\">1</span></p>\n<p><strong>费用</strong> 2充能</p><hr /><p><strong>效果</strong> 下次你对受益于掩蔽的目标进行远程打击时，其从掩蔽获得的AC环境加值减少1。</p><hr /><p><strong>特殊</strong> 如果你具有 @UUID[Compendium.sf2e-anachronism.actions.Item.sLikawnrJJzHMYeC]，你可以将瞄准作为边界锁定动作的一部分，且瞄准额外使目标从掩蔽获得的加值减少1。</p>"
     },
     "HxaKRfVbL1ZyGcu1": {
       "name": "数据板 Datapad",
@@ -1525,7 +1525,7 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong>@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}</p><hr /><p>马拉塔头痛弹（Maratan headache）以装满恶臭浆液的脆薄空心葫芦制成，造成1d8点非致命毒素伤害，范围为 @Template[burst|distance:5] 并进行 @Check[fortitude|against:class|basic] 豁免。</p>"
     },
     "Rp1VEcYu5FLGYvv5": {
-      "name": "卓越型内爆手雷 Implosion grenade (Superior)",
+      "name": "卓越型内爆手雷 Implosion Grenade (Superior)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d6[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成8d8点钝击伤害，范围为 @Template[type:burst|distance:15] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "RwoDhWdilV3poS8a": {
@@ -1745,7 +1745,7 @@
       "description": "<p>注入皮肤的魔法纳米机器人会根据你的情绪自动改变肤色。颜色变化是渐进的，通常至少需要30秒才能完全从一种颜色过渡到另一种颜色。安装时可自定义情绪皮肤的颜色与情绪对应关系。该殖装不计入你的植入物上限。</p>"
     },
     "VdujhqCzad9tMGsO": {
-      "name": "先进型内爆手雷 Implosion grenade (Advanced)",
+      "name": "先进型内爆手雷 Implosion Grenade (Advanced)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d6[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成3d8点钝击伤害，范围为 @Template[type:burst|distance:10] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "VhjdSGik7eZXUFQQ": {
@@ -2339,7 +2339,8 @@
       "name": "商用型圣洁模组 Holy Module (Commercial)",
       "cnHolyModuleCorrection": {
         "expectedDescription": "<p>This upgrade is often adorned with a religious symbol and channels celestial power. It deals an additional 1d4 spirit damage, or 3d4 spirit against an unholy target. If you are unholy, you are @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} while carrying or wielding this weapon. On a critical hit, the target is also @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled} (or @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} if unholy) until the end of your next turn unless it succeeds at a @Check[fortitude|dc:28] save.</p>",
-        "text": "<p>此强化模块常饰有圣徽，能够引导天界力量。它额外造成1d4点精魂伤害；对邪秽目标则造成2d4点精魂伤害。若你具有邪秽特征，在携带或持用此武器期间，你会陷入@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭 2}。重击时，目标还会 @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩} （若具有邪秽特征则改为 @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{目盲}），持续至你下个回合结束，除非它成功通过 @Check[fortitude|dc:28] 豁免。</p>"
+        "text": "<p>此强化模块常饰有宗教徽记，能引导天界的力量。其额外造成1d4点精魂伤害，对抗邪秽目标时增加至2d4。若你具有邪秽特征，携带或持用此武器时将陷入@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭 Enfeebled 2}。重击时，目标还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]（若为邪秽生物则陷入@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]），直到你下个回合结束，除非目标成功通过@Check[fortitude|dc:28]豁免。</p>",
+        "text251": "<p>此强化模块常饰有宗教徽记，能引导天界的力量。It deals an additional 1d4 spirit damage, or 3d4 spirit against an unholy target. 若你具有邪秽特征，携带或持用此武器时将陷入@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭 Enfeebled 2}。重击时，目标还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]（若为邪秽生物则陷入@UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]），直到你下个回合结束，除非目标成功通过@Check[fortitude|dc:28]豁免。</p>"
       }
     },
     "hqhInlROf6wRd83a": {
@@ -2364,7 +2365,7 @@
     },
     "iPJkp8LnQVKybqqm": {
       "name": "战术型死灵肺 Necrolung (Tactical)",
-      "description": "<p>一团灰紫色坏死组织向外延伸出海绵状黑色网膜，暴露于空气中时会跳动。死灵肺以死灵植入物制造过程中产生的废料在培养槽中专门培育而成，让你能在任意有毒大气中呼吸至多24小时而不受到伤害，并在对抗吸入型疾病和毒素的豁免上获得+1状态加值。</p>\n<p>安装或移除死灵肺只需1分钟，无需任何技能检定；它会沿你的喉咙滑入，与呼吸系统融为一体。此殖装不计入你的植入上限。</p>"
+      "description": "<p>这团灰紫色的坏死肉块在接触空气时会搏动，海绵状的黑色网状组织从中向外蔓延。死灵肺是以死灵植入制造过程中产生的废料，在培养槽内专门培育的器官，使活物能够在伊奥克斯高效而安全地呼吸。你可以在任何有毒大气中呼吸至多24小时而不受伤害，并在对抗吸入型疾病和毒素的豁免中获得+1状态加值。</p>\n<p>安装或移除死灵肺仅需1分钟，无须进行技能检定，因为它会自行滑入你的喉咙并融入你的呼吸系统。与商用型死灵肺不同，此殖装计入你的植入物上限。</p>"
     },
     "iQqOE805CjAUyTt3": {
       "name": "激光炮 Artillery Laser",
@@ -3032,7 +3033,7 @@
       "description": "<p>你的皮肤长有可伸缩的棘刺或骨刺，不使用时藏在皱缩的毛孔中。你可以用一个交互动作伸出或收回棘刺，但穿戴重甲时不能使用或展开它们。</p><hr /><p><strong>启动—尖刺防御</strong> <span class=\"action-glyph\">r</span></p>\n<p><strong>触发</strong> 5尺内一个生物以近战攻击命中你，或成功擒拿你</p>\n<p><strong>需求</strong> 你的棘刺已伸出</p>\n<p><strong>效果</strong> 你对触发生物造成 @Damage[6d6[piercing]] 伤害。若触发攻击是重击，攻击者还会受到 @Damage[2d6[persistent,bleed]] 伤害。</p>"
     },
     "va3s4FMkaa1kiNDX": {
-      "name": "战术型内爆手雷 Implosion grenade (Tactical)",
+      "name": "战术型内爆手雷 Implosion Grenade (Tactical)",
       "description": "<p>启动<span class=\"action-glyph\">1</span>区域射击</p>\n<p><strong>重击</strong> @Damage[1d4[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成2d8点钝击伤害，范围为 @Template[type:burst|distance:10] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "vcCeNRokXv5HSlRf": {
@@ -3078,7 +3079,7 @@
     },
     "vvoIYWfv7OGgeEqR": {
       "name": "先进型死灵肺 Necrolung (Advanced)",
-      "description": "<p>一团灰紫色坏死组织向外延伸出海绵状黑色网膜，暴露于空气中时会跳动。死灵肺以死灵植入物制造过程中产生的废料在培养槽中专门培育而成，让你能在任意有毒大气中呼吸至多24小时而不受到伤害，并在对抗吸入型疾病和毒素的豁免上获得+2状态加值。</p>\n<p>安装或移除死灵肺只需1分钟，无需任何技能检定；它会沿你的喉咙滑入，与呼吸系统融为一体。此殖装不计入你的植入上限。</p>"
+      "description": "<p>这团灰紫色的坏死肉块在接触空气时会搏动，海绵状的黑色网状组织从中向外蔓延。死灵肺是以死灵植入制造过程中产生的废料，在培养槽内专门培育的器官，使活物能够在伊奥克斯高效而安全地呼吸。你可以在任何有毒大气中呼吸至多24小时而不受伤害，并在对抗吸入型疾病和毒素的豁免中获得+2状态加值。</p>\n<p>安装或移除死灵肺仅需1分钟，无须进行技能检定，因为它会自行滑入你的喉咙并融入你的呼吸系统。与商用型死灵肺不同，此殖装计入你的植入物上限。</p>"
     },
     "w0ajYoUHRxs0mdHM": {
       "name": "骸骨权杖 Bone Scepter",
@@ -3321,7 +3322,7 @@
     },
     "2SlMHaMMoUYmkWex": {
       "name": "战术型主播法术服务器 Spell Server of the Streamer (Tactical)",
-      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+2物品加值，并可以使用[[/act access-infosphere skill=perfomance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li><li><p><strong>3环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7], @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li><li><p><strong>4环</strong> 表情轰炸、爆炸表情、光学画面</p></li></ul>"
+      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+2物品加值，并可以使用[[/act access-infosphere skill=performance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li><li><p><strong>3环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7], @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li><li><p><strong>4环</strong> 表情轰炸、爆炸表情、光学画面</p></li></ul>"
     },
     "2Z24iMonB5ulPUFv": {
       "name": "封冻器 Cryolizer",
@@ -3375,7 +3376,7 @@
       "description": "<p><strong>强化：</strong> 1</p><hr /><p>这条鞭子的握柄能放出一根长单分子线，可以惊人地轻易在目标身上切开严重伤口。</p>"
     },
     "4ga0bG72TCkn1E4m": {
-      "name": "完美型腐蚀手雷 Corossive Grenade (Paragon)",
+      "name": "完美型腐蚀手雷 Corrosive Grenade (Paragon)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d8[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:20] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "55elqx7N7Upze3lR": {
@@ -3578,7 +3579,7 @@
     },
     "BSwPoQJZN3ETjXkG": {
       "name": "刻法刃 Spellcarver",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件长柄武器末端通常有一片修长弯曲的水晶刃，能够获得法术宝石或万古石的魔法特性。</p>\n<p><strong>启动—保护法术</strong> <span class=\"action-glyph\">1</span> （力场、塑法） <strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 进行一次打击。若打击成功，且你的下一个动作是施法，长柄武器的力场会保护你，使此次施法不会触发你打击目标的反应。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件长柄武器末端通常有一片修长弯曲的水晶刃，能够获得法术宝石或万古石的魔法特性。</p>\n<p><strong>启动—保护法术</strong> <span class=\"action-glyph\">1</span> （力场、塑法）</p>\n<p><strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 进行一次打击。若打击成功，且你的下一个动作是施法，长柄武器的力场会保护你，使此次施法不会触发你打击目标的反应。</p>"
     },
     "BVCQFla90m2JDepV": {
       "name": "法术宝石（5环法术） Spell Gem (5th-Rank Spell)",
@@ -3677,7 +3678,7 @@
       "description": "<p>这些是替换开锁工具，用于 @UUID[Compendium.sf2e-anachronism.equipment.Item.coJUVZGcuVg3FoYh].</p>"
     },
     "FFIH71vn6P2Hpqye": {
-      "name": "精英型腐蚀手雷 Corossive Grenade (Elite)",
+      "name": "精英型腐蚀手雷 Corrosive Grenade (Elite)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d6[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:15] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "FJ7EOlmjgYSRWZMv": {
@@ -3888,7 +3889,7 @@
     },
     "MAiM3mhqcM9cu4Su": {
       "name": "先进型主播法术服务器 Spell Server of the Streamer (Advanced)",
-      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+3物品加值，并可以使用[[/act access-infosphere skill=perfomance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li><li><p><strong>3环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7], @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li><li><p><strong>4环</strong> 表情轰炸、爆炸表情、光学画面</p></li><li><p><strong>5环</strong> 审查表情、祷告表情、 @UUID[Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT]</p></li><li><p><strong>6环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li></ul>"
+      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+3物品加值，并可以使用[[/act access-infosphere skill=performance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li><li><p><strong>3环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.eHiWtMiXoI1d48A7], @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li><li><p><strong>4环</strong> 表情轰炸、爆炸表情、光学画面</p></li><li><p><strong>5环</strong> 审查表情、祷告表情、 @UUID[Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT]</p></li><li><p><strong>6环</strong> 表情刷屏、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]</p></li></ul>"
     },
     "MEDdZ8gUF9ineoCM": {
       "name": "卓越型止吐剂 Antiemetic (Superior)",
@@ -3959,7 +3960,7 @@
       "description": "<p>你的鳍片、翅膀或挖掘臂各处都安装了电控机械强化装置和合成纳米肌肉纤维。安装此殖装时，从你的掘地、攀爬、飞行或游泳速度中选择一项，使其获得+5尺物品加值。你不能选择自己没有的速度，也不能选择来自另一种殖装等临时来源的速度。</p>"
     },
     "OzQR0yvCRu7S1QPE": {
-      "name": "商用型腐蚀手雷 Corossive Grenade (Commercial)",
+      "name": "商用型腐蚀手雷 Corrosive Grenade (Commercial)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:5] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "PJlFyPjJzbwJvtsf": {
@@ -4003,7 +4004,7 @@
     },
     "QuDmojkKGAlOw50v": {
       "name": "商用型主播法术服务器 Spell Server of the Streamer (Commercial)",
-      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+1物品加值，并可以使用[[/act access-infosphere skill=perfomance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li></ul>"
+      "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+1物品加值，并可以使用[[/act access-infosphere skill=performance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li></ul>"
     },
     "R52nISb4cpI517oW": {
       "name": "超充动力扇 Supercharged Dynafan",
@@ -4054,7 +4055,7 @@
       "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把步枪能够干扰科技。它会展开一个伸缩圆环，环内的线圈因电磁能量而发出蓝光。如果你对灼技步枪具有受训熟练度，用它进行区域射击时，你可以消耗10充能而非5充能，不造成任何伤害，改为使区域内的所有生物和被持用的科技物品陷入故障状态。在对抗此次区域射击的豁免中失败的生物陷入故障，状态值等于武器伤害骰数量（大失败时为武器伤害骰数量的两倍）。</p>"
     },
     "SwcPMpE4ateF8qNH": {
-      "name": "商用型内爆手雷 Implosion grenade (Commercial)",
+      "name": "商用型内爆手雷 Implosion Grenade (Commercial)",
       "description": "<p>启动 <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成1d8点钝击伤害，范围为 @Template[type:burst|distance:5] 并进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "T1Y2aZodISZM2tbQ": {
@@ -4109,7 +4110,7 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作）</p><hr /><p>凝血剂使血液变得黏稠。10分钟内，你获得对持续流血和持续毒素伤害的抗力20，而且用于结束持续流血和毒素伤害的纯骰检定DC降低，如同你获得了特别合适的援助。</p>"
     },
     "UzfH2YhQ4tI8DpEp": {
-      "name": "战术型腐蚀手雷 Corossive Grenade (Tactical)",
+      "name": "战术型腐蚀手雷 Corrosive Grenade (Tactical)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d4[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:10] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "V4kcwGZw9t2zAW1k": {
@@ -4164,7 +4165,7 @@
       "description": "<p>这些突出的尖刺使护甲显得咄咄逼人。当你受到能量伤害时，尖刺会充入该类型的能量，直到下一次被启动（即使伤害已被抗力完全抵消，也一样）。</p>\n<p><strong>启动—穿刺</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>频率</strong> 每轮一次</p>\n<p><strong>触发</strong> 你的回合开始</p>\n<p><strong>需求</strong> 你处于 @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}，或被生物吞咽，或你已擒住或束缚了一个生物</p><hr /><p><strong>效果</strong> 你对符合上述需求的生物造成 @Damage[5d4[untyped]] 伤害。此伤害为穿刺伤害，除非尖刺已充入某种类型的能量；在这种情况下，你可以改为让它们造成该类型的伤害。</p>"
     },
     "XYBs62RfN6wl02bY": {
-      "name": "卓越型腐蚀手雷 Corossive Grenade (Superior)",
+      "name": "卓越型腐蚀手雷 Corrosive Grenade (Superior)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d6[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:15] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "Y29T9xXByIpAynzp": {
@@ -4204,7 +4205,7 @@
       "description": "<p>动作传感器的标准侦测范围为30尺，可以用来发出警报、向手机发送提醒，甚至触发另一个科技危害或物品。生物可以像发现其他陷阱或危害一样，发现自己尚未察觉的动作传感器；其DC使用安装者的手艺DC或生存DC，以较高者为准。如果没有外部电源，每个动作传感器都需要一块同品质或更高品质的电池，每天消耗1充能。</p><hr /><p>超声传感器会对周围环境中的突然扰动产生反应，例如脚步声或玻璃破碎声。它们的灵敏度使其 @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{容易} 误报，且无法探测悬浮生物，也会受到沉默术等效应克制。</p><hr /><p><strong>回避</strong> @Check[deception|dc:25] ，用于 [[/act create-a-diversion]] 或 @Check[stealth|dc:26]</p>\n<p><strong>解除</strong> @Check[computers|dc:28] 或 @Check[thievery|dc:28]，或任何会使探测器观察区域内声音消失的效应</p>"
     },
     "ZRliouT8FZfYQ1I2": {
-      "name": "死灵注能（副本） Necrotic Infusion (Copy)",
+      "name": "战术型死灵注能 Necrotic Infusion (Tactical)",
       "description": "<p>你被注入了死灵化血液与虚能，使你的身体能从通常足以杀死你的能量中获益。</p>\n<p><strong>启动—死灵化血液</strong> <span class=\"action-glyph\">r</span> （虚能）</p>\n<p><strong>频率</strong> 每分钟一次</p>\n<p><strong>触发</strong> 你将受到虚能伤害</p><hr /><p><strong>效果</strong> 直到你的下个回合开始，你获得等于你等级两倍的虚能伤害抗力和命能伤害弱点。如果触发伤害能够治疗不死生物，你就不受到伤害，改为如同不死生物一样受到治疗。</p>"
     },
     "ZzdJKzOrz6i5WuAp": {
@@ -4249,7 +4250,7 @@
     },
     "bQzvRAg0aWMiSgfD": {
       "name": "等离子长枪 Plasma Pike",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把高科技矛源于光谱族（spectra）技术，能够喷出等离子体，触及任何敌人。</p>\n<p><strong>启动—雷鸣长枪</strong> <span class=\"action-glyph\">1</span> 至 <span class=\"action-glyph\">2</span> （操作）</p>\n<p><strong>需求</strong> 你在此武器上受训； <strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 你的等离子刺短暂地变长、膨胀并脉动，在此效果持续期间获得电弧特征，且触及提高至15尺。每为此能力花费一个动作，你就进行一次打击，但每次打击都必须以不同的目标为对象。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把高科技矛源于光谱族（spectra）技术，能够喷出等离子体，触及任何敌人。</p>\n<p><strong>启动—雷鸣长枪</strong> <span class=\"action-glyph\">1</span> 至 <span class=\"action-glyph\">2</span> （操作）</p>\n<p><strong>需求</strong> 你在此武器上受训</p>\n<p><strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 你的等离子刺短暂地变长、膨胀并脉动，在此效果持续期间获得电弧特征，且触及提高至15尺。每为此能力花费一个动作，你就进行一次打击，但每次打击都必须以不同的目标为对象。</p>"
     },
     "bUAvFWPGAnEgMmbe": {
       "name": "虚能弯刀 Void Cutlass",
@@ -4410,7 +4411,7 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作）</p><hr /><p>你获得火焰抗力20和寒冷弱点12，并将环境炎热效应视为轻三级。</p>"
     },
     "jrv0UCd7dWJE0Zde": {
-      "name": "先进型腐蚀手雷 Corossive Grenade (Advanced)",
+      "name": "先进型腐蚀手雷 Corrosive Grenade (Advanced)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d4[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:10] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "k5oH53qTQraBgrza": {
@@ -4467,7 +4468,7 @@
     },
     "niPHIp5Mt0lbXcYd": {
       "name": "磁导战斗手套 Magnet-Directed Battleglove",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只战斗手套的背面有一个圆形电磁铁。你可以将一件轻负载的单手近战武器装设到战斗手套中，如同装设一件强化模块。</p>\n<p><strong>启动—发射武器</strong> <span class=\"action-glyph\">1</span> （攻击）</p>\n<p><strong>需求</strong> 你在战斗手套中安装了一件已受训的武器； <strong>费用</strong> 5充能</p><hr /><p><strong>效果</strong> 对目标进行一次远程打击，视为该武器具有投掷（20尺）武器特征。此武器不再处于已安装状态。打击结束后，武器飞回戴着战斗手套的手中；若它返回时该手已被占用，武器便掉在你所在空间的地上。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只战斗手套的背面有一个圆形电磁铁。你可以将一件轻负载的单手近战武器装设到战斗手套中，如同装设一件强化模块。</p>\n<p><strong>启动—发射武器</strong> <span class=\"action-glyph\">1</span> （攻击）</p>\n<p><strong>需求</strong> 你在战斗手套中安装了一件已受训的武器</p>\n<p><strong>费用</strong> 5充能</p><hr /><p><strong>效果</strong> 对目标进行一次远程打击，视为该武器具有投掷（20尺）武器特征。此武器不再处于已安装状态。打击结束后，武器飞回戴着战斗手套的手中；若它返回时该手已被占用，武器便掉在你所在空间的地上。</p>"
     },
     "noNRKd9LA7z9hQqp": {
       "name": "几丁质甲片 Chitinous Plates",
@@ -4553,7 +4554,7 @@
       "description": "<p><strong>强化：</strong> 1</p><hr /><p>这是一支末端装有注射针的长矛，常用于农事或狩猎，以便注入麻醉毒素。</p>"
     },
     "qUfn0ujbLHB5jb9a": {
-      "name": "终极型腐蚀手雷 Corossive Grenade (Ultimate)",
+      "name": "终极型腐蚀手雷 Corrosive Grenade (Ultimate)",
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d8[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:20] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "qWcQkAlLvflhvn4e": {
@@ -4706,7 +4707,7 @@
     },
     "vdflezUaoJL2CvXX": {
       "name": "磁锁脊柱 Maglock Spine",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根短棍以鳍状甲片变为巨镐，借助拆解特征花费一个动作便能重新组装自身。</p>\n<p><strong>启动—引力子牵引</strong> <span class=\"action-glyph\">1</span> （攻击、电击）</p>\n<p><strong>需求</strong> 你在磁锁脊柱上受训； <strong>费用</strong> 5以上充能（每个武器骰最多5）</p><hr /><p><strong>效果</strong> 对一个生物的反射DC进行一次近战打击，范围为本次启动每消耗5充能可达5尺。成功时，每消耗5充能启动此能力，便将目标向你拉近5尺。大成功时，目标还会 @UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF] ，持续1轮。此次攻击不造成伤害。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根短棍以鳍状甲片变为巨镐，借助拆解特征花费一个动作便能重新组装自身。</p>\n<p><strong>启动—引力子牵引</strong> <span class=\"action-glyph\">1</span> （攻击、电击）</p>\n<p><strong>需求</strong> 你在磁锁脊柱上受训</p>\n<p><strong>费用</strong> 5以上充能（每个武器骰最多5）</p><hr /><p><strong>效果</strong> 对一个生物的反射DC进行一次近战打击，范围为本次启动每消耗5充能可达5尺。成功时，每消耗5充能启动此能力，便将目标向你拉近5尺。大成功时，目标还会 @UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF] ，持续1轮。此次攻击不造成伤害。</p>"
     },
     "w2wFfR9v0QJXzn15": {
       "name": "漂流脉冲弹药 Drift Pulse Ammunition",
@@ -4726,7 +4727,7 @@
     },
     "x5Y3a4ZScVHpsIyO": {
       "name": "气动重锤 Pneumatic Basher",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种气动圆筒撞上血肉或表面时，自动活塞与侧面排气口会释放压缩空气。</p>\n<p><strong>启动—气动冲撞</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>触发</strong> 你用此武器成功打击一个生物； <strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 气动重锤释放压缩空气，让你能够冲撞目标，采用与触发打击相同的多重攻击减值（若有）。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种气动圆筒撞上血肉或表面时，自动活塞与侧面排气口会释放压缩空气。</p>\n<p><strong>启动—气动冲撞</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>触发</strong> 你用此武器成功打击一个生物</p>\n<p><strong>费用</strong> 10电池充能</p>\n<p><strong>效果</strong> 气动重锤释放压缩空气，让你能够冲撞目标，采用与触发打击相同的多重攻击减值（若有）。</p>"
     },
     "xKo4T2RLhB8do3p5": {
       "name": "先进型肾上腺素自动注射器 Adrenal Autoinjectors (Advanced)",

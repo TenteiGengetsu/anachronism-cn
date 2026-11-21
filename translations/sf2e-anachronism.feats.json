@@ -410,7 +410,7 @@
     },
     "0xhVTQwPdlwFljzj": {
       "name": "士兵特性同步化 Soldier Synchronization",
-      "description": "<p>在判断所有士兵专长和职业特性时，你将手雷视为具有区域（爆发）特征的区域武器，包括主目标和压制火力。若你正持握1个手雷，那么你就能满足那些需要你持用区域武器的士兵专长的需求。</p>\n<p>当你以手雷使用主目标时，该手雷被视同为简易投掷武器，具有耗弹0和区域（爆发）特征，70尺射程（若具有长距离掷弹专长则为140尺）。打击对手雷的主目标造成1个伤害骰的伤害，该伤害骰与手雷具有相同的骰子大小以及伤害类型。若手雷为先进型或卓越型，该伤害会增加至2个伤害骰，精英型或终极型手雷为3个伤害骰，完美型手雷为4个伤害骰。若手雷本身不会造成伤害，那么使用主目标时它也不会造成伤害。</p>",
+      "description": "<p>在判断所有士兵专长和职业特性时，你将手雷视为具有区域（爆发）特征的区域武器，包括@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]和@UUID[Compendium.sf2e-anachronism.class-features.Item.cJ8j2FKJxmL8HZG2]。若你正持握1个手雷，那么你就能满足那些需要你持用区域武器的士兵专长的需求。</p>\n<p>当你以手雷使用主目标时，该手雷被视同为简易投掷武器，具有耗弹0和区域（爆发）特征，70尺射程（若具有@UUID[Compendium.sf2e-anachronism.feats.Item.l7WYKK6sOF70qMMn]专长则为140尺）。打击对手雷的主目标造成1个伤害骰的伤害，该伤害骰与手雷具有相同的骰子大小以及伤害类型。若手雷为先进型或卓越型，该伤害会增加至2个伤害骰，精英型或终极型手雷为3个伤害骰，完美型手雷为4个伤害骰。若手雷本身不会造成伤害，那么使用主目标时它也不会造成伤害。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -626,7 +626,7 @@
     },
     "1kFShopd36zsmjsf": {
       "name": "自毁 Self-Destruct",
-      "description": "<p><strong>需求</strong>你的炮塔已部署且位于150尺内。</p><hr /><p>你让炮塔的系统过载，使其在猛烈爆炸中自毁。炮塔造成@Damage[(floor(@actor.level/4)+1)d6[piercing]|options:area-damage]伤害与@Damage[(floor(@actor.level/4)+1)d6[fire]|options:area-damage]伤害，影响@Template[type:emanation|distance:15]内的所有生物。范围内的生物可以尝试进行@Check[reflex|against:class|basic]豁免，对抗你的职业DC。炮塔的生命值降至0，并自动召回你的定制操纵器。</p>\n<p>在8级以及之后每4级，穿刺伤害和火焰伤害各增加1d6。</p>",
+      "description": "<p><strong>需求</strong>你的炮塔已部署且位于150尺内。</p><hr /><p>你让炮塔的系统过载，使其在猛烈爆炸中自毁。炮塔造成@Damage[(floor(@actor.level/4)+1)d6[piercing],(floor(@actor.level/4)+1)d6[fire]|options:area-damage]伤害，影响@Template[emanation|distance:15]内的所有生物。区域内的生物可尝试@Check[reflex|against:class|basic|options:area-effect]豁免，对抗你的职业DC。炮塔的生命值降至0，并自动召回你的定制操纵器。</p>\n<p>在8级以及之后每4级，穿刺伤害和火焰伤害各增加1d6。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -637,7 +637,7 @@
     },
     "1qken4xcjDOb1lRX": {
       "name": "纳米波 Nanite Wave",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你释放纳米机械，形成金属浪潮。@Template[type:cone|distance:15]内的敌人受到@Damage[(floor(@actor.level/2))d6[bludgeoning]|options:area-damage]伤害，并且必须尝试进行强韧豁免，对抗你的职业DC或法术DC中较高者。在8级及此后每两级，钝击伤害增加1d6。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物受到一半伤害，并被向远离你的方向击退5尺。</p>\n<p><strong>失败</strong>该生物受到全部伤害，并被向远离你的方向击退10尺。</p>\n<p><strong>大失败</strong>该生物受到双倍伤害，并被向远离你的方向击退15尺。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你释放纳米机械，形成金属浪潮。@Template[cone|distance:15]内的敌人受到@Damage[(floor(@actor.level/2))d6[bludgeoning]|options:area-damage]伤害，并且必须尝试进行@Check[fortitude|against:class-spell|options:area-effect,forced-movement]豁免，对抗你的职业DC或法术DC中较高者。在8级及此后每两级，钝击伤害增加1d6。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物受到一半伤害，并被向远离你的方向击退5尺。</p>\n<p><strong>失败</strong>该生物受到全部伤害，并被向远离你的方向击退10尺。</p>\n<p><strong>大失败</strong>该生物受到双倍伤害，并被向远离你的方向击退15尺。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -720,7 +720,7 @@
     },
     "27TjlN0l3WZ470vj": {
       "name": "超压护盾 Turbocharge Shielding",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>如果你的下个动作是施放一个持续时间不超过10分钟且以单个生物为目标的法术，你可以增幅并重新引导你护甲生成的防御屏障来增强你的目标。你使用超频护甲，立即失去你所有的临时生命值，并将你失去的等量临时生命值赋予该法术的目标。这些临时生命值持续到法术结束。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>如果你的下个动作是施放一个持续时间不超过10分钟且以单个生物为目标的法术，你可以增幅并重新引导你护甲生成的防御屏障来增强你的目标。你使用@UUID[Compendium.sf2e-anachronism.actions.Item.KrIiXedjHfKTDUIS]，立即失去你所有的临时生命值，并将你失去的等量临时生命值赋予该法术的目标。这些临时生命值持续到法术结束。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -965,7 +965,7 @@
     },
     "3YWWEpymraa5vxQM": {
       "name": "远程改装 Remote Mods",
-      "description": "<p>你获得远程改装职业特性（第39页）。然而，你不会获得通常在15级获得的额外增益。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.haHtZtNqN4t19FzL]职业特性（第39页）。然而，你不会获得通常在15级获得的额外增益。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -1710,7 +1710,7 @@
     },
     "7jfbNTFpqv51V3hm": {
       "name": "发光绘师 Glow Painter",
-      "description": "<p>大多数鼹鼠人都会在自己身上绘制出漩涡状的发光图案，以便在黑暗中标识自己。而且这种图案看起来也很美观，但你若能将这种艺术形式发挥到极致，那就是让自己全身覆盖于这种发光的艺术之中。你用足够的发光图案覆盖自己和盔甲，使其在你周围 15 尺范围内能发出昏暗光照。当你发光时，你在用于[[/act perform]]的表演检定上获得+1环境加值。你可以通过一个交互动作来遮住或露出光芒。</p>"
+      "description": "<p>大多数鼹鼠人都会在自己身上绘制出漩涡状的发光图案，以便在黑暗中标识自己。而且这种图案看起来也很美观，但你若能将这种艺术形式发挥到极致，那就是让自己全身覆盖于这种发光的艺术之中。你用足够的发光图案覆盖自己和盔甲，使其在你周围 15 尺范围内能发出昏暗光照。当你发光时，你在用于@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]的表演检定上获得+1环境加值。你可以通过一个交互动作来遮住或露出光芒。</p>"
     },
     "7kCWmCSwlKQqQkLh": {
       "name": "秘术师入门 Mystic Dedication",
@@ -1848,7 +1848,7 @@
     },
     "8FInXFSYs5Eho2sr": {
       "name": "动态频率缩放 Dynamic Frequency Scaling",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的魔法保护你<em>法术宝石</em>的精密晶格免受损坏，使其能被多次使用。如果你的下个动作是从<em>法术宝石</em>中施法，则该法术宝石不会被摧毁，而是会变成一件无法被出售的临时物品，并且只能持续到你再次使用或下次进行每日准备（以先满足者为准）。如果你的下个动作是从今天已经使用过一次的<em>法术芯片</em>中施法，则它在失败时变为破损（但在大失败时仍然会被摧毁）。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的魔法保护你<em>法术宝石</em>的精密晶格免受损坏，使其能被多次使用。如果你的下个动作是从<em>法术宝石</em>中施法，则该<em>法术宝石</em>不会被摧毁，而是会变成一件无法被出售的临时物品，并且只能持续到你再次使用或下次进行每日准备（以先满足者为准）。如果你的下个动作是从今天已经使用过一次的<em>法术芯片</em>中施法，则它在失败时变为@UUID[Compendium.pf2e.conditionitems.Item.6dNUvdb1dhToNDj3]（但在大失败时仍然会被摧毁）。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -1927,7 +1927,7 @@
     },
     "8uhOhlyw58uRHEmE": {
       "name": "折射云雾 Refracting Cloud",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体折射光线并反射声音。如果你的下个动作是使用云雾阵列，云雾内的生物除了获得次等掩蔽外还处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]状态，且云雾外的生物对云雾内的生物也处于隐蔽状态。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体折射光线并反射声音。如果你的下个动作是使用@UUID[Compendium.sf2e-anachronism.feats.Item.K1bVHYOZthCY2C8V]，云雾内的生物除了获得次等掩蔽外还处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]状态，且云雾外的生物对云雾内的生物也处于隐蔽状态。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -2144,7 +2144,7 @@
     },
     "A0tAJB8UpuSIUGxb": {
       "name": "腐蚀阵列 Corrosive Array",
-      "description": "<p><strong>需求</strong>你的云雾阵列处于启动状态。</p><hr /><p>你命令你的纳米体扫过战场，伤害你的敌人。你将云雾阵列创造的云雾持续时间延长至你的下个回合结束，然后你可以将云雾的每个方格移动至多10尺。移动完成后，每个方格必须至少与云雾的另一个方格相邻。直到你的下个回合开始，在云雾中开始其回合的敌人受到@Damage[(floor(@actor.level/4))d6[acid]]伤害，进行基础强韧豁免，对抗你的职业DC或法术DC中的较高值。在16级及之后每4级，酸蚀伤害增加1d6。</p>",
+      "description": "<p><strong>需求</strong>你的@UUID[Compendium.sf2e-anachronism.feats.Item.K1bVHYOZthCY2C8V]处于启动状态。</p><hr /><p>你命令你的纳米体扫过战场，伤害你的敌人。你将云雾阵列创造的云雾持续时间延长至你的下个回合结束，然后你可以将云雾的每个方格移动至多10尺。移动完成后，每个方格必须至少与云雾的另一个方格相邻。直到你的下个回合开始，在云雾中开始其回合的敌人受到@Damage[(floor(@actor.level/4))d6[acid]|options:area-damage]伤害，进行@Check[fortitude|against:class-spell|basic|options:area-effect]豁免，对抗你的职业DC或法术DC中的较高值。在16级及之后每4级，酸蚀伤害增加1d6。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -2251,7 +2251,7 @@
     },
     "Aalz0UFokoztJTvo": {
       "name": "无机调整 Inorganic Adjustments",
-      "description": "<p>你已学会应用工程学和死灵术来帮助治疗构装体和不死生物。你在每日准备期间使用药理学家入门制作的医疗消耗品，可以影响构装体（如果你在手艺上受训）和不死生物（如果你在宗教上受训），如同它们是活物一般。</p>",
+      "description": "<p>你已学会应用工程学和死灵术来帮助治疗构装体和不死生物。你在每日准备期间使用@UUID[Compendium.sf2e-anachronism.feats.Item.hiuBa1Y2UMA77ZlQ]制作的医疗消耗品，可以影响构装体（如果你在手艺上受训）和不死生物（如果你在宗教上受训），如同它们是活物一般。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -2992,7 +2992,7 @@
     },
     "Dv6p2qnMY6ZbmDRp": {
       "name": "双重越狱 Double Jailbreak",
-      "description": "<p>你能以无与伦比的方式调整法术。每小时一次，当你使用越狱法术将你的编程语言赋予的塑法应用于一个法术时，你可以同时应用你编程语言的基础和进阶越狱增益。你调整的法术仍必须满足该塑法以及两个越狱效果的所有通常需求。</p>"
+      "description": "<p>你能以无与伦比的方式调整法术。每小时一次，当你使用@UUID[Compendium.sf2e-anachronism.actions.Item.j1Ag9v0ze3gTYApw]将你的编程语言赋予的塑法应用于一个法术时，你可以同时应用你编程语言的基础和进阶越狱增益。你调整的法术仍必须满足该塑法以及两个越狱效果的所有通常需求。</p>"
     },
     "Dvj8faWGtj27eefJ": {
       "name": "双重引爆 Double Detonation",
@@ -3127,7 +3127,7 @@
     },
     "ESVzgBJaAjfb5shE": {
       "name": "强化纳米体武装 Enhanced Nanite Armaments",
-      "description": "<p>你升级了你的纳米体，使其能够形成更复杂的武器。当你使用变形阵列时，将以下特征添加到你可以为纳米体无武装攻击选择的特征中：回摆特征、擒拿特征或反冲特征。此外，你可以选择为你的纳米体无武装攻击赋予以下特征之一，而非从正常列表中选择两个：过充能特征（1d8）、致命特征（1d8）或长触及特征。</p>",
+      "description": "<p>你升级了你的纳米体，使其能够形成更复杂的武器。当你使用@UUID[Compendium.sf2e-anachronism.feats.Item.tSyGA5F9nuPP1nnN]时，将以下特征添加到你可以为纳米体无武装攻击选择的特征中：回摆特征、擒拿特征或反冲特征。此外，你可以选择为你的纳米体无武装攻击赋予以下特征之一，而非从正常列表中选择两个：过充能特征（1d8）、致命特征（1d8）或长触及特征。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -3320,7 +3320,7 @@
     },
     "FeUOFnanTlovUNDd": {
       "name": "额外持久改装 Extra Enduring Mods",
-      "description": "<p>在你的每日准备期间，当你使用持久改装职业特性改造一件物品时，你可以改为改造三件物品。所有三个改装持续24小时。此外，你可以花费10分钟改造一件具有持久改装的物品，将该物品的持久改装更改为你已知的另一个改装。此新选择的改装为持久改装。</p>"
+      "description": "<p>在你的每日准备期间，当你使用持久改装职业特性@UUID[Compendium.sf2e-anachronism.actions.Item.uVDYsnxq3hNNtYB2]一件物品时，你可以改为改造三件物品。所有三个改装持续24小时。此外，你可以花费10分钟改造一件具有持久改装的物品，将该物品的持久改装更改为你已知的另一个改装。此新选择的改装为持久改装。</p>"
     },
     "Fg4M65FsO7ZSxCE2": {
       "name": "天生翱翔 Born to Fly",
@@ -3578,7 +3578,7 @@
     },
     "GtXsLCVjuGJOAoGk": {
       "name": "进阶跨平台应用程序 Advanced Cross-Platform Application",
-      "description": "<p>你精通了另一种编程语言。你学会了你通过跨平台应用程序所学会的魔法骇入相同编程语言的进阶魔法骇入。</p>",
+      "description": "<p>你精通了另一种编程语言。你学会了你通过@UUID[Compendium.sf2e-anachronism.feats.Item.B22NlO7DGEtRuvS3]所学会的魔法骇入相同编程语言的进阶魔法骇入。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -3910,7 +3910,7 @@
     },
     "ITyH6Le70UdKBXea": {
       "name": "压制火力（专长） Suppressing Fire",
-      "description": "<p>你获得压制火力职业特性。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.cJ8j2FKJxmL8HZG2]职业特性。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -4205,7 +4205,7 @@
     },
     "K1bVHYOZthCY2C8V": {
       "name": "云雾阵列 Cloud Array",
-      "description": "<p>你的纳米体变成一团银色云雾。云雾覆盖等于你体质调整值数量的连续5尺方格，其中至少一个必须与你相邻。它持续1轮，并给予其中所有生物次等掩蔽。</p>",
+      "description": "<p>你的纳米体变成一团银色云雾。云雾覆盖等于你体质调整值数量的连续@Template[square|distance:5]{5尺方格}，其中至少一个必须与你相邻。它持续1轮，并给予其中所有生物次等掩蔽。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -4328,7 +4328,7 @@
     },
     "KhMHNtpzGvsphdUu": {
       "name": "治疗地雷 Healing Mines",
-      "description": "<p>你设计了一种爆炸后释放治疗药物的地雷。你获得以下新改装。</p><ul><li><p><strong>治疗地雷（地雷外皮层）：</strong>你的地雷使用装满浓缩药剂的微型四面注射器。治疗地雷不造成伤害，而是使生物恢复生命值，数值等于地雷的伤害骰数量。与通常的地雷不同，区域内生物无需尝试豁免检定。8级时，恢复的生命值再加上你的智力调整值。</p></li></ul><hr /><p><strong>特殊</strong>如果你拥有高科技医疗专长，你可以将该专长赋予的任意改装应用到治疗地雷上。</p>",
+      "description": "<p>你设计了一种爆炸后释放治疗药物的地雷。你获得以下新改装。</p><ul><li><p><strong>治疗地雷（地雷外皮层）：</strong>你的地雷使用装满浓缩药剂的微型四面注射器。治疗地雷不造成伤害，而是使生物恢复生命值，数值等于地雷的伤害骰数量。与通常的地雷不同，区域内生物无需尝试豁免检定。8级时，恢复的生命值再加上你的智力调整值。</p></li></ul><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.bsc9U8m4vFtUMCz3]专长，你可以将该专长赋予的任意改装应用到治疗地雷上。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -4770,7 +4770,7 @@
     },
     "MlArjE4FjkYHNMCe": {
       "name": "掷弹狂徒入门 Grenadier Dedication",
-      "description": "<p>你擅长投掷威力强大的便携爆炸军械。你在手雷上变为受训。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.OST8EbXzznPoGw9g]{快速掷弹}动作。</p><hr /><p><strong>特殊</strong> 若你具有士兵变体入门专长（《玩家核心》179页），那么即便你还没有选择另外2个士兵变体专长，也可以选取该专长。在判断是否完成某个变体的专长选取时，士兵变体专长会被视同为掷弹狂徒变体专长，反之亦然。</p>"
+      "description": "<p>你擅长投掷威力强大的便携爆炸军械。你在手雷上变为受训。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.OST8EbXzznPoGw9g]{快速掷弹}动作。</p>\n<p>在5级，你的手雷熟练等级提升至专家，并且可以使用所有手雷的重击专精效果。</p><hr /><p><strong>特殊</strong> 若你具有@UUID[Compendium.sf2e-anachronism.feats.Item.5U1q1pLm3eBIHCXl]专长，那么即便你还没有选择另外2个士兵变体专长，也可以选取该专长。在判断是否完成某个变体的专长选取时，士兵变体专长会被视同为掷弹狂徒变体专长，反之亦然。</p>"
     },
     "Mlz4rcLzi4HDxCuv": {
       "name": "利用规格 Leverage Specs",
@@ -4840,7 +4840,7 @@
     },
     "MyM3lOx4I14qi046": {
       "name": "区域封锁炮塔 Area Denial Turret",
-      "description": "<p>你的炮塔倾泻下毁灭性的攻击弹幕。你用你的炮塔进行区域射击。当你这样做时，你的炮塔会获得区域（锥形）或区域（线形）特征（你可以在进行区域射击时选择）。如果炮塔具有区域（锥形），其范围为20尺。如果它具有区域（线形），其范围等于该武器的射程增量。</p>",
+      "description": "<p>你的炮塔倾泻下毁灭性的攻击弹幕。你用你的炮塔进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]。当你这样做时，你的炮塔会获得区域（锥形）或区域（线形）特征（你可以在进行区域射击时选择）。如果炮塔具有区域（锥形），其范围为20尺。如果它具有区域（线形），其范围等于该武器的射程增量。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -5084,7 +5084,7 @@
     },
     "O9BUx1qTCR3FP9ES": {
       "name": "技术优越 Technological Superiority",
-      "description": "<p>无论出于实用还是情感，你都会让手边的科技工具保持完好无缺，即使它们仅短暂为你所用。你周围@Template[type:emanation|distance:30]内受你控制的科技生物，包括仆从，豁免检定获得+2状态加值，并获得等于你等级一半、向上取整的电击伤害抗力。</p>"
+      "description": "<p>无论出于实用还是情感，你都会让手边的科技工具保持完好无缺，即使它们仅短暂为你所用。你周围@Template[emanation|distance:30]内受你控制的科技生物，包括仆从，豁免检定获得+2状态加值，并获得等于你等级一半、向上取整的电击伤害抗力。</p>"
     },
     "OC8jVt3ji3eP7zmF": {
       "name": "钉刺触须 Stinging Tendril",
@@ -5423,7 +5423,7 @@
     },
     "PozTqQyUgos1diDI": {
       "name": "越狱系统 Jailbreak the System",
-      "description": "<p>你获得越狱法术职业特性（第52页）。你获得你编程语言中列出的塑法和基础越狱增益。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.yGHwDIjpm0HhF6yu]职业特性（第52页）。你获得你编程语言中列出的塑法和基础越狱增益。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -5507,7 +5507,7 @@
     },
     "QYbtev2bTaFPkWTE": {
       "name": "迅捷纳米体 Quickened Nanites",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你的回合开始。</p><hr /><p>你的纳米体如你的思绪般迅速移动。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态直到你的回合结束，并且此额外动作只能用于使用变形阵列或装备阵列。</p>"
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你的回合开始。</p><hr /><p>你的纳米体如你的思绪般迅速移动。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态直到你的回合结束，并且此额外动作只能用于使用@UUID[Compendium.sf2e-anachronism.feats.Item.tSyGA5F9nuPP1nnN]或@UUID[Compendium.sf2e-anachronism.actions.Item.qeB3FN9AcGzEICjE]。</p>"
     },
     "QZTPMHVvZSlDrnCF": {
       "name": "底层认知 Fundamental Understanding",
@@ -5677,7 +5677,7 @@
     },
     "ROptw8TAQLBxOsP2": {
       "name": "复原协议 Restoration Protocol",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你或10尺内一个生物被削减至0点生命值但未被立即杀死。</p><hr /><p>对于编程良好的纳米体来说，身体只是另一个需要组装的阵列。触发生物及其装备被浓密的纳米体迷雾吞噬并消失，重新出现在30尺内的一处空置空间中。目标保持在1点生命值，获得等于你等级的临时生命值，持续1分钟，然后陷入@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{受伤1}或将其受伤状态值增加1。</p>",
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你或10尺内一个生物被削减至0点生命值但未被立即杀死。</p><hr /><p>对于编程良好的纳米体来说，身体只是另一个需要组装的阵列。触发生物及其装备被浓密的纳米体迷雾吞噬并消失，重新出现在30尺内的一处空置空间中。目标保持在1点生命值，获得等于你等级的临时生命值，持续1分钟，然后陷入@UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{受伤1}或将其受伤状态值增加1。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.Lb9PWI8S69OkXMaB]</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -6106,7 +6106,7 @@
     },
     "TUAv1ri2nVtdKdmE": {
       "name": "双重掷弹 Double Toss",
-      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>你进行两次@UUID[Compendium.sf2e-anachronism.actions.Item.OST8EbXzznPoGw9g]{快速掷弹}。处于第一枚手雷区域内的任何生物，对抗第二枚手雷的豁免获得+2环境加值。</p><hr /><p><strong>特殊</strong>若你具有主目标职业特性，则仅能为你投掷的两个手雷中的其中一个选择主目标，而不是选择两个。</p>",
+      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>你进行两次@UUID[Compendium.sf2e-anachronism.actions.Item.OST8EbXzznPoGw9g]。处于第一枚手雷区域内的任何生物，对抗第二枚手雷的豁免获得+2环境加值。</p><hr /><p><strong>特殊</strong>若你具有@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]职业特性，则仅能为你投掷的两个手雷中的其中一个选择主目标，而不是选择两个。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -6649,7 +6649,7 @@
     },
     "Ve3Rz0Vy0xb7y5Jf": {
       "name": "超压电池 Turbocharge Batteries",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你拥有一个已超频的科技仆从。</p><hr /><p>你将超频科技仆从的能量引导进法术数据库。如果你的下一个动作是施放法术，你抽取剩余魔力，使超频仆从在法术结算后行走，并爆发出烈焰与电光。它造成3d4火焰伤害和@Damage[3d4[electricity]|options:area-damage]伤害，区域为@Template[type:emanation|distance:10]（对抗你法术DC的基础反射豁免），随后被摧毁。12级及之后每两级，你造成的火焰与电击伤害各增加1d4。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你拥有一个已超频的科技仆从。</p><hr /><p>你将超频科技仆从的能量引导进法术数据库。如果你的下一个动作是施放法术，你抽取剩余魔力，使超频仆从在法术结算后行走，并爆发出烈焰与电光。它造成@Damage[(floor((@actor.level -4)/2))d4[fire],(floor((@actor.level -4)/2))d4[electricity]|options:area-damage]伤害，区域为@Template[emanation|distance:10]（对抗你法术DC的@Check[reflex|against:spell|basic|options:area-effect]豁免），随后被摧毁。12级及之后每两级，你造成的火焰与电击伤害各增加1d4。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -6828,7 +6828,7 @@
     },
     "WZHDzDecdc98rxP9": {
       "name": "接近警戒地雷 Proximity Alert Mines",
-      "description": "<p>你改装了你的地雷，每当你@UUID[Compendium.sf2e-anachronism.actions.Item.ljJlGPTH8ZNH6DZj]时，你可以选择将所部署的地雷设置为接近警戒地雷。如果你这样做，当有生物进入或离开地雷爆发范围内的方格时，地雷就会自动引爆。这不需要消耗动作，而在地雷触发时，你不能选择延迟地雷的引爆。</p>",
+      "description": "<p>你改装了你的地雷，每当你@UUID[Compendium.sf2e-anachronism.actions.Item.ljJlGPTH8ZNH6DZj]时，你可以选择将所部署的地雷设置为接近警戒地雷。如果你这样做，当有生物进入或离开地雷爆发范围内的方格时，地雷就会自动@UUID[Compendium.sf2e-anachronism.actions.Item.x1XORr76jCEEDJJV]。这不需要消耗动作，而在地雷触发时，你不能选择延迟地雷的引爆。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7028,7 +7028,7 @@
     },
     "Xx9dJ2qVhoG84CQr": {
       "name": "纳米体束缚 Nanite Bind",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体射出并缠绕10尺内一个生物的四肢，用强大的磁力将它们束缚在一起。目标必须尝试一次反射豁免，对抗你的职业DC或法术DC中的较高值。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物对下一次针对它的攻击处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>\n<p><strong>失败</strong>如同成功，且该生物陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]，直到其下回合结束。</p>\n<p><strong>大失败</strong>如同成功，且该生物陷入被压制，直到其下回合结束，并被击倒而@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体射出并缠绕10尺内一个生物的四肢，用强大的磁力将它们束缚在一起。目标必须尝试一次@Check[reflex|against:class-spell|options:inflicts:off-guard,inflicts:prone,inflicts:suppressed]豁免，对抗你的职业DC或法术DC中的较高值。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物对下一次针对它的攻击处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>\n<p><strong>失败</strong>如同成功，且该生物陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]，直到其下回合结束。</p>\n<p><strong>大失败</strong>如同成功，且该生物陷入被压制，直到其下回合结束，并被击倒而@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7246,7 +7246,7 @@
     },
     "Z2Op3ODGOkU7s79b": {
       "name": "瞬间安装 Instant Install",
-      "description": "<p>你在你的定制工具组中开辟了一些捷径，可以快速安装和卸载强化模块。你可以使用你的定制工具组，而非修理工具包，来以单动作@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]。</p>"
+      "description": "<p>你在你的定制工具组中开辟了一些捷径，可以快速安装和卸载强化模块。你可以使用你的定制工具组以单动作@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]，此时工具组可替代@UUID[Compendium.sf2e-anachronism.equipment.Item.vLGDUFrg4yGzpTQX]。</p>"
     },
     "Z96whXmfXXXfXp34": {
       "name": "量子场扩展 Enlarge Quantum Field",
@@ -7258,7 +7258,7 @@
     },
     "ZBkwEScP0zgBdGeo": {
       "name": "强能 Overwhelming Energy",
-      "description": "<p>你超载你的法术以绕过敌人的防御。如果你的下一个动作是施放法术，该法术可以忽视目标对酸蚀、寒冷、电击、火焰或音波伤害数量等同于你等级的抗力。该效果会应用在所有由此法术造成的伤害上，包含来自该法术的持续伤害以及后续效果所造成的伤害，例如火墙术所创造出的火墙。生物的免疫不受此影响。</p>"
+      "description": "<p>你超载你的法术以绕过敌人的防御。如果你的下一个动作是施放法术，该法术可以忽视目标对酸蚀、寒冷、电击、火焰或音波伤害数量等同于你等级的抗力。该效果会应用在所有由此法术造成的伤害上，包含来自该法术的持续伤害以及后续效果所造成的伤害，例如@UUID[Compendium.pf2e.spells-srd.Item.IarZrgCeaiUqOuRu]所创造出的火墙。生物的免疫不受此影响。</p>"
     },
     "ZCFKrGdMINIy1VYB": {
       "name": "启动瞄准系统 Activate Targeting System",
@@ -7282,7 +7282,7 @@
     },
     "ZMnWWa7WgjYRGgOv": {
       "name": "科技法师入门 Technomancer Dedication",
-      "description": "<p>选择一种编程语言。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.YAK0MtCcXeDuGmGw]动作。你获得你编程语言的超频增益好处，如同你是1级科技法师。</p>\n<p>你像科技法师一样施放法术，获得一个法术数据库，其中包含两个你选择的常见奥术戏法。你获得施放法术行动。你在法术攻击调整值和法术DC数据上受训。你的科技法师变体法术的关键施法属性是智力，它们是奥术科技法师法术。</p>",
+      "description": "<p>选择一种@UUID[Compendium.sf2e-anachronism.class-features.Item.YRhKacqIsRDQ2eA9]。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.YAK0MtCcXeDuGmGw]动作。你获得你编程语言的超频增益好处，如同你是1级科技法师。</p>\n<p>你像科技法师一样施放法术，获得一个法术数据库，其中包含两个你选择的常见奥术戏法。你获得施放法术行动。你在法术攻击调整值和法术DC数据上受训。你的科技法师变体法术的关键施法属性是智力，它们是奥术科技法师法术。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7315,7 +7315,7 @@
     },
     "ZPZxjx7XSOckwShJ": {
       "name": "并行移位 Parallel Reposition",
-      "description": "<p>你已习惯于同时以完美的效率控制多台机器。你同步移动，然后@UUID[Compendium.sf2e-anachronism.actions.Item.36WO6WJzTz2Qsm16]。</p>",
+      "description": "<p>你已习惯于同时以完美的效率控制多台机器。你@UUID[Compendium.sf2e-anachronism.actions.Item.CZ3o2xTAZ4hlISya]，然后@UUID[Compendium.sf2e-anachronism.actions.Item.36WO6WJzTz2Qsm16]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7362,7 +7362,7 @@
     },
     "ZhR2i6NQxFn4pq5V": {
       "name": "故障脉冲 Glitch Pulse",
-      "description": "<p>你的设备可以发出干扰脉冲，使科技产生故障。你获得以下新改装。</p><ul><li><p><strong>故障脉冲（武器）：</strong>改装武器的打击会干扰科技。以改装武器命中时，目标必须对抗你的职业DC尝试一次@Check[fortitude|against:class]豁免，结果如下。</p>\n<p><strong>大成功</strong>该生物对故障脉冲改装免疫24小时。</p>\n<p><strong>成功</strong>该生物及其装备不受影响。</p>\n<p><strong>失败</strong>如果该生物具有科技特征，它陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障3}，持续1轮。否则，它持有的一件随机科技物品陷入故障3，持续1轮，优先从它正持握或拿着的物品中选择。</p>\n<p><strong>大失败</strong>如同失败，但故障3持续1分钟。</p></li></ul>"
+      "description": "<p>你的设备可以发出干扰脉冲，使科技产生故障。你获得以下新改装。</p><ul><li><p><strong>故障脉冲（武器）：</strong>改装武器的打击会干扰科技。以改装武器命中时，目标必须对抗你的职业DC尝试一次@Check[fortitude|against:class|options:inflicts:glitching]豁免，结果如下。</p>\n<p><strong>大成功</strong>该生物对故障脉冲改装免疫24小时。</p>\n<p><strong>成功</strong>该生物及其装备不受影响。</p>\n<p><strong>失败</strong>如果该生物具有科技特征，它陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障3}，持续1轮。否则，它持有的一件随机科技物品陷入故障3，持续1轮，优先从它正持握或拿着的物品中选择。</p>\n<p><strong>大失败</strong>如同失败，但故障3持续1分钟。</p></li></ul>"
     },
     "ZiyExMCbCKHwgbzh": {
       "name": "深度妄想 Heightened Paranoia",
@@ -7565,7 +7565,7 @@
     },
     "aezc7s7aGw8wJgAV": {
       "name": "主目标（专长） Primary Target",
-      "description": "<p>你获得主目标职业特性。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]职业特性。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7773,7 +7773,7 @@
     },
     "bWG3oy6TIqzikKvj": {
       "name": "热电相变 Thermoelectric Phase Change",
-      "description": "<p><strong>频率</strong>每10分钟一次。你改变魔法的能量输出类型。如果你的下个动作是施放一个没有持续时间、具有元素特征（气、土、火、金属、水或木）且只造成一种伤害类型的法术，则将其元素特征替换为另一种元素特征，并将其伤害类型替换为所选特征对应的一种伤害类型：气（电击或音波）、土（钝击或穿刺）、火（火焰）、金属（酸蚀或挥砍）、水（寒冷）、木（毒素）。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你改变魔法的能量输出类型。如果你的下个动作是施放一个没有持续时间、具有元素特征（气、土、火、金属、水或木）且只造成一种伤害类型的法术，则将其元素特征替换为另一种元素特征，并将其伤害类型替换为所选特征对应的一种伤害类型：气（电击或音波）、土（钝击或穿刺）、火（火焰）、金属（酸蚀或挥砍）、水（寒冷）、木（毒素）。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -7836,7 +7836,7 @@
     },
     "bsc9U8m4vFtUMCz3": {
       "name": "高科技医疗 High-Tech Medic",
-      "description": "<p>你能最大限度地利用有限的医疗用品。你可以在定制工具组中储存至多3件具有治疗特征或血清特征的物品。你获得以下新改装。</p><ul><li><p><strong>麻醉镇痛剂（医疗贴或血清）：</strong>除通常效果外，该物品使恶心状态值减少1。</p></li><li><p><strong>强效兴奋剂（医疗贴或血清）：</strong>除通常效果外，该物品使力竭或惊惧状态值减少1。</p></li><li><p><strong>防护分泌物（医疗贴或血清）：</strong>除通常效果外，该物品尝试一次DC 10的纯骰检定，以终止目标所受的一种持续伤害类型。</p></li><li><p><strong>恢复促进剂（医疗贴或血清）：</strong>除通常效果外，该物品赋予等于物品等级一半（向上取整）的快速回复，持续3轮。</p>\n</li></ul>"
+      "description": "<p>你能最大限度地利用有限的医疗用品。你可以在定制工具组中储存至多3件具有治疗特征或血清特征的物品。你获得以下新改装。</p><ul><li><p><strong>麻醉镇痛剂（医疗贴或血清）：</strong>除通常效果外，该物品使@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]状态值减少1。</p></li><li><p><strong>强效兴奋剂（医疗贴或血清）：</strong>除通常效果外，该物品使@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]或@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]状态值减少1。</p></li><li><p><strong>防护分泌物（医疗贴或血清）：</strong>除通常效果外，该物品尝试一次@Check[flat|dc:10|showDC:all]，以终止目标所受的一种持续伤害类型。</p></li><li><p><strong>恢复促进剂（医疗贴或血清）：</strong>除通常效果外，该物品赋予等于物品等级一半（向上取整）的快速回复，持续3轮。</p>\n</li></ul>"
     },
     "bw1u57AB9M5wA4eS": {
       "name": "内存矩阵 Memory Matrix",
@@ -8183,7 +8183,7 @@
     },
     "e0wydNtD4Z9FdlC8": {
       "name": "部署运动阻尼器 Deploy Motion Dampener",
-      "description": "<p><span class=\"action-glyph\">1</span>至<span class=\"action-glyph\">2</span></p><hr /><p>你启动外脑中的阻尼器，减缓运动并延展时间。你、你的外脑或你的一枚已部署地雷发出半径10尺的困难地形弥漫，持续轮数等于你的智力调整值。你和你的外脑不受以此方式创造的困难地形妨碍。</p>\n<p>你可以用2个动作部署运动阻尼器。如此做时，你将运动阻尼器部署在距你30尺内一个未被占据的空间。此隐蔽场固定不动，无法被移动。</p>"
+      "description": "<p><span class=\"action-glyph\">1</span>至<span class=\"action-glyph\">2</span></p><hr /><p>你启动外脑中的阻尼器，减缓运动并延展时间。你、你的外脑或你的一枚已部署地雷发出@Template[emanation|distance:10]的困难地形，持续轮数等于你的智力调整值。你和你的外脑不受以此方式创造的困难地形妨碍。</p>\n<p>你可以用2个动作部署运动阻尼器。如此做时，你将运动阻尼器部署在距你30尺内一个未被占据的空间。此隐蔽场固定不动，无法被移动。</p>"
     },
     "e1hc4pvbQXaHm27i": {
       "name": "长期隐蔽 Long-Term Concealment",
@@ -8543,7 +8543,7 @@
     },
     "fk8HA9J9hFGHhzxc": {
       "name": "白帽黑客 White Hat Hack",
-      "description": "<p><strong>触发</strong>你施放一个未被越狱效果调整的法术。</p>\n<p><strong>需求</strong>你的装备处于超频状态。</p><hr /><p>你是测试科技装备的电子防御以及抵御来袭攻击的专家，并且知道当这些防御不可避免地遭到突破时，如何利用多余的魔法能量来排除科技故障。你以你100尺内数量至多等于触发法术环级的科技生物或物品为目标。你将目标的故障状态减少触发法术环级的一半（最小为1）。在接下来一分钟内，受影响的目标掷骰从故障状态恢复的纯骰检定两次，并使用较高结果；这是一个幸运效果。</p>"
+      "description": "<p><strong>触发</strong>你施放一个未被越狱效果调整的法术。</p>\n<p><strong>需求</strong>你的装备处于超频状态。</p><hr /><p>你是测试科技装备的电子防御以及抵御来袭攻击的专家，并且知道当这些防御不可避免地遭到突破时，如何利用多余的魔法能量来排除科技@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]。你以你100尺内数量至多等于触发法术环级的科技生物或物品为目标。你将目标的故障状态减少触发法术环级的一半（最小为1）。在接下来一分钟内，受影响的目标掷骰从故障状态恢复的纯骰检定两次，并使用较高结果；这是一个幸运效果。</p>"
     },
     "flwl4q64nDA1cHWC": {
       "name": "血怒战纹 Visceral Warmask",
@@ -8879,7 +8879,7 @@
     },
     "hIEydYkQp6GTflk2": {
       "name": "记录法术执行 Log Spell Execution",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你将一个已执行法术的临时副本解码到你的法术缓存中。如果你的下个动作是从法术芯片或法术宝石中施法，则将该法术临时添加到你的法术缓存中。它会保存在你的法术缓存中，直到你使用@UUID[Compendium.sf2e-anachronism.actions.Item.oXWJZMspGhDK93Nz]将已准备的法术替换为记录的法术，或直到你下次施放记录法术执行。你只能使用此塑法记录出现在奥术法术列表中的法术。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你将一个已执行法术的临时副本解码到你的法术缓存中。如果你的下个动作是从<em>法术芯片</em>或<em>法术宝石</em>中施法，则将该法术临时添加到你的法术缓存中。它会保存在你的法术缓存中，直到你使用@UUID[Compendium.sf2e-anachronism.actions.Item.oXWJZMspGhDK93Nz]将已准备的法术替换为记录的法术，或直到你下次施放记录法术执行。你只能使用此塑法记录出现在奥术法术列表中的法术。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -9204,7 +9204,7 @@
     },
     "idc9BwZLnq2R4jXU": {
       "name": "天启爆炸 Apocalyptic Explosions",
-      "description": "<p>你制造最好的爆炸。每当你进行区域射击、自动射击、@UUID[Compendium.sf2e-anachronism.actions.Item.x1XORr76jCEEDJJV]或启动一枚手雷时，区域翻倍。</p>"
+      "description": "<p>你制造最好的爆炸。每当你进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]、@UUID[Compendium.sf2e-anachronism.actions.Item.6ctkxUnVwqooSvgg]、@UUID[Compendium.sf2e-anachronism.actions.Item.x1XORr76jCEEDJJV]或启动一枚手雷时，区域翻倍。</p>"
     },
     "ieR9nSO7oqamY1gJ": {
       "name": "感知生命 Sense Life",
@@ -9324,7 +9324,7 @@
     },
     "jTTxLWlSP47aZ5sk": {
       "name": "能量喷发 Energy Expulsion",
-      "description": "<p><strong>需求</strong>你的炮塔炮组造成能量伤害。</p><hr /><p>你定制了炮塔，使其发射爆炸性的能量冲击。用炮塔对一个目标进行一次远程打击。无论攻击结果如何，此次射击的额外能量都会在炮塔周围喷涌，对你所选的炮塔周围@Template[type:emanation|distance:10]，或以炮塔为起点的@Template[type:cone|distance:15]内的生物造成伤害。区域内所有生物都受到等于炮塔远程打击的伤害，进行@Check[reflex|against:class|basic]豁免，对抗你的职业DC。</p>",
+      "description": "<p><strong>需求</strong>你的炮塔炮组造成能量伤害。</p><hr /><p>你定制了炮塔，使其发射爆炸性的能量冲击。用炮塔对一个目标进行一次远程打击。无论攻击结果如何，此次射击的额外能量都会在炮塔周围喷涌，对你所选的炮塔周围@Template[emanation|distance:10]，或以炮塔为起点的@Template[cone|distance:15]内的生物造成伤害。区域内所有生物都受到等于炮塔远程打击的伤害，进行@Check[reflex|against:class|basic|options:area-effect]豁免，对抗你的职业DC。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -9402,8 +9402,8 @@
       ]
     },
     "jrFqZfBOKUmT5P3v": {
-      "name": "延长触及 Stretching Reach",
-      "description": "<p>你能利用自身的体型来扩大你的触及范围。当你持用一件需要双手持用且不具有长触及特征的近战武器时，你可以用一个交互动作来在通常的双手持握和延长双手伸展之间切换。你在延长伸展持用的武器获得10尺触及。</p>",
+      "name": "伸展触及 Stretching Reach",
+      "description": "<p>你能利用自己的体型来扩展触及范围。当你持用一把需要双手且不具有长触及特征的近战武器时，能以交互动作在常规的双手持握和延长的双手伸展之间切换。以延长的双手伸展方式持握的武器具有10尺触及。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -9566,7 +9566,7 @@
     },
     "kmDR5tYCvmty7uqD": {
       "name": "增强基础 Boosting the Basics",
-      "description": "<p>无论你的发明变得多么先进，你从不忽视基础。事实上，你甚至开发了一些改进来增强一些旧爱。</p><ul><li><p>当你将大爆炸改装应用于一件物品时，如果为爆发或锥形，则你增加物品半径10尺（而非5尺）；如果为线形，你增加区域20尺（而非10尺）。</p></li><li><p>当你将碉堡克星改装应用于一件物品时，你增加5点额外伤害（总共10点额外伤害，而非5点）。</p></li><li><p>当你将制伏改装应用于一件物品时，如果攻击为重击或被物品伤害的生物在豁免上大失败，则该生物还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}。</p></li><li><p>当你将长距推进器改装应用于一件物品时，你增加物品射程或射程增量60尺（而非30尺）。</p></li><li><p>当你将磁力悬浮器改装应用于一件物品时，穿戴者获得20尺飞行速度（而非10尺）。</p></li><li><p>当你将故障排除改装应用于一件物品时，你减少其2点故障状态值（而非1点）。</p></li></ul>"
+      "description": "<p>无论你的发明变得多么先进，你从不忽视基础。事实上，你甚至开发了一些改进来增强一些旧爱。</p><ul><li><p>当你将大爆炸改装应用于一件物品时，如果为爆发或锥形，则你增加物品半径10尺（而非5尺）；如果为线形，你增加区域20尺（而非10尺）。</p></li><li><p>当你将碉堡克星改装应用于一件物品时，你增加5点额外伤害（总共10点额外伤害，而非5点）。</p></li><li><p>当你将制伏改装应用于一件物品时，如果攻击为重击或被物品伤害的生物在豁免上大失败，则该生物还会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}。</p></li><li><p>当你将长距推进器改装应用于一件物品时，你增加物品射程或射程增量60尺（而非30尺）。</p></li><li><p>当你将磁力悬浮器改装应用于一件物品时，穿戴者获得20尺飞行速度（而非10尺）。</p></li><li><p>当你将@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]排除改装应用于一件物品时，你减少其2点故障状态值（而非1点）。</p></li></ul>"
     },
     "kpQcCjZbCAKnQ5qW": {
       "name": "魔法救主 Magical Savior",
@@ -9708,7 +9708,7 @@
     },
     "m1nUqHjAIL5pDtaY": {
       "name": "粗制护甲 Roughcast Armor",
-      "description": "<p>你是用废料打造护甲的能手。每日准备期间，你可以查阅配方册中一个不高于你等级的护甲升级配方。直到你的下一次每日准备，每当你施放<em>废品护甲</em>时，你都可以安装此升级，即使没有空闲的升级槽。如果你在工艺达到大师，你会获得所穿戴的任何<em>废品护甲</em>的护甲专精效果。</p>",
+      "description": "<p>你是用废料打造护甲的能手。每日准备期间，你可以查阅配方册中一个不高于你等级的护甲升级配方。直到你的下一次每日准备，每当你施放@UUID[Compendium.sf2e-anachronism.spells.Item.oSFO8npwL2vKDdxm]时，你都可以安装此升级，即使没有空闲的升级槽。如果你在工艺达到大师，你会获得所穿戴的任何<em>废品护甲</em>的护甲专精效果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -10637,7 +10637,7 @@
     },
     "rhxjzSS4g9SQbJl9": {
       "name": "粗制武器 Roughcast Weapons",
-      "description": "<p>你拼凑的武器更大、更凶猛，也更破烂。在每日准备期间，你可以查阅配方书中一个等级不高于你的武器强化模块配方。直到下次每日准备，每当你施放<em>废品武器</em>时，你都可以装设此强化模块，即使没有空闲强化插槽。如果你的手艺为大师，你便可使用通过<em>废品武器</em>创造的武器的重击专精效果。</p>",
+      "description": "<p>你拼凑的武器更大、更凶猛，也更破烂。在每日准备期间，你可以查阅配方书中一个等级不高于你的武器强化模块配方。直到下次每日准备，每当你施放@UUID[Compendium.sf2e-anachronism.spells.Item.amWAlEKTNuBAgj5m]时，你都可以装设此强化模块，即使没有空闲强化插槽。如果你的手艺为大师，你便可使用通过<em>废品武器</em>创造的武器的重击专精效果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -10688,7 +10688,7 @@
     },
     "rsm6raHzT5VkiimX": {
       "name": "轰鸣引导加载 Booming Bootloader",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你召唤的生物伴随着出人意料的喧响与炫目的破坏现身。如果你的下个动作是施放具有召唤特征的法术，则召唤生物周围@Template[type:emanation|distance:10]内的所有生物，受到所施法术每环@Damage[1d4[sonic]|options:area-damage]的伤害，并以基础强韧豁免对抗你的法术DC。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你召唤的生物伴随着出人意料的喧响与炫目的破坏现身。如果你的下个动作是施放具有召唤特征的法术，则召唤生物周围@Template[emanation|distance:10]内的所有生物，受到所施法术每环@Damage[1d4[sonic]|options:area-damage]的伤害，并以基础@Check[fortitude|against:spell|basic|options:area-effect]豁免对抗你的法术DC。</p>"
     },
     "ruiw4DcY40C58F8f": {
       "name": "海胆 Urchin",
@@ -11101,7 +11101,7 @@
     },
     "tSyGA5F9nuPP1nnN": {
       "name": "变形阵列 Alteration Array",
-      "description": "<p>你的纳米体将你的身体塑造成一种流体武器，具有你所需的自定义特征。当你使用此动作时，你获得一种纳米体无武装攻击，持续1分钟。你的纳米体无武装攻击造成1d6伤害，具有科技特征，属于搏击武器组。当你使用此动作时，从钝击、穿刺或挥砍中选择，并选择以下特征中的两个：娴熟特征、叠劲特征、拆毁特征、推撞特征或摔绊特征。你的纳米体无武装攻击造成该类型的伤害并具有这些特征。</p><hr /><p><strong>特殊</strong>你可以将变形阵列作为自由动作使用，触发为你投掷先攻时，而不使用装备阵列。</p>",
+      "description": "<p>你的纳米体将你的身体塑造成一种流体武器，具有你所需的自定义特征。当你使用此动作时，你获得一种纳米体无武装攻击，持续1分钟。你的纳米体无武装攻击造成1d6伤害，具有科技特征，属于搏击武器组。当你使用此动作时，从钝击、穿刺或挥砍中选择，并选择以下特征中的两个：娴熟特征、叠劲特征、拆毁特征、推撞特征或摔绊特征。你的纳米体无武装攻击造成该类型的伤害并具有这些特征。</p><hr /><p><strong>特殊</strong>你可以将变形阵列作为自由动作使用，触发为你投掷先攻时，而不使用@UUID[Compendium.sf2e-anachronism.actions.Item.qeB3FN9AcGzEICjE]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -11275,7 +11275,7 @@
     },
     "uJ8vngvIfDcOFDZy": {
       "name": "机动外皮层 Mobile Exocortex",
-      "description": "<p>你获得机动外皮层职业特性（第39页）。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.ljkwlEYfP5PsPkFI]职业特性（第39页）。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -11463,7 +11463,7 @@
     },
     "vLfN1EomD1AehEm6": {
       "name": "改造 Modify",
-      "description": "<p>你获得改造职业特性。此外，你可以改造自己的外皮层（如外皮层职业特性所述），并获得该外皮层赋予的独特改造。</p><hr /><p><strong>特殊</strong>如果你至少10级，你可以第二次选择此专长，以获得伤害定制职业特性。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.GiwPGmhyIApkifqK]职业特性。此外，你可以@UUID[Compendium.sf2e-anachronism.actions.Item.uVDYsnxq3hNNtYB2]自己的@UUID[Compendium.sf2e-anachronism.class-features.Item.23Km290iJ9SNG7w1]（如外皮层职业特性所述），并获得该外皮层赋予的独特改造。</p><hr /><p><strong>特殊</strong>如果你至少10级，你可以第二次选择此专长，以获得@UUID[Compendium.sf2e-anachronism.class-features.Item.lj6Hva7QrwOhPlGD]职业特性。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -11548,7 +11548,7 @@
     },
     "vpuzqeIPIDlxd2If": {
       "name": "机械师才智 Mechanic's Ingenuity",
-      "description": "<p>你获得机械师才智职业特性（第39页）。不过你是在6级和14级获得所列增益。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.I646B151RjCw5OIx]职业特性（第39页）。不过你是在6级和14级获得所列增益。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -11583,7 +11583,7 @@
     },
     "w3yI7Iipbx67HXoK": {
       "name": "修复阵列 Repair Array",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体缝合伤口。你或你10尺内的另一个生物获得等于你等级一半的快速治疗，持续1分钟，然后临时免疫修复阵列24小时。如果该生物受到电击伤害，快速治疗立即结束。</p>",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你的纳米体缝合伤口。你或你10尺内的另一个生物获得等于你等级一半的快速治疗，持续1分钟，然后临时免疫修复阵列24小时。如果该生物受到电击伤害，快速治疗立即结束。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.bOS1wS9snUG7Qug6]</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12249,7 +12249,7 @@
     },
     "zSFQxqmf97ReeU2C": {
       "name": "机械师入门 Mechanic Dedication",
-      "description": "<p>你获得定制工具组和外皮层职业特性，但你不能改造你的外皮层，并且你不会获得由你的外皮层赋予的独特改装。你在计算机和手艺上受训。如果你已经在计算机和手艺上受训，则改为自选另一项技能受训。你还在机械师职业DC上成为受训。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.class-features.Item.lUOqKCSOxNxbvJfx]和@UUID[Compendium.sf2e-anachronism.class-features.Item.23Km290iJ9SNG7w1]职业特性，但你不能@UUID[Compendium.sf2e-anachronism.actions.Item.uVDYsnxq3hNNtYB2]你的外皮层，并且你不会获得由你的外皮层赋予的独特改装。你在计算机和手艺上受训。如果你已经在计算机和手艺上受训，则改为自选另一项技能受训。你还在机械师职业DC上成为受训。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12590,8 +12590,8 @@
       "description": "<p>只要懂得其中的诀窍，就能在深沼（Deepmarsh）浓稠浑浊的水中穿行。你忽略由沼泽和下水道造成的困难地形与不平地面。在水中战斗时，你不会因没有游泳速度而陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。如果你具有游泳速度，在水下游泳时可以忽略非魔法的困难地形，但不能忽略极难地形。</p>"
     },
     "4f8Hkqza525loIO0": {
-      "name": "温度调节系统 Temp-Regulators",
-      "description": "<p>你在机体各处安装了复杂的液冷管道与隔热材料，以确保敏感的内部部件保持恒温；传感器也会持续调节这些部件，保障你的安全。你获得等于你等级一半的火焰抗力与寒冷抗力。</p>"
+      "name": "温度调节器 Temp-Regulators",
+      "description": "<p>你在整个机体中都安装了一套复杂的液冷管与隔热材料，确保精密的内部部件维持恒定的温度；此外还装了传感器，通过不断调节这些部件来保障你的安全。你获得对抗火焰和寒冷的抗力，数值等同于你的等级的一半。</p>"
     },
     "4vrkc5GqQo5kjvlV": {
       "name": "不再屈服 Never Again",
@@ -12694,7 +12694,7 @@
     },
     "7cMAY8OsAyNUrOha": {
       "name": "电磁脉冲 Electromagnetic Pulse",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你在半径30尺的弥漫范围内释放强大的电磁脉冲。范围内每个科技生物、危害和物品都必须尝试进行强韧豁免，对抗你的职业DC或法术DC中较高者。你、你的盟友、你的装备以及盟友的装备均不会被此次电磁脉冲伤害。</p><hr /><p><strong>大成功</strong>目标不受影响。</p>\n<p><strong>成功</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障1}。</p>\n<p><strong>失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障2}。</p>\n<p><strong>大失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障3}。</p>"
+      "description": "<p><strong>频率</strong> 每天一次</p><hr /><p>你对30尺弥漫区域释放出强力的EMP。区域内的每个科技生物、危害和物品都必须尝试强韧豁免，对抗你的职业DC或法术DC中的较高者。你、你的盟友、你的装备和你的盟友的装备不会被这场EMP所伤害。</p><hr /><p><strong>大成功</strong> 该目标不受影响。</p>\n<p><strong>成功</strong> 该目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 1}。</p>\n<p><strong>失败</strong> 该目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 2}。</p>\n<p><strong>大失败</strong> 该目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 3}。</p>"
     },
     "7fr2AHZ8Su2hHRnC": {
       "name": "短跑健将 Sprinter",
@@ -12760,7 +12760,7 @@
     },
     "8U2dYWDZOwT6PZmd": {
       "name": "操纵故障 Manipulate Glitch",
-      "description": "<p><strong>频率</strong>每轮一次</p>\n<p><strong>需求</strong>你与一个具有故障状态的生物、危害或物品邻接。</p><hr /><p>你知道如何操纵高科技程序和复杂机械中的错误，增强或减轻由此产生的故障。你可以使需求中所述目标的故障状态值增加1或降低1。</p><hr /><p><strong>特殊</strong>如果你具有自主机器人的维修传承，可以对至多30尺外的目标使用操纵故障。</p>"
+      "description": "<p><strong>频率</strong> 每轮一次</p>\n<p><strong>需求</strong> 你与具有故障状态的生物、危害或物品相邻</p><hr /><p>你懂得如何操纵高科技程序与复杂机械中的错误，从而放大或减轻由此产生的故障。你能将需求目标的故障状态的数值增加或降低1点。</p><hr /><p><strong>特殊</strong> 若你具有维修型SRO传承，则能对至多30尺远的目标使用操纵故障。</p>"
     },
     "8WhINLRVJsFFetLc": {
       "name": "保命魔法 Life Preserver",
@@ -12823,8 +12823,8 @@
       "description": "<p>你将一部分血液导入武器，强化下一次打击。在你的回合结束前，第一次成功以打击命中一个生物时，该目标便染上你的血液，持续1分钟。你的法术只要以任何染有你血液的生物为目标，射程便加倍。此外，你无需视线便能以法术指定它们为目标，但仍然需要效果线。</p><hr /><p><strong>特殊</strong>如果你正在受到持续流血伤害，染血攻击便是一个自由动作。</p>"
     },
     "9vudQCqUoiIhz30E": {
-      "name": "抗拒过往 Defy the Past",
-      "description": "<p><strong>触发</strong>你即将尝试对抗一个心灵效果的豁免检定，但尚未掷骰。</p><hr /><p>你紧握一件前世的纪念物，那是你获得自我意识、以如今的自己觉醒之前的岁月。面对不公时，它助你抗争；心生怀疑时，它坚定你的信心，也提醒你，独立自主本身便是奇迹。直到你的下个回合开始，你对抗心灵效果的豁免检定获得+1环境加值。此加值同样适用于触发此次反应的豁免。</p>"
+      "name": "蔑视过往 Defy the Past",
+      "description": "<p><strong>触发</strong> 你尝试豁免检定对抗心灵效果，但你还未掷骰</p><hr /><p>你紧紧握着一件来自过往生活的纪念物；所谓过往的生活，就是你获得自我意识、觉醒为真正的自己之前的那段时光。你用它来支持自己面对不义时的反抗，在自我怀疑时提振信心，也提醒自己：你的独立本身就是一个奇迹。直至你的下个回合开始为止，你在对抗心灵效果的豁免中获得+1点环境加值。该加值也适用于触发豁免。</p>"
     },
     "A1s0AASv6uK4PJLg": {
       "name": "检修核心 Troubleshooting Core",
@@ -12880,7 +12880,7 @@
     },
     "Am5Qq8xyM5JTxPI3": {
       "name": "充电端口 Charging Port",
-      "description": "<p>你将充电站整合进机体，能够用自身为耗尽的电池充电。此外，你可以随意将@UUID[Compendium.sf2e-anachronism.spells.Item.5y70IWhVV6bVjC9N]戏法作为奥术内在法术施放。戏法的环级会提升至你等级的一半，向上取整。</p>"
+      "description": "<p>你的机体集成了充电站，让你能够用自己的身体给耗尽的电池重新充电。此外，你还能以奥术内在法术随意施放@UUID[Compendium.sf2e-anachronism.spells.Item.5y70IWhVV6bVjC9N]戏法。该戏法会升阶至你的等级一半的环级（向上取整）。</p>"
     },
     "At6rmMx9pOT3zZeZ": {
       "name": "伸展打击 Stretchy Strike",
@@ -12950,12 +12950,12 @@
       "description": "<p>即使环境发生了变化，你仍善于将其为己所用：抓起身边的东西，制作自己的工具、庇护所，以及此刻所需的防护。别人还在费力寻找躲避敌方火力的掩体时，你已能用最简陋的材料拼出安全之所。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.9S5mBcJujWOYCE6j]通用专长。如果在自然环境中搭建路障，它会在两回合后散架，而非在你的下个回合结束时散架。</p>"
     },
     "CwMvDAe4c0BWXGWi": {
-      "name": "武器挂架 Weapon Mount",
-      "description": "<p>你的身体整合了一个能固定单手武器的挂架。你可以用@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]活动，将武器安装进挂架或从中卸下。你始终视为持用挂架中安装的武器。安装的武器不能被卸武、丢弃或偷走。</p>\n<p>选择一种能安装到武器挂架上的常见商用型简易武器。游戏开始时，它便已安装在挂架中。你无需花费信用点购买这件起始武器，但仍须购买它所需的弹药。</p><hr /><p><strong>特殊</strong>如果你具有自主机器人的战斗员传承，可以改为在挂架中安装一把单手军用武器或一把双手武器。</p>"
+      "name": "武器支架 Weapon Mount",
+      "description": "<p>你的身上集成了一个能容纳一把单手武器的武器支架。你能使用@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]行动来安装（或卸载）一件武器到该武器支架上。你总是持用着安装在你的武器支架上的武器。安装上的武器无法被卸武、被丢下或被盗窃。</p>\n<p>选择一把可以被你安装到自己的武器支架上的常见商用型简易武器。你可以在该武器已经安装在武器支架上的状态下开始游戏。你不需要为购买这把起始武器而支付信用点，但你需要购买它需要的任何弹药。</p><hr /><p><strong>特殊</strong> 若你具有战斗型SRO传承，则能改为安装一把单手军用武器或一把双手武器到你的武器支架上。</p>"
     },
     "D2FqmplfGS8daPaz": {
-      "name": "全景光学 360 Optics",
-      "description": "<p>为提高存活几率，你安装了能够提供周围360度视野的视觉传感器。你不会因生物夹击你而对其处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
+      "name": "360度视野 360 Optics",
+      "description": "<p>为了提高生存几率，你安装了视觉传感器，能提供周围环境的360度视野。你不会由于生物对你进行夹击而陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]状态。</p>"
     },
     "D5JKOzVkwoyXJ0gd": {
       "name": "抗神意志 Anti-Theist Resistance",
@@ -13022,7 +13022,7 @@
     },
     "DmW9oGoMGKMkvlXO": {
       "name": "机械韧性 Mechanical Resilience",
-      "description": "<p>你的机械身体比其他活物更能抵抗病患。你对抗疾病、毒素和辐射的豁免检定获得+1环境加值。</p>"
+      "description": "<p>你的机械身躯比其他活物更能抵御疾患。你在对抗疾病、毒素和辐射的豁免检定中获得+1点环境加值。</p>"
     },
     "DxjezFKQ2YlQUy7F": {
       "name": "锥角精通 Horn-Cone Mastery",
@@ -13383,8 +13383,8 @@
       "description": "<p><span class=\"action-glyph\">1 </span>至<span class=\"action-glyph\"> 2</span></p>\n<p><strong>频率</strong>每小时一次</p><hr /><p>大部分由机械构成的身体让你能以惊人速度移动，转瞬穿越长距离。行走两次。你可以将此活动的动作数增加至2，改为行走至多四次。</p><hr /><p><strong>特殊</strong>如果你具有GG-OS框架血统专长，在诡速冲刺的持续时间内，各项速度还会获得+10尺状态加值。</p>"
     },
     "LnfT5dKyaBoslLpj": {
-      "name": "根权限（自主机器人） Root Access (SRO)",
-      "description": "<p>你与机器打交道颇有心得，即使是没有自我意识的机器，也能像老朋友一样交流。你可以每天一次以4环奥术内在法术的形式施放@UUID[Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT]。</p>"
+      "name": "根权限 Root Access (SRO)",
+      "description": "<p>你对付机器很有一套，所以即使对方没有自我意识，你也能像跟老朋友一样同它们交流。每日1次，你能以奥术内在法术施放4环级的@UUID[Compendium.sf2e-anachronism.spells.Item.Nf6GqoHkNbfWJDQT]。</p>"
     },
     "LrO2EjxINjvKIUq6": {
       "name": "巧思发明家 Ingenious Inventor",
@@ -13448,7 +13448,7 @@
     },
     "MzEI9Vb5PdXqLz8f": {
       "name": "难以解读 Unreadable",
-      "description": "<p>你的脸，如果你有脸，表达情绪的方式与大多数生物不同，使别人难以看穿你的意图与情绪。你的欺骗技能变为受训。此外，你进行[[/act create-a-diversion]]及说谎的欺骗检定获得+1环境加值。如果你会自动在欺骗技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。</p>"
+      "description": "<p>你的脸（如果你有的话）表达情绪的方式和大多数生物都不同，别人很难读懂你的意图和情绪。你的欺骗熟练度变为受训。此外，你还会在[[/act create-a-diversion]]和说谎的欺骗检定中获得+1点环境加值。若你的欺骗熟练度已经自动提升至受训（比如通过你的背景或职业），则改为让你自选的一项技能熟练度提升至受训。</p>"
     },
     "N5GJdLrVfgkHd4hz": {
       "name": "专注痴迷的研究者 Hyperfixated Researcher",
@@ -13496,8 +13496,8 @@
       ]
     },
     "O8co1ObQmkk6S4w8": {
-      "name": "医疗纳米机械 Medical Nanites",
-      "description": "<p>你擅长制造并运用纳米机械，治疗各种病症。你获得注入纳米机械动作。</p><hr /><p><strong>特殊</strong>如果你具有自主机器人的医护传承，可以每10分钟一次使用注入纳米机械。</p>"
+      "name": "医疗纳米机器 Medical Nanites",
+      "description": "<p>你擅长制造和使用纳米机器，能用它来治疗多种病症。你获得注入纳米机器动作。</p><hr /><p><strong>特殊</strong> 若你具有医疗型SRO传承，则能够每10分钟使用一次注入纳米机器。</p>"
     },
     "O9vr3SRZJPlotj5t": {
       "name": "蓝色情绪 Blue Mood",
@@ -13587,8 +13587,8 @@
       ]
     },
     "Pk9jiPCYkcpsrmuf": {
-      "name": "额外手臂 Additional Arms",
-      "description": "<p>你在机体上额外安装一对手臂。</p><hr /><p><strong>特殊</strong>你可以多次选择此专长，每次额外获得一对手臂。</p>"
+      "name": "额外肢体 Additional Arms",
+      "description": "<p>你在机体上安装一对额外的手臂。</p><hr /><p><strong>特殊</strong> 你能多次选取该专长，每次选取都会获得一对额外手臂。</p>"
     },
     "PnmOoZgPaEUZiPlc": {
       "name": "闪粉四散 Glitter Everywhere",
@@ -13754,7 +13754,7 @@
     },
     "Rrl2NPYekwkurnwZ": {
       "name": "区域防御者 Area Defender",
-      "description": "<p>你能用盾牌保护自己免受爆炸和其他区域攻击。除了通常的触发条件，只要你已举盾，即将受到区域效果的物理伤害时，也能使用盾牌格挡反应，即使该效果不是攻击。如此做时，如果你处于任何盟友与伤害来源之间，便为这些盟友阻止至多等于盾牌硬度的伤害。伤害来源指线形或锥形的起点，或爆发或弥漫的中心。</p>\n<p>如果你能够在即将受到一次攻击的能量伤害时盾牌格挡，例如具有能量防御者专长，或持有带格挡特征的盾牌，便可以使用区域防御者，对造成能量伤害的区域效果进行盾牌格挡。</p>",
+      "description": "<p>你能用盾牌保护自己免受爆炸和其他区域攻击。除了通常的触发条件，只要你已举盾，即将受到区域效果的物理伤害时，也能使用@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]反应，即使该效果不是攻击。如此做时，如果你处于任何盟友与伤害来源之间，便为这些盟友阻止至多等于盾牌硬度的伤害。伤害来源指线形或锥形的起点，或爆发或弥漫的中心。</p>\n<p>如果你能够在即将受到一次攻击的能量伤害时盾牌格挡，例如具有@UUID[Compendium.sf2e-anachronism.feats.Item.se9TxluLwAWMGbsc]专长，或持有带格挡特征的盾牌，便可以使用区域防御者，对造成能量伤害的区域效果进行盾牌格挡。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13814,12 +13814,12 @@
       "description": "<p>你总有一种理解观众的非凡天赋。如果目标对你的态度是不关心或更好，你对其进行[[/act sense-motive rollOption=\"know-your-audience\"]]的察觉检定获得+2环境加值。</p>"
     },
     "SxC0caVZNz4vsxZM": {
-      "name": "越野行进 Off-Road Transport",
-      "description": "<p>你拥有重型履带、轮子或附肢，能够轻松通过崎岖表面。你忽略植物、岩石和垃圾造成的困难地形，以及泥土、植物、岩石和垃圾构成的不平地面。</p>"
+      "name": "越野机动 Off-Road Transport",
+      "description": "<p>你装上了重型履带、车轮或附肢，使你能轻松穿行于不平整的地面。你忽略由于植物、岩石和垃圾造成的困难地形，以及泥土、植物、岩石和垃圾构成的不稳地面。</p>"
     },
     "T5F4xnXbeg5HqrQn": {
-      "name": "电磁操纵 Electromagnetic Manipulation",
-      "description": "<p>你在机体中安装了强力电磁铁，能够远程移动和操纵物品。你可以用一个具有专注特征的单动作，将30尺内一个无人携带、负载不超过1，且具有科技特征或由金属制成的物体，移动到30尺内任意位置。</p>\n<p>此外，如果你尝试对具有科技特征或由金属制成的物品[[/act disarm]]，你无需空手，并且可以在30尺范围内尝试卸武。</p><hr /><p><strong>特殊</strong>如果你具有自主机器人的战斗员或工人传承，你移动此类物体及对其卸武的范围增加至60尺。</p>"
+      "name": "电磁操控 Electromagnetic Manipulation",
+      "description": "<p>你在机体里装了一台强力电磁铁，可以用它在远处移动和摆弄物品。你能移动1件负载为1B或更轻、具有科技特征或由金属制成、且位于30尺距离内的无主物体，以具有专注特征的单动作将其移动至30尺内的任意位置。</p>\n<p>此外，若你尝试对一件具有科技特征或由金属制成的物品进行[[/act disarm]]，则不需要具有空着的手也能这么做，而且你能以30尺的射程尝试卸武。</p><hr /><p><strong>特殊</strong> 若你具有战斗型SRO或劳工型SRO传承，则会将移动此类物体的范围和卸武此类物体的射程增加至60尺。</p>"
     },
     "TDphpBKl58Yj0iMV": {
       "name": "死亡默然 Death's Indifference",
@@ -13827,7 +13827,7 @@
     },
     "TY7Jtspbyg5ALLgS": {
       "name": "炫耀成性 Show-Off",
-      "description": "<p>炫耀不只是你的行为，更是你本性的一部分。你可以使用表演来[[/act demoralize skill=performance]]、[[/act lie skill=performance]]或[[/act make-an-impression skill=performance]]。如果你刚做出令人赞叹的举动，例如在攻击、豁免或检定中掷出大成功，壮举的余韵未散，你的表演检定获得+2环境加值，持续1分钟。某个举动是否足够惊艳、值得赋予此加值，由GM最终决定。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.JNIAimpO48hgxhfN]{效果：炫耀成性}</p>"
+      "description": "<p>炫耀不只是你的行为，更是你本性的一部分。你可以使用表演来[[/act demoralize skill=performance]]、[[/act lie skill=performance]]或[[/act make-an-impression skill=performance]]。如果你刚做出令人赞叹的举动，例如在攻击、豁免或检定中掷出大成功，壮举的余韵未散，你的表演检定获得+2环境加值，持续1分钟。某个举动是否足够惊艳、值得赋予此加值，由GM最终决定。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.JNIAimpO48hgxhfN]</p>"
     },
     "TilhFOG89jo02XsE": {
       "name": "滑溜黏液 Slick Mucus",
@@ -13908,7 +13908,7 @@
     },
     "Wc0MPfCQkXe8FWZV": {
       "name": "甩脱 Shake 'Em Off",
-      "description": "<p><strong>需求</strong>你正在驾驶载具。</p><hr /><p>你毫无规律地驾驶，左右急转或忽快忽慢。对抗你所驾载具上一个生物的强韧DC，尝试一次驾驶检定。</p><hr /><p><strong>大成功</strong>你将该生物向自选方向移动至多5尺，且它会@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。如果它正在攀爬载具外部，你改为将它甩下载具。</p>\n<p><strong>成功</strong>该生物倒地；如果它正在攀爬载具外部，则被甩下载具。</p>\n<p><strong>大失败</strong>载具上的随机一位盟友倒地。</p>",
+      "description": "<p><strong>需求</strong>你正在驾驶载具。</p><hr /><p>你毫无规律地@Check[piloting|defense:fortitude]，左右急转或忽快忽慢。对抗你所驾载具上一个生物的强韧DC，尝试一次驾驶检定。</p><hr /><p><strong>大成功</strong>你将该生物向自选方向移动至多5尺，且它会@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]。如果它正在@UUID[Compendium.pf2e.actionspf2e.Item.pprgrYQ1QnIDGZiy]载具外部，你改为将它甩下载具。</p>\n<p><strong>成功</strong>该生物倒地；如果它正在攀爬载具外部，则被甩下载具。</p>\n<p><strong>大失败</strong>载具上的随机一位盟友倒地。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13955,8 +13955,8 @@
       ]
     },
     "Y7tt91gYxRr46GPt": {
-      "name": "自主机器人学识 Sro Lore",
-      "description": "<p>如同许多自主机器人（SRO），你珍视生命的奇迹，相信所有造物都值得尊重。你在手艺和自然上受训。如果你本会自动在其中一项技能上受训（例如通过背景或职业），你改为在一项自选技能上受训。</p>\n<p>你还获得针对自主机器人学识的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}通用专长。</p>"
+      "name": "SRO学识 Sro Lore",
+      "description": "<p>和许多SRO一样，你珍视生命的奇迹，并相信所有造物都值得尊重。你的手艺和自然熟练度变为受训。若你在这两种技能中的任意一项已经自动提升至受训（比如通过你的背景或职业），则改为让你自选的一项技能熟练度提升至受训。</p>\n<p>你还会获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]通用专长，用于SRO学识。</p>"
     },
     "YOGXzGaGwOmx10dx": {
       "name": "耀眼闪光 Blinding Light",
@@ -14001,7 +14001,7 @@
     },
     "YrECz496dqJ1TBWQ": {
       "name": "光学升级 Optical Upgrade",
-      "description": "<p>你在躯体中安装了先进的光学感应器，经过校准，可在欠佳光照下运作。你获得昏暗视觉。</p><hr /><p><strong>特殊</strong>你可以第二次选择此专长。如此做时，你获得黑暗视觉。</p>"
+      "description": "<p>你在自己的机体内安装了先进的光学传感器，经过校准后在欠佳的光照条件下也能正常工作。你获得昏暗视觉。</p><hr /><p><strong>特殊</strong> 你能第二次选取该专长。当你这么做时，你会获得黑暗视觉。</p>"
     },
     "YrbIMQp0BTMdK1Jk": {
       "name": "密织肌肉 Dense Weave Musculature",
@@ -14034,8 +14034,8 @@
       ]
     },
     "ZBbA9yOnS87VHnc3": {
-      "name": "加固机架 Reinforced Chassis",
-      "description": "<p>你拥有加固机架，能保护躯体免受伤害，且不妨碍动作或增大体型。每日准备期间，你可以在外部机架上施加特制涂层与额外加固。这层涂层赋予你等于等级一半（向上取整）的硬度。每天首次被重击造成伤害，或生命值降至一半或更低时，涂层脱落，你失去此专长赋予的硬度，直到下次每日准备。</p>"
+      "name": "加固底盘 Reinforced Chassis",
+      "description": "<p>你有个加固底盘，能在不干扰你移动、也不增大你体型的前提下保护你的机体。在你进行每日准备时，能在外底盘上涂抹特殊配方的涂层或添加额外的加固材料。这种涂层会赋予你硬度，数值等同于你的等级的一半（向上取整）。每日你第一次由于重击而承受伤害或者生命值降低至一半或更少时，这种涂层便会遭到损耗，使得你失去该专长提供的硬度，直至你再次进行每日准备为止。</p>"
     },
     "ZCUlkA6hxTljqfMX": {
       "name": "不懈滚行 Relentless Roller",
@@ -14066,7 +14066,7 @@
     },
     "a94ZPHt2O6in4EHk": {
       "name": "悬浮高手 Hover Pro",
-      "description": "<p>每当你使用具有穿梭特征的动作时，如果你正驾驶悬浮滑板，可以用驾驶动作替代行走动作。此外，驾驶悬浮滑板期间，你可以使用滑板的速度代替自身速度进行[[/act leap]]，并在[[/act high-jump]]或[[/act long-jump]]时，用驾驶检定代替运动检定。如果你大失败且将会@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}，你还会被甩下滑板。</p>",
+      "description": "<p>每当你使用具有穿梭特征的动作时，如果你正驾驶悬浮滑板，可以用@UUID[Compendium.pf2e.actionspf2e.Item.uS3qDAgOkZ7b8ERL]动作替代行走动作。此外，驾驶@UUID[Compendium.sf2e-anachronism.rulebook-bestiaries.Actor.9aA9Y0XDjCKh3DdW]期间，你可以使用滑板的速度代替自身速度进行@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]，并在[[/act high-jump skill=piloting]]或[[/act long-jump skill=piloting]]时，用驾驶检定代替运动检定。如果你大失败且将会@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]，你还会被甩下滑板。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14158,7 +14158,7 @@
     },
     "brur2xO8fQIBWmas": {
       "name": "阿卡西备份 Akashic Backup",
-      "description": "<p>你不断进化的意识中有一点火花，使你能为觉醒的心智和躯体建立备份。你可以每日一次以8环异能内在法术施放@UUID[Compendium.sf2e-anachronism.spells.Item.f98vwzcdxafum8ln]。</p>"
+      "description": "<p>在你不断演化的意识里有一点火花，使你能为觉醒的心智与身体创建一份备份。每日1次，你能以异能内在法术施放8环级的@UUID[Compendium.sf2e-anachronism.spells.Item.f98vwzcdxafum8ln]。</p>"
     },
     "bvKTmO6DfZMYca9H": {
       "name": "不灭决心 Determination Undimmed",
@@ -14285,8 +14285,8 @@
       ]
     },
     "dcHpXTyMjtOwsrXO": {
-      "name": "紧缩机架 Coarctated Frame",
-      "description": "<p>你调整躯体以适应狭窄空间，能够惊人地扭曲身体。你获得@UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]{迅速挤入}与@UUID[Compendium.pf2e.feats-srd.Item.5I97q0FfAeXcUQhs]{灵巧爬行}技能专长，即使不满足其先决条件。</p>"
+      "name": "收窄机体 Coarctated Frame",
+      "description": "<p>你调整了自己的机体，以便挤进狭窄的空间，此外你还能做出令人惊叹的扭曲变形。你获得@UUID[Compendium.pf2e.feats-srd.Item.3G8xUlgCjRmRJNfP]和@UUID[Compendium.pf2e.feats-srd.Item.5I97q0FfAeXcUQhs]技能专长（即便你不满足专长先决条件也能获取）。</p>"
     },
     "ddlozAEqoOI8ZsUU": {
       "name": "助推反冲 Booster Rip",
@@ -14508,8 +14508,8 @@
       "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>需求</strong>你正持用一件造成物理伤害的武器。</p><hr /><p>你将有毒的胃液涂在武器或其弹药上，效力持续至你的下一回合结束。持续时间内，你下次以符合需求的武器成功打击生物时，若该打击造成伤害，你对目标额外造成1d4毒素伤害。3级及之后每升2级，此伤害增加1d4。</p>"
     },
     "iYm5GzUfaxMh9SFw": {
-      "name": "强化治疗回路 Empower Healing Circuits",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你对自我的信心几近鲁莽，将额外能量输送至治疗回路，迫使其发挥极限效能。1分钟内，你获得快速治疗10。此外，持续时间内，第一次有来源本应为你恢复数值不定的生命值时，该来源改为恢复可能的最大生命值。</p>"
+      "name": "增强愈合电路 Empower Healing Circuits",
+      "description": "<p><strong>频率</strong> 每天一次</p><hr /><p>你对自己的存在确信到近乎鲁莽的地步，于是把额外的动力输送给愈合电路，逼它们运转到极限。在1分钟内，你获得快速治疗10。此外，在持续时间内，当某个来源第一次要为你恢复可变数量的生命值时，它会恢复该次治疗可能掷骰出的最大数值。</p>"
     },
     "itv3fuCoKkZU0wZc": {
       "name": "灵魂防护 Spirit's Protection",
@@ -14556,7 +14556,7 @@
     },
     "jVVdDiHZiozKOwzv": {
       "name": "喷气推进器 Jet Thrusters",
-      "description": "<p>你在机架中安装了强大的喷气推进器，使你能够飞行。你获得等于自身速度的飞行速度。</p><hr /><p><strong>特殊</strong>如果你具有悬浮机器人专长，当你过载推进器时，你获得等于陆地速度两倍的飞行速度，且推进器不会关闭。</p>"
+      "description": "<p>你在机体里安装了强力的喷气推进器，这使你获得了飞行能力。你获得等同于自身陆地速度的飞行速度。</p><hr /><p><strong>特殊</strong> 若你具有悬浮机体专长，则当你使用超载推进器时，会获得等同于自身陆地速度2倍的飞行速度，而且你的推进器不会停机。</p>"
     },
     "jXhvrnNJgpU6LmXG": {
       "name": "马拉塔健将 Maratan Athlete",
@@ -14575,7 +14575,7 @@
     },
     "jhrKPErQ8iykrNMk": {
       "name": "盾牌精英入门 Shield Ace Dedication",
-      "description": "<p>无论为了保护自己还是盟友，你的训练都强调有效使用和维护盾牌。你获得盾牌格挡通用专长与快速修理技能专长。每当你成功修理盾牌时，额外为该盾牌恢复等于你等级的生命值。</p>",
+      "description": "<p>无论为了保护自己还是盟友，你的训练都强调有效使用和维护盾牌。你获得@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]通用专长与@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]技能专长。每当你成功@UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]盾牌时，额外为该盾牌恢复等于你等级的生命值。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14633,12 +14633,12 @@
       ]
     },
     "kRQOgTXAfj3YiiPJ": {
-      "name": "可重构机架 Reconfigurable Frame",
-      "description": "<p>你的身体机架极易重构，能够容纳更多殖装。你可以使用医疗包或修理工具包，花费10分钟为自己植入殖装。此外，你的殖装植入上限增加1。</p><hr /><p><strong>特殊</strong>你可以多次选择此专长，每次都使你的殖装植入上限增加1。</p>"
+      "name": "可重构机体 Reconfigurable Frame",
+      "description": "<p>你的机体结构可以大幅重构，因此能加装更多强化组件。你能使用医疗包或修理工具包并花费10分钟来对自己植入殖装。此外，你的殖装植入物上限增加1点。</p><hr /><p><strong>特殊</strong> 你能多次选取该专长，每次你这么做都能够使自身的殖装植入物上限增加1点。</p>"
     },
     "keUDZ83u4UFYmunm": {
       "name": "巧思妙用 Leverage Ingenuity",
-      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>你想出一个独特巧妙的方法来完成任务，花费更长时间以取得更好结果。[[/act perform]]一个仅需单动作，且通过技能检定完成或衡量成功程度的技能动作，例如用特技检定[[/act balance]]、用医疗检定[[/act treat-poison]]，或用隐秘检定[[/act hide]]。为此技能检定掷骰两次，并使用较好的结果。</p>"
+      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>你想出一个独特巧妙的方法来完成任务，花费更长时间以取得更好结果。@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]一个仅需单动作，且通过技能检定完成或衡量成功程度的技能动作，例如用特技检定[[/act balance]]、用医疗检定[[/act treat-poison]]，或用隐秘检定[[/act hide]]。为此技能检定掷骰两次，并使用较好的结果。</p>"
     },
     "kjJmFQy2kJ30QHdu": {
       "name": "落毛乱舞 Shedding Flurry",
@@ -14676,7 +14676,7 @@
     },
     "mJGZQ0U74omYjXxO": {
       "name": "护身尖翻 Shielding Kickflip",
-      "description": "<p><strong>需求</strong>你正驾驶一块悬浮滑板。</p><hr /><p>你精心调整角度，将悬浮滑板用作临时盾牌。你可以用悬浮滑板举盾与盾牌格挡，且只要你正驾驶它，就视为正持用它。你的悬浮滑板是一面提供+1AC环境加值的商用级盾牌，可以进行改良。</p>",
+      "description": "<p><strong>需求</strong>你正驾驶一块@UUID[Compendium.sf2e-anachronism.rulebook-bestiaries.Actor.9aA9Y0XDjCKh3DdW]。</p><hr /><p>你精心调整角度，将悬浮滑板用作临时盾牌。你可以用悬浮滑板@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]与@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]，且只要你正驾驶它，就视为正持用它。你的悬浮滑板是一面提供+1AC环境加值的商用级盾牌，可以进行改良。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14981,12 +14981,12 @@
       "description": "<p>很少有什么地方像马拉塔的灌木地那样危险，不适合奔跑；也很少有人像年轻的马拉魁族那样，将大量时间花在奔跑上。你练就了超凡的落脚技巧，即使最崎岖的地面也能冲过。行走时，忽略最初10尺的非魔法困难地形，或将10尺非魔法高等困难地形视为困难地形。</p>"
     },
     "sVmi1GToY3K3rvH0": {
-      "name": "攀爬夹爪 Climbing Clamps",
-      "description": "<p>你在机体中整合了各种夹爪、岩钉与其他攀爬装备，让你能攀上陡直表面。你获得20尺攀爬速度。</p>"
+      "name": "攀爬钳 Climbing Clamps",
+      "description": "<p>你把各式夹钳、岩钉以及其他攀爬装备整合进了机体，使你能攀爬陡峭的墙面。你获得攀爬速度20尺。</p>"
     },
     "sZD6NZuLWg7hrS4W": {
       "name": "虚拟沙盒 Virtual Sandbox",
-      "description": "<p><strong>触发</strong> 你获得@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{困惑}、受控、@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{迷魂}、惊惧或呆滞状态。</p><hr /><p>你创造了一个虚拟沙盒，即你心智程序的数字副本，其中包含你的全部记忆，以及除意识以外的其他心智要素。尝试一次@Check[flat|dc:15]。成功或大成功时，你将该状态隔离并转移至虚拟沙盒中，不会获得该状态，但你会对虚拟沙盒免疫10分钟。</p>"
+      "description": "<p><strong>触发</strong> 你获得@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]、被控制、@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]、惊惧或呆滞状态</p><hr /><p>你创造了一个虚拟沙盒：它就是你心智程序的数字克隆，包含你所有的记忆和心智的其他方面，唯独不含你的意识。尝试@Check[flat|dc:15]。在得到成功或大成功时，你会将状态隔离并调往你的虚拟沙盒中，并且不会获得该状态，但你也会在10分钟内免疫虚拟沙盒。</p>"
     },
     "sZLRG34lTLSSdKOx": {
       "name": "殖装机动 Augmented Mobility",
@@ -15001,7 +15001,7 @@
     },
     "se9TxluLwAWMGbsc": {
       "name": "能量防御者 Energetic Defender",
-      "description": "<p>你的盾牌能阻挡的不止弹体。除通常的触发外，在你已举盾，且将受到一次攻击的能量伤害时，也可以使用盾牌格挡反应。每当你使用盾牌格挡，且盾牌具有针对你将受到的伤害类型的阻挡特征时，该盾牌还会对触发攻击获得针对该伤害类型的偏转特征。</p>",
+      "description": "<p>你的盾牌能阻挡的不止弹体。除通常的触发外，在你已举盾，且将受到一次攻击的能量伤害时，也可以使用@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]反应。每当你使用盾牌格挡，且盾牌具有针对你将受到的伤害类型的阻挡特征时，该盾牌还会对触发攻击获得针对该伤害类型的偏转特征。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -15110,8 +15110,8 @@
       "description": "<p>四足站立时，你牢牢踏住地面，格外难以移动。处于四足姿态时，对抗试图对你[[/act reposition]]、[[/act shove]]或[[/act trip]]的尝试，你的强韧DC或反射DC获得+4环境加值。此加值也适用于对抗试图移动你或将你击至@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}的法术或效果的豁免检定。除起身以外，只要你移动，就会失去此专长的好处，直到你的下个回合开始。</p>"
     },
     "uBThBhEXSHhD9G9p": {
-      "name": "传播病毒 Transmit Virus",
-      "description": "<p><strong>需求</strong> 你的上个动作是对一个科技生物、危害或物品成功进行打击。你传入一枚病毒，阻碍该目标运作。目标必须尝试一次@Check[fortitude|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者，结果如下。</p><hr /><p><strong>大成功</strong> 目标不受影响，并对传播病毒暂时免疫1小时。</p>\n<p><strong>成功</strong> 目标不受影响。</p>\n<p><strong>失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障1}。</p>\n<p><strong>大失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障2}。</p>"
+      "name": "传输病毒 Transmit Virus",
+      "description": "<p><strong>需求</strong> 你的上个动作是对抗科技生物、危害或物品的成功打击。你对需求目标传输一种会妨碍运作的病毒。目标必须尝试@Check[fortitude|against:class-spell]豁免对抗你的职业DC或法术DC中的较高者，并具有后述结果。</p><hr /><p><strong>大成功</strong> 该目标不受影响，并且在1小时内临时免疫传输病毒。</p>\n<p><strong>成功</strong> 该目标不受影响。</p>\n<p><strong>失败</strong> 该目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 1}。</p>\n<p><strong>大失败</strong> 该目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 2}。</p>"
     },
     "uHiH1MWuOdbIAcO2": {
       "name": "迷乱展示 Disorienting Display",
@@ -15223,21 +15223,21 @@
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你唤起奥术之血，使其恢复并激发身体的能量。你恢复@Damage[6d6[healing]]生命值。你还获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，直到你的下个回合结束，额外动作只能用于行走或打击。</p>"
     },
     "wN5lPE7ec9SF4ciG": {
-      "name": "无线联络者 Networker",
-      "description": "<p>你获得一台短波无线电发射器，可以与30尺内的任何生物无线交流，只要对方具有短波通讯能力，或是具有科技特征的构装体。这不会让你特别接触其思想或程序，也不会传递比正常说话更多的信息。</p>"
+      "name": "联网者 Networker",
+      "description": "<p>你获得短波无线电发射器，只要对方也具备短波通讯能力或者是具有科技特征的构装体，你就能与30尺内的任何此类生物进行无线通讯。这不会让你获得接触它们思想或程序的特殊权限，能传递的信息也不比正常交谈更多。</p>"
     },
     "wqGXGS5Uv81I6NRT": {
       "name": "魔法凝血剂 Magic Coagulant",
       "description": "<p>你的血液会协助你，甚至会帮助尝试医治你创伤的人。你可以使用@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{战地医疗}和@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}，无须@UUID[Compendium.sf2e-anachronism.equipment.Item.s1vB3HdXjMigYAnY]{医疗包}；盟友对你使用战地医疗或治疗伤势时，也无须医疗包。每天第一次有人对你使用战地医疗或治疗伤势的检定失败或大失败时，血液中的魔法便会凝结以提供帮助，使成功度提高一级，即使你正@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}也一样。</p>"
     },
     "xf3LLDcobMmW0Bwy": {
-      "name": "悬浮机器人 Hoverbot",
-      "description": "<p>你在机体中装入小型推进器和喷气口，使你能悬停在离地几英寸的高度，避开地面的泥土与污垢。你的陆地速度获得悬浮特征。此外，你获得超载推进器动作。</p>",
+      "name": "悬浮机体 Hoverbot",
+      "description": "<p>你在自己的机体里装上了微型推进器和排气口，使你能悬浮在离地几英寸的高度，以避开下方的尘土与污垢。你的陆地速度获得悬浮特征。此外，你获得超载推进器动作。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Medium or Small size",
-          "text": "中型或小型"
+          "text": "中型或小型体型"
         }
       ]
     },
@@ -15383,7 +15383,7 @@
     },
     "zkhciW4g82thIVVs": {
       "name": "能量吸收 Power Absorption",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong> 你受到电击伤害。</p><hr /><p>你将涌过系统的部分多余电能转化为动能，加速内部马达与处理器，以应对更迅捷的动作。你@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}2轮。每轮的额外动作只能用于行走。</p>"
+      "description": "<p><strong>频率</strong> 每小时一次</p>\n<p><strong>触发</strong> 你承受电击伤害</p><hr /><p>你把系统里涌动的一部分多余电力转化成了动能，方式是加速体内的马达与处理器，以应对随之加快的动作。你获得持续2轮的@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]。你每轮仅能使用额外动作来行走。</p>"
     },
     "zl9f1lwuKOqWuIgk": {
       "name": "火箭飞拳 Flying Rocket Punch",

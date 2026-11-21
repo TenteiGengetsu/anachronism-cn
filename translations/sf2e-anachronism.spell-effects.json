@@ -127,11 +127,11 @@
     },
     "5ozraYweDASGAZct": {
       "name": "法术效果：建造治疗站 Spell Effect: Build Healing Station",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.yG9AUj9Krcrx7U87]赋予<br /></p>\n<p>你的豁免获得+1状态加值。</p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.yG9AUj9Krcrx7U87]赋予</p>\n<p>你的豁免获得+1状态加值。</p>"
     },
     "6qaemGGjypQIuKAW": {
       "name": "法术效果：线缆管理 Spell Effect: Cable Management",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.nam1metCZqYItFck]赋予<br />你的速度承受–10尺状态减值。</p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.nam1metCZqYItFck]赋予</p>\n<p>你的速度承受–10尺状态减值。</p>"
     },
     "9DZ8819QPDnxcnFw": {
       "name": "法术效果：天火之翼（7环） Spell Effect: Skyfire Wings (7th-Rank)",
@@ -179,7 +179,7 @@
     },
     "VVGU0hHVetx0WNci": {
       "name": "法术效果：建造助推环 Spell Effect: Build Booster Ring",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.yIRR3rgI0gtNrKQf]赋予<br />你的速度获得+30尺状态加值。</p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.yIRR3rgI0gtNrKQf]赋予</p>\n<p>你的速度获得+30尺状态加值。</p>"
     },
     "Yl3Wb0cN6Mvx2EWf": {
       "name": "法术效果：量子分析（压制掩蔽） Spell Effect: Quantum Analysis (Cover Suppression)",
@@ -187,7 +187,7 @@
     },
     "csZ7ugCP4zSqCUYu": {
       "name": "法术效果：神圣机械 Spell Effect: Divine Machine",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.TW5UKhYiXlT66Ivu]赋予</p>\n<p>你的体型增大为大型，触及增加5尺（如果原本为超小型，则增加10尺），获得对AC和豁免的+2状态加值，以及临时生命值。<br /></p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.TW5UKhYiXlT66Ivu]赋予</p>\n<p>你的体型增大为大型，触及增加5尺（如果原本为超小型，则增加10尺），获得对AC和豁免的+2状态加值，以及临时生命值。</p>"
     },
     "kT8REROKKaXF2QK1": {
       "name": "法术效果：天火之翼（3环） Spell Effect: Skyfire Wings (3rd-Rank)",
@@ -199,7 +199,7 @@
     },
     "orZd4ZvgTHXM49IF": {
       "name": "法术效果：灌注弹药 Spell Effect: Infuse Ammo",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.0Ut3WWGJP2dpjSwY]赋予<br />你的武器获得所选特征，并额外造成d6所选类型的伤害。</p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.0Ut3WWGJP2dpjSwY]赋予</p>\n<p>你的武器获得所选特征，并额外造成d6所选类型的伤害。</p>"
     },
     "qDgekQoABV0vskX8": {
       "name": "法术效果：舒缓表情 Spell Effect: Comfortmoji",
@@ -219,11 +219,15 @@
     },
     "x1spmy09vSuw6aQ2": {
       "name": "法术效果：舞蹈表情（速度加值） Spell Effect: Dancemoji (Speed Bonus)",
-      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.e98MfMLWgbwOFCZo]赋予<br />你的速度获得+5尺状态加值。</p>"
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.e98MfMLWgbwOFCZo]赋予</p>\n<p>你的速度获得+5尺状态加值。</p>"
     },
     "zYQ0A3cET9h0iMW3": {
       "name": "法术效果：宇宙辐射棒 Spell Effect: Cosmic Radiation Rods",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.hMYeUxTRfjSDhSRL]赋予</p>\n<p>你获得对辐射效果所造成伤害的抗力，以及对抗毒素和辐射效果的强韧豁免状态加值。</p>"
+    },
+    "dpSDWw3gZxSAkRcm": {
+      "name": "法术效果: 废品手雷 Spell Effect: Junk Grenade",
+      "description": "<p>由@UUID[Compendium.sf2e-anachronism.spells.Item.tETsnyXOafzISpKO]赋予</p>\n<p>你创造出一枚手雷。</p>"
     }
   }
 }

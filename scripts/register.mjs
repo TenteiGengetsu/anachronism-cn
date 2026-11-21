@@ -145,12 +145,18 @@ export function translateHolyCommercial({value, translation, source, contextComp
     if (translation === undefined || translation === null) return undefined;
     if (field !== "cnHolyModuleCorrection" || path !== "system") return undefined;
     const module = game.modules.get("sf2e-anachronism");
-    if (!module?.active || module.version !== "2.4.0") return undefined;
+    if (!module?.active || !["2.4.0", "2.5.1"].includes(module.version)) return undefined;
     if (source?._id !== HOLY_COMMERCIAL_ID || source.type !== "equipment" || source.system?.slug !== "holy-module-commercial") return undefined;
     const pack = contextCompendium?.metadata?.id;
     if (pack !== "sf2e-anachronism.equipment") return undefined;
     // Compendium indexes may contain the slug without the full description or rules.
     if (value?.description?.value === undefined || value?.rules === undefined) return undefined;
+    if (module.version === "2.5.1") {
+        if (value.description.value !== translation.expectedDescription || typeof translation.text251 !== "string" || !translation.text251.trim()) return undefined;
+        const result = structuredClone(value);
+        result.description.value = translation.text251;
+        return result;
+    }
     const validText = typeof translation?.expectedDescription === "string" && typeof translation.text === "string" && translation.text.trim();
     const correctedRules = structuredClone(HOLY_COMMERCIAL_RULES);
     correctedRules[1].value = 2;

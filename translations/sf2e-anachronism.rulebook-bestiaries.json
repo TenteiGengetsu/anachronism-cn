@@ -556,21 +556,21 @@
           "id": "erCOhUtckYctCU05",
           "expectedName": "Hover",
           "name": "悬浮",
-          "description": "<p>处于地面形态的利爪突击艇，始终悬浮在地面、水面等表面上方6英寸。如果驶离高处，除非使用再配置，否则突击艇每轮降低20尺高度；落地时，艇体与乘客均不受伤害。</p>",
+          "description": "<p>处于陆行形态的利爪攻击机维持在地面或水面等其他表面上方6英寸处。若驶离较高表面，该攻击机每轮下降20尺，除非其进行重构；着陆时不会伤及机体或乘客。</p>",
           "expectedDescription": "<p>A talon strike craft in its land-based form maintains an altitude of 6 inches above other surfaces, such as the ground or water. If driven off a high surface, the strike craft loses 20 feet of altitude per round unless it Reconfigures, landing without harm to the skiff or its passengers.</p>"
         },
         {
           "id": "ZZ4MymRhuKQXFj3x",
           "expectedName": "Bank",
-          "name": "倾侧",
-          "description": "<p>处于空中形态时，利爪突击艇的驾驶员可以为驾驶动作添加鲁莽特征；若该动作已经具有鲁莽特征，则可在驾驶检定上承受–1环境减值。如此便可在移动过程中的任意时点，将载具向任一侧平移5尺，而不改变航向。</p>",
+          "name": "倾斜",
+          "description": "<p>处于空中形态时，利爪攻击机的驾驶员可以在驱动动作中加入鲁莽特征，或在此动作已带鲁莽特征时以–1环境减值尝试驾驶检定，以在移动过程中的任意时刻向任一侧平移5尺，而不改变其朝向。</p>",
           "expectedDescription": "<p>In its aerial form, the pilot of a talon strike craft can add the reckless trait to a Drive action, or attempt the Piloting check with a –1 circumstance penalty if it was already reckless, to shift the vehicle 5 feet to either side at any point during the movement without changing its heading.</p>"
         },
         {
           "id": "pR9aDGjZBLWDv2Vc",
           "expectedName": "Homing Shot",
-          "name": "制导射击",
-          "description": "<p>利爪突击艇向60尺内的一个生物或物体发射追踪导弹，造成@Damage[3d8[bludgeoning],(3[splash])[fire]]{3d8钝击伤害和3点火焰溅射伤害}（@Check[reflex|dc:25|basic]豁免）。</p>",
+          "name": "追踪射击",
+          "description": "<p>利爪攻击机向60尺内一个生物或物体发射追踪导弹，造成@Damage[3d8[bludgeoning],(3[splash])[fire]]伤害与3点火焰溅射伤害（@Check[reflex|dc:25|basic]豁免）。</p>",
           "expectedDescription": "<p>The talon strike craft fires homing missiles at a creature or object within 60 feet, dealing @Damage[3d8[bludgeoning],(3[splash])[fire]]{3d8 bludgeoning damage and 3 fire splash damage } (@Check[reflex|dc:25|basic] save).</p>"
         },
         {
@@ -583,15 +583,15 @@
         {
           "id": "NC6vsDolhBJ3nAtF",
           "expectedName": "Reconfigure",
-          "name": "再配置",
-          "description": "<p>利爪突击艇重新配置机翼，在空中形态与地面形态之间切换。</p>",
+          "name": "重构",
+          "description": "<p>利爪攻击机重构其机翼，在空中形态与陆行形态之间切换。</p>",
           "expectedDescription": "<p>The talon strike craft reconfigures its wings, switching between its aerial form and land-based form.</p>"
         }
       ],
-      "name": "利爪突击艇 Talon Strike Craft",
+      "name": "利爪攻击机 Talon Strike Craft",
       "cnText_system_details_description": {
         "expected": "<p>This fighter craft is designed to control the battlefield from any angle, fighting for control of the skies before folding its wings into a tank-like configuration and hovering across the ground.</p>",
-        "text": "<p>这种战斗艇旨在从任何角度控制战场：先争夺制空权，再将机翼折成类似坦克的配置，悬浮驶过地面。</p>"
+        "text": "<p>这种战机旨在从任意角度掌控战场：先争夺制空权，随后将机翼折叠成坦克般的构型，悬浮掠过地面。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 1 crew",
@@ -603,11 +603,11 @@
       },
       "cnText_system_details_speed": {
         "expected": "40 feet (motorized; land-based form), fly 60 feet (motorized; aerial form)",
-        "text": "40尺（机动；陆地形态），飞行60尺（机动；空中形态）"
+        "text": "40尺（机动；陆行形态），飞行60尺（机动；空中形态）"
       },
       "cnText_prototypeToken_name": {
         "expected": "Talon Strike Craft",
-        "text": "利爪突击艇"
+        "text": "利爪攻击机"
       }
     },
     "80vCt0fhJvEqmaEp": {
@@ -651,26 +651,26 @@
         {
           "id": "fuGsx2Q5z7ELz9QL",
           "expectedName": "Inescapable Gravity",
-          "name": "无法逃逸的引力",
-          "description": "<p><strong>触发</strong>一艘星舰或星舰上的一个生物在危害10个区域内开始回合</p><hr /><p><strong>效果</strong>触发的星舰被向危害拉近1个区域，并困在危害的轨道中。每轮有人解除危害之前，受困星舰不能改变航向，也不能采取使其移动任意数量区域的动作，朝危害移动除外。危害掷先攻。</p>",
+          "name": "无可逃脱的引力",
+          "description": "<p><strong>触发</strong>一艘星舰或星舰上的一个生物在其回合开始时位于该危害10区块内</p><hr /><p><strong>效果</strong>触发星舰被拉向该危害1区块，并被困在该危害的轨道中。被困期间，星舰无法改变朝向，也不能采取任何动作移动任意区块，除非朝该危害移动，直到有人每轮解除该危害为止。该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship or creature on board a starship starts its turn within 10 zones of the hazard</p><hr /><p><strong>Effect</strong> The triggering starship is pulled 1 zone toward the hazard and is trapped in the hazard's orbit. While trapped, the starship can't Change Heading or take any actions to move any number of zones except toward the hazard until someone disables the hazard each round. The hazard rolls initiative.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A dark orb of super-compressed matter pulls everything toward it.</p>",
-        "text": "<p>一个由极度压缩物质组成的黑暗球体，将一切拉向自身。</p>"
+        "text": "<p>一团超压缩物质构成的暗色球体把一切拉向自己。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:35] (expert; scanners), Nature (expert; scanners), or Physical Science Lore (trained; scanners) to calculate a safe path around the hazard, or @Check[piloting|dc:40] (expert; pilot's console) to avoid the event horizon; a success doesn't disable the hazard (see below)</p>",
-        "text": "<p>@Check[computers|dc:35]（专家；扫描仪）、自然（专家；扫描仪）或物理科学学识（受训；扫描仪），以计算绕过危害的安全路线；或@Check[piloting|dc:40]（专家；驾驶控制台）以避开事件视界；成功不会解除危害，见下文</p>"
+        "text": "<p>@Check[computers|dc:35]（专家；扫描仪）、自然（专家；扫描仪）或物理科学学识（受训；扫描仪），以计算绕过该危害的安全路径；或@Check[piloting|dc:40]（专家；飞行员操控台），以避开事件视界；成功并不会解除该危害（见下文）</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The hazard pulls the starship 1 zone toward it and continues to trap the starship. The starship experiences additional effects depending on how close it is to the hazard. A starship's speed cannot be reduced below 1 from this hazard.</p><p><strong>Within 10 zones:</strong> The starship's Speed is reduced by 1 zone.</p><p><strong>Within 6 zones:</strong> The starship's Speed is reduced by 2 zones.</p><p><strong>Within 4 zones:</strong> The starship's Speed is reduced by 4 zones, and two randomly determined battle stations are malfunctioning.</p><p><strong>Within 2 zones:</strong> The starship's Speed is reduced to 1 zone, and all battle stations are malfunctioning.</p><p><strong>Event Horizon (hazard's zone):</strong> The starship's battle stations are malfunctioning. The starship takes @Damage[(3d12+17)[bludgeoning]] damage each round from crushing gravity with a @Check[fortitude|dc:40|basic] save. If the starship is destroyed, all creatures and objects inside take damage instead.</p>",
-        "text": "<p>（1个动作）危害将星舰向自身拉近1个区域，并继续困住星舰。星舰根据距离危害的远近受到额外效果。此危害无法将星舰速度降至1以下。</p><p><strong>10个区域内：</strong>星舰速度降低1个区域。</p><p><strong>6个区域内：</strong>星舰速度降低2个区域。</p><p><strong>4个区域内：</strong>星舰速度降低4个区域，且随机两个作战站位发生故障。</p><p><strong>2个区域内：</strong>星舰速度降至1个区域，且所有作战站位发生故障。</p><p><strong>事件视界（危害所在区域）：</strong>星舰的作战站位发生故障。星舰每轮因挤压重力受到@Damage[(3d12+17)[bludgeoning]]伤害，并进行@Check[fortitude|dc:40|basic]豁免。如果星舰被摧毁，改为由内部所有生物和物体承受伤害。</p>"
+        "text": "<p>（1动作）该危害把星舰拉近1区块，并继续将其困住。星舰会因其与该危害的距离而承受额外效果。该危害无法将星舰的速度降至1以下。</p><p><strong>10区块内</strong>：星舰的速度降低1区块。</p><p><strong>6区块内</strong>：星舰的速度降低2区块。</p><p><strong>4区块内</strong>：星舰的速度降低4区块，且两个随机确定的战斗岗位陷入失灵。</p><p><strong>2区块内</strong>：星舰的速度降至1区块，且所有战斗岗位陷入失灵。</p><p><strong>事件视界（危害所在区块）</strong>：星舰的战斗岗位陷入失灵。星舰每轮因碾碎性的引力受到@Damage[(3d12+17)[bludgeoning]]伤害，@Check[fortitude|dc:40|basic]豁免。若星舰被摧毁，则改为其中的所有生物与物体受伤。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>This hazard can't be permanently disabled, only escaped, and resets immediately.</p>",
-        "text": "<p>此危害不能永久解除，只能逃离，并会立即重置。</p>"
+        "text": "<p>该危害无法被永久解除，只能逃离，并且立即重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Black Hole",
@@ -751,21 +751,21 @@
           "id": "x0vdjo018mcRyoPt",
           "expectedName": "Hover",
           "name": "悬浮",
-          "description": "<p>酸液轻艇始终悬浮在地面、水面等表面上方6英寸。如果驶离高处，酸液轻艇每轮降低20尺高度，落地时艇体和乘客均不受伤害。</p>",
+          "description": "<p>酸液小艇维持在地面或水面等其他表面上方6英寸处。若驶离较高表面，每轮下降20尺，着陆时不会伤及小艇或乘客。</p>",
           "expectedDescription": "<p>An acid skiff maintains an altitude of 6 inches above other surfaces, such as the ground or water. If driven off a high surface, the acid skiff loses 20 feet of altitude per round, landing without harm to the skiff or its passengers.</p>"
         },
         {
           "id": "gYh3IQkdZZvH16n2",
           "expectedName": "Containment Hull",
-          "name": "密封船壳",
-          "description": "<p>酸液轻艇的船壳完全封闭，并附有魔法辐射防护。穿行于通常会使人遭受辐射病的区域时，其船员和乘客不会遭受辐射病。也可以将客舱改装为安全储存放射性材料的空间；驾驶员及载具外的任何人，都不会因其中储存的物品而遭受辐射病。</p>",
+          "name": "封闭船体",
+          "description": "<p>酸液小艇的船体全封闭，并附有魔法辐射结界。当船只穿越本会令船员与乘客暴露于辐射病的区域时，他们不会暴露。此外，乘客舱也可改装为安全存放放射性物质之用，此时驾驶员与载具外的人不会因舱内物品而暴露于辐射病。</p>",
           "expectedDescription": "<p>An acid skiff's hull is fully enclosed and enchanted with magical radiation wards. Its crew and passengers aren't exposed to radiation sickness when the vessel travels through areas where they normally would be. Alternatively, the passenger compartment can be converted to store radioactive materials securely, and the pilot and anyone outside the vehicle aren't exposed to radiation sickness from items stored within.</p>"
         }
       ],
-      "name": "酸液轻艇 Acid Skiff",
+      "name": "酸液小艇 Acid Skiff",
       "cnText_system_details_description": {
         "expected": "<p>Designed to assist in rescue operations after toxic waste spills, reactor meltdowns, and other disasters, the acid skiff uses its magical wards to withstand environmental hazards, gliding over acid lakes and toxic gases while keeping its passengers insulated and safe in its fully enclosed shell.</p>",
-        "text": "<p>酸液轻艇旨在协助有毒废物泄漏、反应堆熔毁及其他灾难后的救援。它用魔法防护抵御环境危害，掠过酸湖和毒气，同时以全封闭外壳隔绝危害，保护乘客。</p>"
+        "text": "<p>酸液小艇为协助有毒废料泄漏、反应堆熔毁等灾难后的救援行动而设计，它凭借魔法结界抵御环境危害，在酸湖与毒气上方滑行，其全封闭外壳让乘客隔绝于外、安然无恙。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -781,7 +781,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Acid Skiff",
-        "text": "酸液轻艇"
+        "text": "酸液小艇"
       }
     },
     "F7myjrl77OB5K0lD": {
@@ -829,18 +829,18 @@
           "id": "7NlXefjfn0RAVmrT",
           "expectedName": "Drift Crash",
           "name": "漂流崩溃",
-          "description": "<p><strong>触发</strong>一艘星舰试图利用故障的漂流域信标穿越漂流域</p><hr /><p><strong>效果</strong>漂流域信标将触发的星舰送往错误地点，该星舰必须尝试一次@Check[will|dc:33]豁免。</p><hr /><p><strong>大成功</strong>星舰出现在艾巴萨罗姆空间站附近，并对该危害免疫1天。</p>\n<p><strong>成功</strong>星舰在漂流域中迷失，最终出现在近宇中的一个随机地点。</p>\n<p><strong>失败</strong>星舰在漂流域中迷失，最终出现在浩界中的一个随机地点。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰试图借发生故障的漂流信标穿越漂流域</p><hr /><p><strong>效果</strong>触发星舰被漂流信标送往错误的地点，必须尝试一次@Check[will|dc:33]豁免。</p><hr /><p><strong>大成功</strong>该星舰在艾巴萨罗姆空间站附近脱离漂流域，并在1天内免疫该危害。</p>\n<p><strong>成功</strong>该星舰迷失在漂流域中，在近宇的随机地点脱离。</p>\n<p><strong>失败</strong>该星舰迷失在漂流域中，在浩界的随机地点脱离。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship attempts to travel through the Drift using the malfunctioning Drift beacon</p><hr /><p><strong>Effect</strong> The triggering starship is sent to the wrong place by the Drift beacon and must attempt a @Check[will|dc:33] save.</p><hr /><p><strong>Critical Success</strong> The starship emerges near Absalom Station and is immune to the hazard for 1 day.</p>\n<p><strong>Success</strong> The starship is lost in the Drift. It emerges in a random location in Near Space.</p>\n<p><strong>Failure</strong> The starship is lost in the Drift. It emerges in a random location in the Vast.</p>"
         }
       ],
-      "name": "漂流域信标故障 Drift Beacon Malfunction",
+      "name": "漂流信标故障 Drift Beacon Malfunction",
       "cnText_system_details_description": {
         "expected": "<p>The Drift inexplicably teleports a starship to the wrong destination.</p>",
-        "text": "<p>漂流域莫名其妙地将一艘星舰传送到错误目的地。</p>"
+        "text": "<p>漂流域莫名其妙地把一艘星舰传送到错误的目的地。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[drift-lore|dc:32] (expert; pilot's console, scanners) or Piloting (master; pilot's console) to navigate the Drift without triggering a malfunction, or @Check[religion|dc:34] (master; any battle station) to call on Triune for guidance</p>",
-        "text": "<p>@Check[drift-lore|dc:32]（专家；驾驶控制台、扫描仪）或驾驶（大师；驾驶控制台），以在漂流域导航且不触发故障；或@Check[religion|dc:34]（大师；任意作战站位）以祈求三贤一指引</p>"
+        "text": "<p>@Check[drift-lore|dc:32]（专家；飞行员操控台、扫描仪）或驾驶（大师；飞行员操控台），以在漂流域中导航而不触发故障；或@Check[religion|dc:34]（大师；任意战斗岗位），以祈求三贤一指引</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>@Check[drift-lore|dc:32] (expert; pilot's console, scanners) or @Check[piloting|dc:32] (master; pilot's console) to navigate the Drift without triggering a malfunction, or @Check[religion|dc:34] (master; any battle station) to call on Triune for guidance</p>",
@@ -848,7 +848,7 @@
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets immediately.</p>",
-        "text": "<p>危害立即重置。</p>"
+        "text": "<p>该危害立即重置。</p>"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(master) or Scan for Magic</p>",
@@ -856,7 +856,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Drift Beacon Malfunction",
-        "text": "漂流域信标故障"
+        "text": "漂流信标故障"
       }
     },
     "IbD7Iy9gqwSiEmUx": {
@@ -951,34 +951,34 @@
       }
     },
     "KoD72XB1Iv5ntVZi": {
-      "name": "时间回锁 Time Loop",
+      "name": "时间循环 Time Loop",
       "items": [
         {
           "id": "nck0Tlm8C3FKd2J7",
           "expectedName": "Repeating Scene",
-          "name": "场景重现",
-          "description": "<p><strong>触发</strong>一艘星舰进入危害所在区域</p><hr /><p><strong>效果</strong>该危害将星舰送入时间循环。受影响星舰上过去10分钟发生的事件与当前事件相互重叠，使现实扭曲。生物能听到并看到这些循环发生的事件。然后，该危害投掷先攻。</p>",
+          "name": "场景重演",
+          "description": "<p><strong>触发</strong>一艘星舰进入该危害的区块</p><hr /><p><strong>效果</strong>该危害使星舰陷入时间循环。受影响星舰上过去10分钟内发生的事件与当下的事件重叠，致使现实扭曲。生物能听见并看见循环中的事件。随后该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the hazard's zone</p><hr /><p><strong>Effect</strong> The hazard sends the starship into a time loop. The events of the last 10 minutes on board the affected starship overlap with ongoing events, causing reality to distort. Creatures can hear and see the looping events. The hazard then rolls initiative.</p>"
         },
         {
           "id": "AQfBOut6yH6GfcGC",
           "expectedName": "Distort Reality",
           "name": "扭曲现实",
-          "description": "<p>循环与现实的叠加开始使时空不堪重负。受影响星舰上的每个生物受到@Damage[(3d10+18)[force]]伤害，并进行@Check[fortitude|dc:37|basic]豁免。该危害每使用五次扭曲现实，星舰上的生物便受到@Damage[(6d10+36)[mental]]伤害，并陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞2}状态，持续1天。</p>",
+          "description": "<p>循环与现实的叠加开始扯紧时空。受影响星舰上的每个生物受到@Damage[(3d10+18)[force]]伤害，@Check[fortitude|dc:37|basic]豁免。该危害每使用五次扭曲现实，舰上生物便受到@Damage[(6d10+36)[mental]]伤害，并@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞 Stupefied 2}，持续1天。</p>",
           "expectedDescription": "<p>The loop's superposition with reality starts to strain space and time. Each creature on the affected starship takes @Damage[(3d10+18)[force]] damage with a @Check[fortitude|dc:37|basic] save. Every five times the hazard uses Distort Reality, creatures on board the starship take @Damage[(6d10+36)[mental]] damage and are @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2} for 1 day.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Stuck in an endless time loop, the same scene plays out over and over again in redundant detail.</p>",
-        "text": "<p>同一场景困在无尽的时间循环中，一再重演，连细枝末节也不断重复。</p>"
+        "text": "<p>被困在无尽的时间循环中，同一个场景以冗余的细节一遍又一遍地上演。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[occultism|dc:38] (expert; magic conduit, scanners) or Religion (expert; magic conduit, scanners) to find the right timeline, @Check[arcana|dc:40] (expert; any battle station) or Society (expert; any battle station) to introduce enough paradoxes to shut down the loop; four successes are required to disable the hazard</p>",
-        "text": "<p>@Check[occultism|dc:38]（专家；魔法导管、扫描仪）或宗教（专家；魔法导管、扫描仪），以找到正确的时间线；@Check[arcana|dc:40]（专家；任意作战站位）或社群（专家；任意作战站位），以引入足够的悖论来终止循环；解除危害需要四次成功</p>"
+        "text": "<p>@Check[occultism|dc:38]（专家；魔法导管、扫描仪）或宗教（专家；魔法导管、扫描仪），以找到正确的时间线；@Check[arcana|dc:40]（专家；任意战斗岗位）或社群（专家；任意战斗岗位），以制造足够多的惖论来关闭循环；解除该危害需四次成功</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The hazard uses Distort Reality on its turn every round until someone disables it.</p>",
-        "text": "<p>（1个动作）危害在每轮自己的回合使用扭曲现实，直到有人将其解除。</p>"
+        "text": "<p>（1动作）该危害在其回合使用扭曲现实，每轮如此，直到有人解除它。</p>"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(master), or Scan for Magic</p>",
@@ -986,7 +986,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Time Loop",
-        "text": "时间回锁"
+        "text": "时间循环"
       }
     },
     "LW90AgREpCERQyNo": {
@@ -1540,21 +1540,21 @@
           "id": "qYQW73Zohx2n4QwZ",
           "expectedName": "Hover",
           "name": "悬浮",
-          "description": "<p>悬浮摩托维持在地面或水面等表面上方6英寸的高度。如果驶离较高表面，悬浮摩托每轮下降20尺，并安全落地，不会伤及摩托或驾驶员。</p>",
+          "description": "<p>悬浮摩托维持在地面或水面等其他表面上方6英寸处。若驶离较高表面，悬浮摩托每轮下降20尺，着陆时不会伤及摩托或驾驶员。</p>",
           "expectedDescription": "<p>A hoverbike maintains an altitude of 6 inches above other surfaces, such as the ground or water. If driven off a high surface, the hoverbike loses 20 feet of altitude per round, landing without harm to the hoverbike or its pilot.</p>"
         },
         {
           "id": "yXM0NAQBTLpCOjxW",
           "expectedName": "Sidecar",
           "name": "边车",
-          "description": "<p>悬浮摩托配有一个流线型边车，可在载具未使用时通过一个10分钟的活动装上或拆下。装上边车时，悬浮摩托除驾驶员外还能搭载一名乘客，但其速度受到–5尺状态减值。</p>",
+          "description": "<p>悬浮摩托配有流线型边车，可在载具未使用时通过10分钟活动安装或拆卸。装上边车后，悬浮摩托除驾驶员外还能搭载1名乘客，但其速度承受–5尺状态减值。</p>",
           "expectedDescription": "<p>A hoverbike comes with a sleek sidecar that can be attached or detached as a 10-minute activity while the vehicle isn't in use. While attached, the hoverbike can carry one passenger in addition to its pilot but takes a –5-foot status penalty to its Speed.</p>"
         }
       ],
       "name": "悬浮摩托 Hoverbike",
       "cnText_system_details_description": {
         "expected": "<p>Famed for its sleek knifelike design and matte black coating, the hoverbike is the go-to vehicle for enterprising couriers and street racers alike, owing to its quick acceleration capability and high cruising speeds. It's also especially popular among low-level biker gangs due to the included sidecar, which allows them to transport more people to and from confrontations with other gangs.</p>",
-        "text": "<p>悬浮摩托以流畅的刀锋造型和哑光黑涂层闻名，凭借迅捷加速与高速巡航能力，成为进取的快递员和街头赛车手的首选。它还配有边斗，能运载更多人在帮派冲突间往返，因此也格外受基层飞车党欢迎。</p>"
+        "text": "<p>悬浮摩托以其利刃般的流线造型与哑光黑涂装闻名，凭借迅猛的加速能力与高巡航速度，成为有进取心的信使与街头赛车手的不二之选。它还因自带挎斗（边斗）而在底层飞车党中格外受欢迎，因为挎斗能让他们运送更多人手往返于与其他帮派的冲突现场。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -2486,30 +2486,30 @@
           "id": "v16eKlF07bwgLNYd",
           "expectedName": "Summon Elemental",
           "name": "召唤元素",
-          "description": "<p><strong>触发</strong>一艘星舰进入危害所在区域</p><hr /><p><strong>效果</strong>该危害在触发星舰上召唤一个特定的6级生物，其种类在创建危害时决定。然后，该危害投掷先攻。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰进入该危害的区块</p><hr /><p><strong>效果</strong>该危害在触发星舰上召唤一个特定的6级生物，在创建危害时确定。随后该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the hazard's zone</p><hr /><p><strong>Effect</strong> The hazard summons a specific 6th-level creature on board the triggering starship, determined when the hazard is created. The hazard then rolls initiative.</p>"
         }
       ],
-      "name": "位面撕裂 Planar Breach",
+      "name": "位面裂隙 Planar Breach",
       "cnText_system_details_description": {
         "expected": "<p>A planar breach oozes energy and spawns monsters.</p>",
-        "text": "<p>一道位面裂口渗出能量，孳生怪物。</p>"
+        "text": "<p>一道位面裂隙渗出能量，并滋生怪物。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[crafting|dc:24] (expert; generator) to disrupt the rift with an electromagnetic pulse, or @Check[nature|dc:22] (expert; magic conduit) or Occultism (expert; magic conduit) to seal the breach, or Counter Magic (magic conduit; 3rd rank; counteract DC 24) to counteract the breach</p>",
-        "text": "<p>@Check[crafting|dc:24]（专家；发电机）以电磁脉冲扰乱裂隙；或@Check[nature|dc:22]（专家；魔法导管）或神秘（专家；魔法导管），以封闭裂口；或反制魔法（魔法导管；3环；反制DC 24）以反制裂口</p>"
+        "text": "<p>@Check[crafting|dc:24]（专家；发电机），以电磁脉冲扰乱裂隙；@Check[nature|dc:22]（专家；魔法导管）或神秘（专家；魔法导管），以封住裂隙；或用反制魔法（魔法导管；3环；反制DC 24）反制该裂隙</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) Energy flows through the planar breach to fuel the elemental. The elemental immediately takes its turn, using 3 actions, and can use reactions unlike most summoned creatures.</p>",
-        "text": "<p>（1个动作）能量流经位面裂口，为元素生物供能。元素生物立即进行自己的回合，使用3个动作，并且与大多数召唤生物不同，可以使用反应。</p>"
+        "text": "<p>（1动作）能量流经位面裂隙，为元素提供力量。该元素立即行动，使用3个动作，且与多数召唤生物不同，它可使用反应。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets in 10 minutes unless the planar breach is sealed permanently by counteracting it.</p>",
-        "text": "<p>除非通过反制永久封闭位面裂口，否则危害在10分钟后重置。</p>"
+        "text": "<p>除非通过反制永久封住位面裂隙，否则该危害在10分钟后重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Planar Breach",
-        "text": "位面撕裂"
+        "text": "位面裂隙"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert)</p>",
@@ -3196,25 +3196,25 @@
           "id": "tojIKM4fbH9IF5b9",
           "expectedName": "Dual Weapon Mounts",
           "name": "双武器架",
-          "description": "<p><em>戴莫力图斯之龙</em>具有两个武器架，龙的每只手上各一个；每个武器架均能以两个互动动作安装或移除任意远程武器。龙的任何船员或乘客都能使用以此方式安装的武器进行打击。以这种方式安装且需要电池的武器能直接从飞船引擎供能，因此开火时不消耗任何充能。</p>",
+          "description": "<p><em>戴莫力图斯之龙</em>设有两个武器架，分别位于巨龙的双手，每个都可通过两个交互动作安装或卸下任意远程武器。巨龙的任何船员或乘客都能使用以此方式安装的武器进行打击。以此方式安装的武器若需要电池，开火时不消耗任何充能，因为它们可直接从引擎取电。</p>",
           "expectedDescription": "<p>A <em>dragon of Damoritosh</em> has two weapon mounts, one in each of the dragon's hands, which can each have any ranged weapon installed or removed with two Interact actions. Any of the dragon's crew or passengers can make Strikes with weapons installed this way. Weapons installed this way that require batteries don't consume any charges when fired, as they can draw power directly from the ship's engine.</p>"
         },
         {
           "id": "Upb8gpYzwArDJ13U",
           "expectedName": "Frightful Appearance",
-          "name": "可怖外观",
-          "description": "<p>戴莫力图斯之龙威慑性的设计得到魔法强化，模拟出真正巨龙的恐怖威仪。@Template[type:emanation|distance:60]内除船员和乘客外的生物必须进行@Check[will|dc:32]豁免。除驾驶员外，船员或乘客也能使用此能力。</p><hr /><p><strong>大成功</strong>目标不受影响。</p>\n<p><strong>成功</strong>目标处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}状态。</p>\n<p><strong>失败</strong>目标处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}状态。</p>\n<p><strong>大失败</strong>目标处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧4}状态。</p>",
+          "name": "恐怖外表",
+          "description": "<p>巨龙令人畏惧的造型经魔法强化，以模拟真龙的恐怖威压。@Template[type:emanation|distance:60]范围内除船员与乘客之外的生物必须尝试@Check[will|dc:32]豁免。此能力可由驾驶员之外的船员或乘客使用。</p><hr /><p><strong>大成功</strong>目标不受影响。</p>\n<p><strong>成功</strong>目标陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 1}。</p>\n<p><strong>失败</strong>目标陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}。</p>\n<p><strong>大失败</strong>目标陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 4}。</p>",
           "expectedDescription": "<p>The dragon of Damoritosh's intimidating design is magically enhanced to simulate the terrifying presence of an actual dragon. Creatures within a @Template[type:emanation|distance:60], except the crew and passengers, must attempt a @Check[will|dc:32] save. This ability can be used by crew or passengers, in addition to the pilot.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Critical Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4}.</p>"
         }
       ],
       "name": "戴莫力图斯之龙 Dragon of Damoritosh",
       "cnText_system_details_description": {
         "expected": "<p>A <em>dragon of Damoritosh</em> resembles a huge dragon formed from interlocking metal plates with enormous, magically enhanced wings, making it a terrifying sight to behold. The incredibly detailed dragon's head, which doubles as a flamethrower, was designed by talented artists to appear lifelike. The dragon has become a favorite vehicle for crowd suppression and intimidation campaigns—for those who can afford one.</p>",
-        "text": "<p><em>戴莫力图斯之龙</em>形似一头由相扣金属板构成的巨龙，配有魔法强化的巨大双翼，令人望而生畏。其精细无比的龙头兼作火焰喷射器，由才华横溢的艺术家设计，栩栩如生。对负担得起的人而言，这种龙已成为镇压人群和恐吓行动的热门载具。</p>"
+        "text": "<p><em>戴莫力图斯之龙</em>形似一头由互锁金属板构成的巨龙，长着巨大的魔法强化双翼，望去令人胆寒。其极为精细的龙首同时兼作火焰喷射器，由技艺高超的艺术家设计，栩栩如生。对买得起的人来说，这头巨龙已成为镇压人群与威慑行动中最受青睐的载具。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 2 crew",
-        "text": "1名驾驶员，2名车组人员"
+        "text": "1名驾驶员，2名船员"
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 31) or Arcana (DC 33)",
@@ -3360,24 +3360,24 @@
           "id": "Q8RAVpicQjqOHLHp",
           "expectedName": "All-Terrain Treads",
           "name": "全地形履带",
-          "description": "<p>全地形运输车忽略非魔法困难地形和非魔法高等困难地形。</p>",
+          "description": "<p>全地形运输车忽略非魔法困难地形与高等困难地形。</p>",
           "expectedDescription": "<p>An all-terrain hauler ignores non-magical difficult terrain and greater difficult terrain.</p>"
         },
         {
           "id": "7tRBaxTFWuIEWwLo",
           "expectedName": "Secured Storage",
           "name": "安全货舱",
-          "description": "<p>全地形运输车的货舱可安全存放至多200负载的货物，除非运输车完全被摧毁，否则货物不会受到伤害。此货舱可重新配置为额外搭载六名乘客。</p>",
+          "description": "<p>全地形运输车的货舱可安全存放至多200负载的货物，除该车被彻底摧毁外，货物不受任何伤害。此货舱可改装为额外搭载6名乘客。</p>",
           "expectedDescription": "<p>An all-terrain hauler's cargo compartment can securely hold up to 200 Bulk of cargo, which takes no damage unless the hauler is fully destroyed. This compartment can be reconfigured to carry six additional passengers.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The <em>all-terrain hauler</em> is a bulky treaded transport for when a shipment must be absolutely secure. Arcane enhancements allow the hauler to deploy wards onto its treads to crawl over the surface of mud, snow, or waves.</p>",
-        "text": "<p><em>全地形运输车</em>是一种庞大的履带运输工具，适用于必须确保货物绝对安全的运输任务。奥术强化使运输车能在履带上展开防护，爬过泥地、雪地或水浪表面。</p>"
+        "text": "<p>当一批货物必须绝对安全时，<em>全地形运输车</em>便是那台笨重的履带运输工具。奥术强化让该车能把结界铺在履带上，从而爬过泥沼、积雪或浪头。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 2 crew",
-        "text": "1名驾驶员，2名车组人员"
+        "text": "1名驾驶员，2名船员"
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 26) or Arcana (DC 28)",
@@ -3429,31 +3429,31 @@
       }
     },
     "2jx21rs5Oi5uGf9A": {
-      "name": "哀嚎星环 Wailing Rings",
+      "name": "哀鸣环带 Wailing Rings",
       "items": [
         {
           "id": "vdaCdL76igXnjBtF",
           "expectedName": "Minor Chord",
-          "name": "小调和弦",
-          "description": "<p><strong>触发</strong>一艘星舰进入危害所在区域</p><hr /><p><strong>效果</strong>星环发出强烈的不和谐振动。处于危害所在区域的所有星舰，以及星舰上的生物，都必须尝试一次@Check[will|dc:25]豁免。随后，危害掷先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。</p>\n<p><strong>失败</strong>该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧4}。</p>\n<p><strong>大失败</strong>该生物陷入惊惧4并受到@Damage[1d10[persistent,mental]]伤害，直到有人解除危害，或该生物距离危害至少20个区域。</p>",
+          "name": "小和弦",
+          "description": "<p><strong>触发</strong>一艘星舰进入该危害的区块</p><hr /><p><strong>效果</strong>环带发出强烈的不谐振动。该危害区块内的所有星舰及舰上生物必须尝试一次@Check[will|dc:25]豁免。随后该危害投先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}。</p>\n<p><strong>失败</strong>该生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 4}。</p>\n<p><strong>大失败</strong>该生物惊惧4，并受到@Damage[1d10[persistent,mental]]伤害，直到有人解除该危害，或该生物距离该危害至少20区块为止。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the hazard's zone</p><hr /><p><strong>Effect</strong> The rings emit powerful dissonant vibrations. All starships and creatures on board starships in the hazard's zone must attempt a @Check[will|dc:25] save. The hazard then rolls initiative.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4}.</p>\n<p><strong>Critical Failure</strong> The creature is frightened 4 and takes @Damage[1d10[persistent,mental]] damage until someone disables the hazard or until the creature is at least 20 zones away from the hazard.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Glimmering rings of compressed ice and dust encircling a nearby planet emit a dreadful sound.</p>",
-        "text": "<p>附近行星周围环绕的闪亮星环由压缩的冰与尘埃组成，发出可怕的声音。</p>"
+        "text": "<p>环绕附近行星的压缩冰尘环带闪闪发光，发出可怕的声音。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[arcana|dc:30] (expert; magic conduit), Nature (expert; magic conduit) or Occultism (expert; magic conduit) to magically silence the wailing, @Check[Music Lore|dc:26] (expert; generator, scanners) or Performance (expert; generator, scanners) to harmonize with the wailing; one success negates the hazard's effects for that round (see Routine below)</p><p><strong>Special</strong> The hazard can be temporarily disabled but not permanently disabled.</p>",
-        "text": "<p>@Check[arcana|dc:30]（专家；魔法导管）、自然（专家；魔法导管）或神秘（专家；魔法导管），以魔法压下哀号；或@Check[Music Lore|dc:26]（专家；发电机、扫描仪）或表演（专家；发电机、扫描仪），与哀号协调共鸣；一次成功可抵消危害在该轮的效果，见下方“流程”</p><p><strong>特殊</strong>该危害可以被暂时解除，但无法永久解除。</p>"
+        "text": "<p>@Check[arcana|dc:30]（专家；魔法导管）、自然（专家；魔法导管）或神秘（专家；魔法导管），以魔法消除哀鸣；@Check[Music Lore|dc:26]（专家；发电机、扫描仪）或表演（专家；发电机、扫描仪），以与哀鸣相和；一次成功可抵消该危害该轮的效果（见下文流程）</p><p><strong>特殊</strong>该危害可被暂时解除，但无法被永久解除。</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The hazard wails as one action, dealing @Damage[(2d10+9)[mental]] damage to all creatures in its zone (@Check[will|dc:23|basic] save).</p>",
-        "text": "<p>（1个动作）危害用一个动作哀号，对其所在区域内所有生物造成@Damage[(2d10+9)[mental]]伤害，目标进行@Check[will|dc:23|basic]豁免。</p>"
+        "text": "<p>（1动作）该危害以1个动作哀鸣，对其区块内的所有生物造成@Damage[(2d10+9)[mental]]伤害（@Check[will|dc:23|basic]豁免）。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Wailing Rings",
-        "text": "哀嚎星环"
+        "text": "哀鸣环带"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert)</p>",
@@ -3489,34 +3489,34 @@
       }
     },
     "3HEp2vpST03ArJy1": {
-      "name": "逻辑试炼炉 Logic Crucible",
+      "name": "逻辑熔炉 Logic Crucible",
       "items": [
         {
           "id": "jQzz60JzhgpByYWI",
           "expectedName": "Failure!",
           "name": "失败！",
-          "description": "<p><strong>触发</strong>一艘星舰的船员在3轮后仍未解答凶兆提问中的问题，或一艘星舰摧毁了探测器</p><hr /><p><strong>效果</strong>探测器爆炸，将碎片射向触发的星舰。如果该星舰在5个区域内，它受到@Damage[(6d10+31)[piercing]]伤害（@Check[reflex|dc:33|basic]豁免）。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰的船员在3轮后仍未解开不祥请求提出的问题，或某艘星舰摧毁了探针</p><hr /><p><strong>效果</strong>探针爆炸，碎片射向触发星舰。若该星舰位于5区块内，则受到@Damage[(6d10+31)[piercing]]伤害（@Check[reflex|dc:33|basic]豁免）。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship's crew fails to solve the problem from Ominous Request after 3 rounds, or a starship destroys the probe</p><hr /><p><strong>Effect</strong> The probe explodes, sending its shards toward the triggering starship. The starship, if within 5 zones, takes @Damage[(6d10+31)[piercing]] damage (@Check[reflex|dc:33|basic] save).</p>"
         },
         {
           "id": "jcc0mLwD7Nj0SPL4",
           "expectedName": "Ominous Request",
-          "name": "凶兆提问",
-          "description": "<p><strong>触发</strong>一艘星舰移动至陷阱5个区域内</p><hr /><p><strong>效果</strong>陷阱与触发的星舰建立通讯，并提出一个逻辑问题。星舰船员须在3轮内正确解答，否则陷阱使用“失败！”。如果通过拆除探测器或解出方程来解除陷阱，陷阱便停止运作，并自行拆解，不造成危害。</p>",
+          "name": "不祥请求",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该陷阱5区块内</p><hr /><p><strong>效果</strong>陷阱与触发星舰建立通讯，并提出一道逻辑难题。星舰船员有3轮时间正确解题，否则陷阱便使用“失败！”。若陷阱因解除探针或解开方程式而被解除，则陷阱停止运作并无害地解体。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 5 zones of the trap</p><hr /><p><strong>Effect</strong> The trap opens comms with the triggering starship and presents a logic problem. The starship's crew has 3 rounds to correctly solve the problem, or the trap uses Failure! If the trap is disabled by disarming the probe or solving the equation, the trap deactivates and disassembles harmlessly.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A mysterious probe appears with a simple but deadly task: solve its equation or be destroyed.</p>",
-        "text": "<p>一个神秘探测器出现，布置了一项简单却致命的任务：解开它的方程，否则就被摧毁。</p>"
+        "text": "<p>一具神秘的探针出现，带来一项简单却致命的考验：解开它的方程式，否则便被摧毁。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:35], Crafting, or Thievery (expert) to disarm the probe, or @Check[arcana|dc:37] or any Science Lore (expert) to solve the equation</p>",
-        "text": "<p>@Check[computers|dc:35]、手艺或贼活（专家）以解除探测器；或@Check[arcana|dc:37]或任意科学学识（专家）以解开方程</p>"
+        "text": "<p>@Check[computers|dc:35]、手艺或盗术（专家），以解除探针；或@Check[arcana|dc:37]或任意科学学识（专家），以解开方程式</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Logic Crucible",
-        "text": "逻辑试炼炉"
+        "text": "逻辑熔炉"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(trained)</p>",
@@ -3580,13 +3580,13 @@
       }
     },
     "5TGgljErrluk0gTb": {
-      "name": "星界巨兽遗骸 Extinct Astral Behemoth",
+      "name": "灭绝星界巨兽 Extinct Astral Behemoth",
       "items": [
         {
           "id": "7NlXefjfn0RAVmrT",
           "expectedName": "Rotting Gurgle",
-          "name": "腐烂咕鸣",
-          "description": "<p><strong>触发</strong>一艘星舰在危害所在区域结束移动，或在该区域采取动作</p><hr /><p><strong>效果</strong>尸骸对触发的星舰进行一次腐蚀液滴打击。若此攻击对星舰的船体点造成伤害，分解中的黏液便覆盖该星舰，使所有星舰相对于它都处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}状态，直到船员花费1小时清洁船体，或该星舰获得1点护盾点。</p>",
+          "name": "腐尸咕噜",
+          "description": "<p><strong>触发</strong>一艘星舰在其区块内结束移动或采取动作</p><hr /><p><strong>效果</strong>尸骸对触发星舰进行一次腐蚀液滴打击。因此攻击而失去船体值的星舰会覆满腐化的黏液，致使所有星舰对它而言均处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]状态，直到船员花1小时清理船体，或该星舰获得1点护盾值为止。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship ends its movement or takes an action in the hazard's zone</p><hr /><p><strong>Effect</strong> The carcass makes a caustic droplets Strike against the triggering starship. A starship that takes damage to its Hull Points from this attack is covered in decomposing slime that causes all starships to be @UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{Concealed} to it until the crew spends 1 hour cleaning the hull or until it gains 1 Shield Point.</p>"
         },
         {
@@ -3597,19 +3597,19 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>The hulking carcass of a primal beast floats in frozen chunks suspended in a spray of its brightly pigmented blood. The hazard is a Large starship object.</p>",
-        "text": "<p>一头原始巨兽的庞大尸骸冻成碎块，悬浮在自身喷洒出的鲜艳血液中。该危害是一件大型星舰物体。</p>"
+        "text": "<p>一头原初巨兽的庞大尸骸漂浮着，冻结的肉块四散于喷溅的鲜血中，血色鲜艳夺目。该危害是一个大型星舰物体。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[nature|dc:28] (expert; gunnery) to release death gases and blood safely, or @Check[piloting|dc:26] (trained; pilot's console) to evade the hazard's secretions</p>",
-        "text": "<p>@Check[nature|dc:28]（专家；炮术）以安全释放尸气与血液；或@Check[piloting|dc:26]（受训；驾驶控制台）以躲避危害的分泌物</p>"
+        "text": "<p>@Check[nature|dc:28]（专家；炮位），以安全释放死亡气体与血液；或@Check[piloting|dc:26]（受训；飞行员操控台），以避开该危害的分泌物</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets over the course of the round and is ready to trigger again 1 round later.</p>",
-        "text": "<p>危害在该轮内重置，1轮后可以再次触发。</p>"
+        "text": "<p>该危害在本轮内重置，并在1轮后再次准备触发。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Extinct Astral Behemoth",
-        "text": "星界巨兽遗骸"
+        "text": "灭绝星界巨兽"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert)</p>",
@@ -3661,22 +3661,22 @@
         {
           "id": "G2nqmG2eqTMFS9wB",
           "expectedName": "Cosmic Rain",
-          "name": "宇宙之雨",
-          "description": "<p><strong>触发</strong>一艘星舰进入危害所在区域，或在该区域结束回合</p><hr /><p><strong>效果</strong>流星砸向触发星舰的船体，造成@Damage[1d10[cold]]伤害和@Damage[1d10[fire]]伤害（@Check[reflex|dc:19|basic]豁免）。</p>",
+          "name": "太空雨",
+          "description": "<p><strong>触发</strong>一艘星舰进入该危害的区块，或在其区块内结束回合</p><hr /><p><strong>效果</strong>陨石砸向触发星舰的船体，造成@Damage[1d10[cold]]伤害与@Damage[1d10[fire]]伤害（@Check[reflex|dc:19|basic]豁免）。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the hazard's zone or ends its turn in the hazard's zone</p><hr /><p><strong>Effect</strong> Meteors pelt the triggering starship's hull, dealing @Damage[1d10[cold]] damage and @Damage[1d10[fire]] damage (@Check[reflex|dc:19|basic] save).</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Superheated chunks of debris move at high velocity through the area. Starships in the hazard's zone are concealed from all starships outside the hazard's zone.</p>",
-        "text": "<p>过热的碎片高速穿过区域。危害所在区域内的星舰，对区域外的所有星舰都具有隐蔽。</p>"
+        "text": "<p>过热的碎块高速掠过该区域。该危害区块内的星舰对所有区块外的星舰均处于隐蔽状态。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:20] (trained) to calculate meteor trajectories, @Check[nature|dc:20] (trained) to anticipate meteor patterns, or @Check[piloting|dc:18] (trained) to evade the meteors</p>",
-        "text": "<p>@Check[computers|dc:20]（受训）以计算流星轨迹；@Check[nature|dc:20]（受训）以预判流星规律；或@Check[piloting|dc:18]（受训）以躲避流星</p>"
+        "text": "<p>@Check[computers|dc:20]（受训），以计算流星轨迹；@Check[nature|dc:20]（受训），以预判流星模式；或@Check[piloting|dc:18]（受训），以躲避流星</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets immediately.</p>",
-        "text": "<p>危害立即重置。</p>"
+        "text": "<p>该危害立即重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Meteor Shower",
@@ -3796,35 +3796,35 @@
       }
     },
     "7MOx2VBvqiKchNMD": {
-      "name": "附身作战站位 Possessed Battle Stations",
+      "name": "附身战斗岗位 Possessed Battle Stations",
       "items": [
         {
           "id": "CDvXrwm8pEmi6XkA",
           "expectedName": "Spirit Invasion",
-          "name": "灵魂入侵",
-          "description": "<p><strong>触发</strong>一个生物开始操控作战站位，或在受影响星舰上使用站位动作</p><hr /><p><strong>效果</strong>灵魂试图排斥触发生物，夺取作战站位的控制权。该生物必须尝试一次@Check[will|dc:30]豁免，依照下列结果结算。随后，作祟掷先攻。</p><hr /><p><strong>大成功</strong>该生物斥退灵魂。该生物尝试解除此作祟的技能检定获得+1状态加值，持续1小时。</p>\n<p><strong>成功</strong>该生物不受影响。</p>\n<p><strong>失败</strong>灵魂控制了作战站位，操控站位的生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}。</p>\n<p><strong>大失败</strong>灵魂控制了作战站位，操控站位的生物从死者视角体验到深空中惨死的记忆，陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}和@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}。</p>\n<p>控制作战站位的灵魂，会持续尝试排斥任何试图操控该站位的生物，直到作祟被解除。只要仍控制着作战站位，作祟便会在执行流程时，优先以最具破坏性的方式操控它控制的站位。</p>",
+          "name": "怨魂入侵",
+          "description": "<p><strong>触发</strong>一个生物开始掌舵战斗岗位，或在该星舰上使用岗位动作</p><hr /><p><strong>效果</strong>怨魂试图逐走触发生物并夺取战斗岗位的控制权。该生物必须尝试一次@Check[will|dc:30]豁免，结果如下。随后该作祟投先攻。</p><hr /><p><strong>大成功</strong>该生物斥退怨魂。该生物解除作祟的技能检定在1小时内获得+1状态加值。</p>\n<p><strong>成功</strong>该生物不受影响。</p>\n<p><strong>失败</strong>怨魂夺取战斗岗位的控制权，掌舵生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 1}。</p>\n<p><strong>大失败</strong>怨魂夺取战斗岗位的控制权，掌舵生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}并@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢 Slowed 1}，因为它从死者的视角体验到深空中的惨死记忆。</p>\n<p>控制某个战斗岗位的怨魂会不断试图逐走任何想要掌舵该岗位的生物，直到作祟被解除。只要它控制着战斗岗位，该作祟便用其流程尽可能以最具破坏性的方式掌舵其控制的岗位。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A creature starts helming a battle station or uses a station action on the affected starship</p><hr /><p><strong>Effect</strong> The spirits attempt to repel the triggering creature and seize control of the battle station. The creature must attempt a @Check[will|dc:30] save with the following results. The haunt then rolls initiative.</p><hr /><p><strong>Critical Success</strong> The creature rebukes the spirit. Skill checks attempted by the creature to disable the haunt gain a +1 status bonus for 1 hour.</p>\n<p><strong>Success</strong> The creature is unaffected.</p>\n<p><strong>Failure</strong> The spirit takes control of the battle station, and the helming creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Critical Failure</strong> The spirit takes control of the battle station, and the helming creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2} and @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} as it experiences memories of grisly deaths in deep space from the perspectives of the slain.</p>\n<p>The spirit controlling a battle station continuously attempts to repel any creature that tries to helm the battle station until the haunt is disabled. As long as it's in control of a battle station, the haunt uses its routine to prioritize helming the battle stations it controls in the most destructive way possible.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The tormented spirits of dead crewmates infest the starship's battle stations and try to force the crew to reenact their catastrophic deaths.</p>",
-        "text": "<p>死去船员饱受折磨的精魂侵占星舰的作战站位，试图强迫船员重演他们惨烈的死亡。</p>"
+        "text": "<p>死亡船员的怨魂侵占了星舰的战斗岗位，试图迫使船员重演他们灾难性的死亡。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[arcana|dc:28] (expert; magic conduit), Nature (expert; magic conduit), Occultism (expert; magic conduit), or Religion (expert; magic conduit) to magically purify the station, or @Check[athletics|dc:28] (expert; gunnery) or Intimidation (expert; gunnery) to overpower the spirit, or @Check[computers|dc:28] (expert; scanners) to ban the spirit from the data matrix, or @Check[computers|dc:28] (expert; drone console) or Crafting (expert; drone console) to force reset the possessed drones, or @Check[computers|dc:34] (expert; magic conduit, scanners) to delete a spirit's soul code, or @Check[crafting|dc:28] (expert; generator) to execute emergency countermeasures, or @Check[piloting|dc:28] (expert; pilot's console) to disorient the spirit with ace maneuvers, or @Check[religion|dc:31] (expert; magic conduit) to exorcise a battle station; a success purges one battle station, and a number of successes equal to the number of battle stations on board the starship are required to disable the haunt</p>",
-        "text": "<p>@Check[arcana|dc:28]（专家；魔法导管）、自然（专家；魔法导管）、神秘（专家；魔法导管）或宗教（专家；魔法导管），以魔法净化站位；或@Check[athletics|dc:28]（专家；炮术）或威吓（专家；炮术），以压倒精魂；或@Check[computers|dc:28]（专家；扫描仪）以将精魂逐出数据矩阵；或@Check[computers|dc:28]（专家；无人机控制台）或手艺（专家；无人机控制台），以强制重置被附身的无人机；或@Check[computers|dc:34]（专家；魔法导管、扫描仪）以删除精魂的灵魂代码；或@Check[crafting|dc:28]（专家；发电机）以执行紧急应对措施；或@Check[piloting|dc:28]（专家；驾驶控制台）以高超机动使精魂迷失方向；或@Check[religion|dc:31]（专家；魔法导管）以驱除一个作战站位中的精魂；一次成功净化一个作战站位，解除作祟所需成功次数等于星舰上的作战站位数量</p>"
+        "text": "<p>@Check[arcana|dc:28]（专家；魔法导管）、自然（专家；魔法导管）、神秘（专家；魔法导管）或宗教（专家；魔法导管），以魔法净化岗位；@Check[athletics|dc:28]（专家；炮位）或威吓（专家；炮位），以压制怨魂；@Check[computers|dc:28]（专家；扫描仪），以将怨魂逐出数据矩阵；@Check[computers|dc:28]（专家；无人机操控台）或手艺（专家；无人机操控台），以强制重置被附身的无人机；@Check[computers|dc:34]（专家；魔法导管、扫描仪），以删除怨魂的灵魂代码；@Check[crafting|dc:28]（专家；发电机），以执行应急反制措施；@Check[piloting|dc:28]（专家；飞行员操控台），以王牌机动迷惑怨魂；或@Check[religion|dc:31]（专家；魔法导管），以驱除某个战斗岗位上的邪灵；一次成功净化一个战斗岗位，成功次数达到舰上战斗岗位数量时，该作祟被解除</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(6 actions) The haunt uses its actions to helm any battle stations it controls, prioritizing piloting console station actions to move the starship closer to danger. The haunt always takes harmful or useless actions, such as leaving cover or changing the starship's heading in battle, putting the starship on a collision course, firing on allies, or neglecting the shields.</p><p>After 6 rounds, if the haunt hasn't been disabled, all creatures on board the starship experience a reenactment of the spirit crew's annihilation and take @Damage[(2d12+15)[spirit]] damage (@Check[will|dc:30|basic] save). On a critical failure, a creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}. The haunt ends once the reenactment occurs.</p>",
-        "text": "<p>（6个动作）作祟用其动作操控自己控制的任何作战站位，优先使用驾驶控制台的站位动作，使星舰更接近危险。作祟始终采取有害或无用的动作，例如离开掩蔽、在战斗中改变星舰朝向、驶向碰撞航线、向盟友开火，或忽视护盾。</p><p>6轮后，如果作祟尚未被解除，星舰上所有生物都会经历精魂船员覆灭的重演，受到@Damage[(2d12+15)[spirit]]伤害，并进行@Check[will|dc:30|basic]豁免。大失败时，生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。重演发生后，作祟结束。</p>"
+        "text": "<p>（6动作）该作祟用其动作掌舵它控制的任何战斗岗位，优先采取飞行员操控台的岗位动作，把星舰移向危险。该作祟总是采取有害或无用的动作，例如战斗中离开掩体或改变星舰朝向、让星舰驶上碰撞航线、向盟友开火，或忽视护盾。</p><p>6轮后，若该作祟未被解除，舰上所有生物都会经历怨魂船员毁灭一幕的重演，受到@Damage[(2d12+15)[spirit]]伤害（@Check[will|dc:30|basic]豁免）。大失败时，生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}。重演结束后该作祟终止。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>Unless exorcised or purged (see above), the spirits return to their battle stations over the course of 24 hours, after which the haunt can trigger again.</p>",
-        "text": "<p>除非被驱除或净化，见上文，否则精魂会在24小时内返回作战站位，之后作祟可以再次触发。</p>"
+        "text": "<p>除非被驱除或净化（见上文），怨魂会在24小时内回到各自的战斗岗位，此后该作祟可再次触发。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Possessed Battle Stations",
-        "text": "附身作战站位"
+        "text": "附身战斗岗位"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(master)</p>",
@@ -3965,19 +3965,19 @@
       }
     },
     "B3k7Slaae523cdHL": {
-      "name": "踏崖车 Clifftreader",
+      "name": "绝壁飞轮 Clifftreader",
       "items": [
         {
           "id": "JEk1zj3Ec8cnEL1T",
           "expectedName": "Grapple Launch",
-          "name": "发射抓钩",
-          "description": "<p>踏崖车向100尺内的一处垂直表面发射双抓钩，将自身拉向该表面，并展开尖刺附着其上。</p>",
+          "name": "抓钩弹射",
+          "description": "<p>绝壁飞轮向100尺内一处垂直表面发射双抓钩，并将自身拉向该表面，用其可展开的尖刺攀附其上。</p>",
           "expectedDescription": "<p>The clifftreader fires its dual grappling hooks at a vertical surface within 100 feet and pulls itself to that surface, clinging onto it with its deployable spikes.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Scaling the sides of buildings as easily as it scales cliffsides, the clifftreader races through mountains and cityscapes alike with ease. This unique vehicle looks like a motorcycle whose singular, large wheel loops over the pilot, with deployable spikes to hook into and climb cliff faces. It's also equipped with two grappling hooks to leap across gaps.</p>",
-        "text": "<p>踏崖车攀爬建筑外墙与峭壁同样轻松，能在山地和城市间自在驰骋。这种独特载具形似摩托车，唯一的巨大车轮从驾驶员上方环绕而过，并能展开尖刺，钩住崖面攀爬。它还配备两个抓钩，用于跨越间隙。</p>"
+        "text": "<p>绝壁飞轮攀爬建筑外墙如同攀爬崖壁般轻松，在山地与都市景观间都能自如疾驰。这台独特的载具形似一辆摩托，其唯一的巨轮环绕驾驶员转动，并配有可展开的尖刺以钩住并攀上崖面。它还装有两具抓钩，用于跃过裂谷。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -3993,17 +3993,17 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Clifftreader",
-        "text": "踏崖车"
+        "text": "绝壁飞轮"
       }
     },
     "CFVl5DPPJopqTP3e": {
-      "name": "小行星带 Asteroid Field",
+      "name": "小行星场 Asteroid Field",
       "items": [
         {
           "id": "1H41TzvGbAD7gQp2",
           "expectedName": "Collide",
           "name": "撞击",
-          "description": "<p><strong>触发</strong>一艘星舰穿过危害所在区域，但其移动既非在该区域开始，也非在该区域结束</p><hr /><p><strong>效果</strong>危害对触发的星舰进行一次碰撞打击。一颗小行星被摧毁。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰穿过该危害的区块，但其移动既不始于也不止于该区块</p><hr /><p><strong>效果</strong>该危害对触发星舰进行一次碰撞打击。一颗小行星被摧毁。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves through the hazard's zone but doesn't start or end its movement in that zone</p><hr /><p><strong>Effect</strong> The hazard makes a collision Strike against the triggering starship. One asteroid is destroyed.</p>"
         },
         {
@@ -4014,19 +4014,19 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>A sprawling field of floating rocks litters this part of space. The hazard is a Large starship object.</p>",
-        "text": "<p>大片漂浮岩石散布在这片太空中。此危害是一件大型星舰物体。</p>"
+        "text": "<p>这片太空中散落着一大片漂浮的岩石。该危害是一个大型星舰物体。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:21] (trained; scanners) to calculate a safe route, or @Check[piloting|dc:23] (trained; pilot's console) to navigate around the hazard (these checks don't disable the hazard)</p>",
-        "text": "<p>@Check[computers|dc:21]（受训；扫描仪）以计算安全路线；或@Check[piloting|dc:23]（受训；驾驶控制台）以绕过危害，这些检定不会解除危害</p>"
+        "text": "<p>@Check[computers|dc:21]（受训；扫描仪），以计算安全路线；或@Check[piloting|dc:23]（受训；飞行员操控台），以绕开该危害（这些检定不会解除该危害）。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The asteroid field resets automatically until at least 10 asteroids have been destroyed, eliminating the hazard.</p>",
-        "text": "<p>小行星带会自动重置，直到至少10颗小行星被摧毁，消除危害。</p>"
+        "text": "<p>小行星场会自动重置，直到至少10颗小行星被摧毁，该危害随之消除。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Asteroid Field",
-        "text": "小行星带"
+        "text": "小行星场"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(trained)</p>",
@@ -4034,7 +4034,7 @@
       }
     },
     "DTsSeGM6ffKWRtoi": {
-      "name": "黏液侵扰 Slime Infestation",
+      "name": "黏液侵染 Slime Infestation",
       "items": [
         {
           "id": "gbIdERe0QdjnXJJ6",
@@ -4053,40 +4053,40 @@
         {
           "id": "Url6rDtvyu8HgITs",
           "expectedName": "Melt Through Hull",
-          "name": "熔穿船壳",
-          "description": "<p><strong>触发</strong>一艘中型或更大的星舰位于距危害0个区域处</p><hr /><p><strong>效果</strong>危害出现在星舰上一间房内，与外墙（船壳）相邻的一个5尺方格中；出现位置随机决定或由GM决定。随后，危害掷先攻。</p>",
+          "name": "熔穿船体",
+          "description": "<p><strong>触发</strong>一艘中型或更大星舰位于该危害0区块内</p><hr /><p><strong>效果</strong>该危害出现在星舰内部某个舱室中、紧邻外墙（船体）的5尺方格内（随机或由主持人确定）。随后该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A Medium or larger starship is within 0 zones of the hazard</p><hr /><p><strong>Effect</strong> The hazard appears in a 5-foot square adjacent to an exterior (hull) wall inside a room on board the starship (determined randomly or by the GM). The hazard then rolls initiative.</p>"
         },
         {
           "id": "pcUPggEaC4Zgzgrp",
           "expectedName": "Proliferate Slime",
-          "name": "黏液增殖",
-          "description": "<p>危害以能抓握的卷须缓缓爬行，用酸性黏液覆盖房间的天花板、地面和墙壁。危害将其黏液扩展至三个相邻的5尺立方体内。受影响区域变为困难地形。作战站位因黏液增殖而被黏液覆盖时，便发生故障。危害可以穿过星舰的门、舱壁、船壳和其他设施来进行黏液增殖。</p>",
+          "name": "增殖黏液",
+          "description": "<p>该危害借可卷曲的触须缓缓前行，以酸蚀黏液覆盖一个舱室的天花板、地板与墙壁。该危害将其黏液扩展至三个相邻的5尺立方。受影响区域变为困难地形。因增殖黏液而被黏液覆盖的战斗岗位陷入失灵。该危害可穿过门、舱壁、船体及星舰的其他结构来增殖黏液。</p>",
           "expectedDescription": "<p>Inching forward on prehensile tendrils, the hazard covers the ceiling, floor, and walls of a room with acidic slime. The hazard expands its slime to three adjacent 5-foot cubes. The affected area becomes difficult terrain. Battle stations become malfunctioning when they're covered in slime due to Proliferate Slime. The hazard can Proliferate Slime through doors, bulkheads, hulls, and other features of a starship.</p>"
         },
         {
           "id": "BZm65NfoWsY2xBNx",
           "expectedName": "Spew Corrosive Vapor",
           "name": "喷吐腐蚀蒸气",
-          "description": "<p>危害10尺内的所有生物受到@Damage[2d8[acid]]伤害，进行一次@Check[fortitude|dc:19|basic]豁免。此外，豁免失败的生物陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}，大失败时则为@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}。</p>",
+          "description": "<p>该危害10尺内的所有生物受到@Damage[2d8[acid]]伤害，@Check[fortitude|dc:19|basic]豁免。此外，豁免失败的生物@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 Sickened 1}（大失败时@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 Sickened 2}）。</p>",
           "expectedDescription": "<p>All creatures within 10 feet of the hazard takes @Damage[2d8[acid]] damage with a @Check[fortitude|dc:19|basic] save. Additionally, a creature that fails its save is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1} (@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} on critical failure).</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>An unwelcome infestation pollutes the decks with sticky slime that proliferates throughout a starship.</p>",
-        "text": "<p>令人厌恶的侵染以黏稠黏液污染甲板，在整艘星舰内蔓延。</p>"
+        "text": "<p>一场不受欢迎的侵染以黏稠的黏液污染甲板，并在整艘星舰内蔓延。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[nature|dc:18] (trained) or Survival (trained) to denature the hazard with chemicals (destroys a @Template[type:cone|distance:5] of slime on a success, or @Template[type:cone|distance:10] on a critical success), or @Check[religion|dc:25] (expert; magic conduit) to purify the starship; two successes are required to disable the hazard, or destroy every infested square</p>",
-        "text": "<p>@Check[nature|dc:18]（受训）或生存（受训）以化学药剂使危害变性，成功时摧毁@Template[type:cone|distance:5]黏液，大成功时摧毁@Template[type:cone|distance:10]；或@Check[religion|dc:25]（专家；魔法导管）以净化星舰，需要两次成功才能解除危害；也可以摧毁每个被侵染的方格</p>"
+        "text": "<p>@Check[nature|dc:18]（受训）或生存（受训），以用化学药剂使该危害变性（成功摧毁@Template[type:cone|distance:5]的黏液，大成功则@Template[type:cone|distance:10]）；或@Check[religion|dc:25]（专家；魔法导管），以净化星舰；解除该危害需两次成功，或摧毁每个被侵染的格子</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(2 actions) The hazard uses Proliferate Slime each round, spreading to as many rooms as possible until the starship interior is covered or the hazard is destroyed. The hazard then uses Spew Corrosive Vapor.</p>",
-        "text": "<p>（2个动作）危害每轮使用黏液增殖，尽可能蔓延到更多房间，直到覆盖整艘星舰内部或被摧毁。危害随后使用喷吐腐蚀蒸气。</p>"
+        "text": "<p>（2动作）该危害每轮使用增殖黏液，尽可能蔓延到更多舱室，直到星舰内部被覆盖或该危害被摧毁。随后该危害使用喷吐腐蚀蒸气。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The slime returns and begins proliferating again in 24 hours unless the entire starship is completely cleansed, or the starship is restored to full Hull Points.</p>",
-        "text": "<p>除非整艘星舰被彻底清洁，或船体点恢复至满值，否则黏液会在24小时后返回并再次增殖。</p>"
+        "text": "<p>除非整艘星舰被彻底清洁，或星舰恢复至满船体值，否则黏液会在24小时后归来并再次开始增殖。</p>"
       },
       "cnText_system_attributes_hp_details": {
         "expected": "6 HP per 5-foot cube",
@@ -4094,31 +4094,31 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Slime Infestation",
-        "text": "黏液侵扰"
+        "text": "黏液侵染"
       }
     },
     "ECKDKewe5C19190q": {
-      "name": "不祥小行星 Ominous Planetoid",
+      "name": "不祥小行星体 Ominous Planetoid",
       "items": [
         {
           "id": "41RbJ1UC2kxHl0wG",
           "expectedName": "Did You See That?",
-          "name": "你看到了吗？",
-          "description": "<p><strong>触发</strong>危害位于星舰的传感器范围内，且该星舰使用由扫描仪授予的站位动作</p><hr /><p><strong>效果</strong>扫描仪探测到一团形如行星、蠕动不休的触手。触发星舰上的所有生物受到@Damage[(3d12+18)[mental]]伤害（@Check[will|dc:38|basic]豁免）。豁免失败时，该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}；大失败时，它还会陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞2}。</p>",
+          "name": "你看见了吗？",
+          "description": "<p><strong>触发</strong>该危害位于星舰传感器范围内时，一艘星舰使用其扫描仪赋予的岗位动作</p><hr /><p><strong>效果</strong>扫描仪捕捉到一团形似行星的蠕动触手。触发星舰上所有生物受到@Damage[(3d12+18)[mental]]伤害（@Check[will|dc:38|basic]豁免）。失败时，该生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}；大失败时，它还会@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞 Stupefied 2}。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship uses a station action granted by its scanners while the hazard is within the starship's sensor range</p><hr /><p><strong>Effect</strong> The scanners pick up a wriggling mass of tentacles shaped like a planet. All creatures on board the triggering starship take @Damage[(3d12+18)[mental]] damage (@Check[will|dc:38|basic] save). On a failure, the creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}; on a critical failure, it's also @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 2}.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>This planet looks like a wriggling mass of tentacles.</p>",
-        "text": "<p>这颗行星看起来像一团蠕动的触手。</p>"
+        "text": "<p>这颗行星看上去是一团蠕动的触手。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[arcana|dc:36] (master; magic conduit), @Check[nature|dc:36] (master; magic conduit), @Check[occultism|dc:36] (master; magic conduit), or @Check[religion|dc:36] (master; magic conduit) to ward against the hazard</p>",
-        "text": "<p>@Check[arcana|dc:36]（大师；魔法导管）、@Check[nature|dc:36]（大师；魔法导管）、@Check[occultism|dc:36]（大师；魔法导管）或@Check[religion|dc:36]（大师；魔法导管），以抵御危害</p>"
+        "text": "<p>@Check[arcana|dc:36]（大师；魔法导管）、@Check[nature|dc:36]（大师；魔法导管）、@Check[occultism|dc:36]（大师；魔法导管）或@Check[religion|dc:36]（大师；魔法导管），以抵御该危害</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets immediately, but it can't affect the same starship again for the next 24 hours. Disabling the hazard protects the starship that disabled it from being affected by it again, but doing so doesn't permanently destroy the planetoid.</p>",
-        "text": "<p>危害立即重置，但在接下来的24小时内无法再次影响同一艘星舰。解除危害可保护解除它的星舰，避免再次受其影响，但不会永久摧毁这颗小行星。</p>"
+        "text": "<p>该危害立即重置，但它在接下来的24小时内无法再次影响同一艘星舰。解除该危害可使解除它的星舰免于再次受其影响，但此举并不能永久摧毁这颗小行星体。</p>"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert) or Scan for Magic</p>",
@@ -4126,30 +4126,30 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Ominous Planetoid",
-        "text": "不祥小行星"
+        "text": "不祥小行星体"
       }
     },
     "EGwGal4Z8zQZUnGn": {
-      "name": "螺旋行者 Spiralrunner",
+      "name": "螺旋奔行车 Spiralrunner",
       "items": [
         {
           "id": "Ix8tPaZQarxhoQ4q",
           "expectedName": "Boring Drills",
-          "name": "钻孔钻头",
-          "description": "<p>螺旋行者造成的碰撞伤害忽略物体的前5点硬度。如果螺旋行者的碰撞伤害，将一个物体或其中一部分降至0生命值，且被摧毁的部分足够大，可供螺旋行者穿过，则螺旋行者、驾驶员和乘客均不受伤害。</p>",
+          "name": "钻掘钻头",
+          "description": "<p>螺旋奔行车的碰撞伤害忽略物体硬度的前5点。若被撞目标是某物体，或其某一部分，且该部分大到螺旋奔行者可整体驶越——只要其生命值被撞击伤害降至0，则螺旋奔行者及其驾驶员、乘客均不受伤害。</p>",
           "expectedDescription": "<p>Collision damage from a spiralrunner ignores the first 5 points of an object's Hardness. If an object or section of an object large enough for the spiralrunner to drive through is reduced to 0 Hit Points by a spiralrunner's collision damage, the spiralrunner and its pilot and passengers take no damage.</p>"
         },
         {
           "id": "PCxB67edf1Bd0PNo",
           "expectedName": "Tunneler",
-          "name": "掘隧",
-          "description": "<p>螺旋行者使用掘地速度时，沿路留下宽10尺、高5尺的隧道。</p>",
+          "name": "掘道者",
+          "description": "<p>螺旋奔行车使用掘地速度时，会在其路径上留下一条宽10尺、高5尺的隧道。</p>",
           "expectedDescription": "<p>When a spiralrunner uses its burrow Speed, it leaves a tunnel 10 feet wide and 5 feet high in its path.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The spiralrunner speeds both on the roads and below them. Equipped with a massive burrowing drill and an array of smaller drills on its bumper, this sturdy rally car can dive into the earth, boring new paths to race down in its wake.</p>",
-        "text": "<p>螺旋行者能在道路及其下方疾驰。这辆坚固的拉力赛车配有巨大的掘地钻头，保险杠上还排列着一组小钻头，可以钻入地下，沿途开辟新的赛道。</p>"
+        "text": "<p>螺旋奔行车既能在公路上飞驰，也能钻到公路之下。它装有一具巨型掘进钻头，保险杠上还有一排小钻头；这台结实的拉力赛车能一头扎进地层，钻出可供其后竞速的新路径。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -4161,42 +4161,42 @@
       },
       "cnText_system_details_speed": {
         "expected": "50 feet (motorized), burrow 35 feet (motorized)",
-        "text": "50尺（机动），掘穴35尺（机动）"
+        "text": "50尺（机动），掘地35尺（机动）"
       },
       "cnText_prototypeToken_name": {
         "expected": "Spiralrunner",
-        "text": "螺旋行者"
+        "text": "螺旋奔行车"
       }
     },
     "EZff0TWHMAXaSewo": {
-      "name": "陆行独木舟 Landcutter Canoe",
+      "name": "破陆独木舟 Landcutter Canoe",
       "items": [
         {
           "id": "w9eean7DdFjAnbzU",
           "expectedName": "Maneuverable",
-          "name": "灵活机动",
-          "description": "<p>配备足额熟练桨手的划桨式陆行独木舟，可以快速转向、原地转向或倒划。每次在短于载具自身长度的距离内转向90度，都额外消耗5尺移动距离。倒划速度至多为游泳速度的一半，且倒划时不能转向。</p>",
+          "name": "机动灵活",
+          "description": "<p>配齐老练桨手时，划桨的破陆独木舟可以迅速转向、原地转向并倒划。每次在不足一个载具长度内完成的90度转向需额外消耗5尺移动力。其倒划速度不得超过游泳速度的一半，且倒划时无法转向。</p>",
           "expectedDescription": "<p>With a full complement of skilled rowers, a rowed landcutter canoe can turn swiftly, turn in place, and row backward. Each 90-degree turn made in less than a vehicle length costs 5 extra feet of movement. It can row backward no faster than half its swim Speed, and it can't turn while rowing backward.</p>"
         },
         {
           "id": "VWYNUYAJ5Jstimac",
           "expectedName": "Portage",
-          "name": "水陆转移",
-          "description": "<p>陆行独木舟切换移动模式，撑起船桨在陆地上行走，或沉入水中，以划桨方式穿越波浪。</p>",
+          "name": "搬抬",
+          "description": "<p>破陆独木舟在行进模式间切换，升到桨上在陆地行走，或沉入水中被划着渡过波浪。</p>",
           "expectedDescription": "<p>The landcutter switches between travel modes, rising onto its paddles to walk on land or sinking into the water to be rowed across the waves.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Landcutter canoes are often used on mountainous worlds with difficult portages and were first developed on Vesk Prime. This vessel has lightweight metallic paddles that are reinforced so they can be slotted into ball joints attached to the hull, allowing it to rise from the water and walk on the blades of the paddles.</p>",
-        "text": "<p>陆行独木舟最初在维斯克主星开发，常用于山地众多、陆上搬运困难的世界。它配有轻质金属桨，经强化后可以插入船壳上的球形关节，使船离开水面，以桨叶步行。</p>"
+        "text": "<p>破陆独木舟常用于需要艰难陆路搬运的多山世界，最早在维斯克主星研发。这艘船的轻型金属桨经过加固，可插入船体上的球窝接头，使船从水中升起，踩在桨叶上行走。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 2 rowers (on water)",
-        "text": "1名驾驶员，2名划桨手（水上时）"
+        "text": "1名驾驶员，2名桨手（水上）"
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 16) or Diplomacy (DC 18; on water)",
-        "text": "驾驶（DC 16）或交涉（DC 18；水上时）"
+        "text": "驾驶（DC 16）或交涉（DC 18；水上）"
       },
       "cnText_system_details_speed": {
         "expected": "25 feet (motorized), swim 30 feet (rowed)",
@@ -4204,7 +4204,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Landcutter Canoe",
-        "text": "陆行独木舟"
+        "text": "破陆独木舟"
       },
       "cnText_system_details_passengers": {
         "expected": "5 (on land), 3 (on water)",
@@ -4217,21 +4217,21 @@
         {
           "id": "Jf0AwBS2QpAm967R",
           "expectedName": "Ride The Current",
-          "name": "乘风而行",
-          "description": "<p><strong>需求</strong>滑翔摩托身处空中</p><hr /><p><strong>效果</strong>滑翔摩托展开机翼，使其能使用飞行速度，直到下次接触地面。滑翔摩托必须先以乘风而行启动飞行速度，才能使用该速度。</p>",
+          "name": "乘风",
+          "description": "<p><strong>需求</strong>滑翔摩托处于空中</p><hr /><p><strong>效果</strong>滑翔摩托的机翼张开，使其可使用飞行速度直至下次触地。滑翔摩托若未先以乘风启动，就不能使用其飞行速度。</p>",
           "expectedDescription": "<p><strong>Requirements</strong> The glidecycle is in the air</p><hr /><p><strong>Effect</strong> The glidecycle's wings pop open, allowing it to use its fly Speed until it next touches the ground. A glidecycle can't use its fly Speed without first activating it with Ride the Current.</p>"
         },
         {
           "id": "NpOfdNZtkGNWXfKW",
           "expectedName": "Jump Start",
-          "name": "跃升启动",
-          "description": "<p>你使用单动作版本的驾驶，随后滑翔摩托的引擎将其向上推进，跃至20尺高的空中。</p>",
+          "name": "跳跃启动",
+          "description": "<p>你使用1动作版本的驱动，随后滑翔摩托的引擎将其向上推举，把它弹射至20尺高的空中。</p>",
           "expectedDescription": "<p>You use the 1-action version of Drive, then the glidecycle's engine propels it upward, launching it 20 feet into the air.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The glidecycle originated with offroad racers trying to incorporate canyons and gorges into their tracks. With the press of a button, the motorcycle pops out ultralight wings from its sides and dives through the air.</p>",
-        "text": "<p>滑翔摩托源自越野赛车手将峡谷和沟壑纳入赛道的尝试。按下按钮，摩托车两侧就会弹出超轻机翼，凌空滑翔。</p>"
+        "text": "<p>滑翔摩托源自越野赛车手想把峡谷与深谷纳入赛道的尝试。只需按下一个按钮，摩托车两侧便弹出超轻型机翼，随即俯冲进入空中。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -4239,7 +4239,7 @@
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 16) or Nature (DC 19, wind only)",
-        "text": "驾驶（DC 16）或自然（DC 19，仅限风力）"
+        "text": "驾驶（DC 16）或自然（DC 19；仅限风力）"
       },
       "cnText_system_details_speed": {
         "expected": "50 feet (motorized) or fly 25 feet (wind)",
@@ -4251,19 +4251,19 @@
       }
     },
     "FwIniYREcTwHoWq2": {
-      "name": "掠云艇 Cloudskipper",
+      "name": "云跃艇 Cloudskipper",
       "items": [
         {
           "id": "3sfh8vv6s74Rk0Rf",
           "expectedName": "Reconfigure",
-          "name": "再配置",
-          "description": "<p>掠云艇调整推进器。它获得35尺游泳速度，但失去飞行速度，或反向切换。</p>",
+          "name": "重构",
+          "description": "<p>云跃艇调整其推进器。它获得35尺游泳速度但失去飞行速度，或反之。</p>",
           "expectedDescription": "<p>The cloudskipper adjusts its thrusters. It gains a swim Speed of 35 feet but loses its fly Speed, or vice versa.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Shaped like a slender bullet with a sharp nose, a cloudskipper is a one-person pod with short wings and adjustable thrusters. By adjusting the angle of the wings and thrusters, the cloudskipper can transition between skipping along the water and racing through the skies.</p>",
-        "text": "<p>掠云艇是一种单人舱，形似尖头的细长子弹，配有短翼和可调推进器。调整机翼与推进器角度，就能在掠水与空中疾驰之间切换。</p>"
+        "text": "<p>云跃艇形似一枚细长子弹，尖头短翼，配有可调推进器，是单人座舱。通过调整机翼与推进器的角度，云跃艇可在掠水而行与疾驰天际之间切换。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -4279,31 +4279,31 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Cloudskipper",
-        "text": "掠云艇"
+        "text": "云跃艇"
       }
     },
     "FwosnnfuxTLAKgPd": {
-      "name": "量子交错 Quantum Crossover",
+      "name": "量子交叠 Quantum Crossover",
       "items": [
         {
           "id": "vavhUU1WFK1IdaVg",
           "expectedName": "Station Scramble!",
-          "name": "站位乱序！",
-          "description": "<p><strong>触发</strong>一艘星舰进入陷阱所在的区域</p><hr /><p><strong>效果</strong>在另一个现实中，熟悉的船员担任着不同职务。星舰上所有操控作战站位的生物都必须成功通过一次@Check[will|dc:28]豁免。每个失败的生物都被随机传送至另一个作战站位；若所有站位均有人操控，则传送至一个与其他站位相邻的空间。在接下来1小时内，受影响的生物可以花费1个具有专注特征的动作获取其他时间线中的知识，但只能如此做一次。它选择下列一项技能：@Check[arcana|dc:28]、@Check[computers|dc:28]、@Check[crafting|dc:28]、@Check[occultism|dc:28]、@Check[nature|dc:28]、@Check[piloting|dc:28]或@Check[religion|dc:28]。在1分钟内，于被传送到的站位使用站位动作时，该生物可以用所选技能代替所需的任何其他技能。</p>",
+          "name": "岗位错乱！",
+          "description": "<p><strong>触发</strong>一艘星舰进入与该陷阱相同的区块</p><hr /><p><strong>效果</strong>在另一个现实中，熟悉的船员担任着不同的职务。星舰上所有正在掌舵战斗岗位的生物必须成功通过@Check[will|dc:28]豁免。失败的生物被随机传送到另一个战斗岗位；若所有岗位皆有人掌舵，则传送到另一个战斗岗位旁的相邻格。受影响生物可在接下来的1小时内花费1个具专注特征的动作，获取来自其他时间线的知识，从而从下列技能中选择一项：@Check[arcana|dc:28]、@Check[computers|dc:28]、@Check[crafting|dc:28]、@Check[occultism|dc:28]、@Check[nature|dc:28]、@Check[piloting|dc:28]或@Check[religion|dc:28]。在1分钟内，该生物在被传送到的岗位上采取岗位动作时，可用该技能替代任何不同的所需技能。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the same zone as the trap</p><hr /><p><strong>Effect</strong> In another reality, familiar crew members have different roles. All creatures helming a battle station on board the starship must succeed at a @Check[will|dc:28] save. Each creature that fails is teleported at random to another battle station or a space adjacent to a different battle station if all of them are helmed. Once within the next hour, an affected creature can spend 1 action that has the concentrate trait to access knowledge from other timelines, allowing it to choose one of the following skills: @Check[arcana|dc:28], @Check[computers|dc:28], @Check[crafting|dc:28], @Check[occultism|dc:28], @Check[nature|dc:28], @Check[piloting|dc:28], or @Check[religion|dc:28]. For 1 minute, the creature can use that skill in place of any different required skill when taking a station action at the station they were teleported to.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Another timeline collides with the present.</p>",
-        "text": "<p>另一条时间线与当前现实相撞。</p>"
+        "text": "<p>另一条时间线与当下相撞。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[arcana|dc:28] (expert; magic conduit) or Occultism (expert; magic conduit) to realign reality, or Counter Magic (magic conduit; 4th rank; counteract DC 24) to counteract the trap</p>",
-        "text": "<p>@Check[arcana|dc:28]（专家；魔法导管）或神秘（专家；魔法导管），以重新校准现实；或反制魔法（魔法导管；4环；反制DC 24），以反制陷阱</p>"
+        "text": "<p>@Check[arcana|dc:28]（专家；魔法导管）或神秘（专家；魔法导管），以重新校准现实；或用反制魔法（魔法导管；4环；反制DC 24）反制该陷阱</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The trap resets automatically after 1 minute.</p>",
-        "text": "<p>陷阱在1分钟后自动重置。</p>"
+        "text": "<p>该陷阱在1分钟后自动重置。</p>"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert) or Scan for Magic</p>",
@@ -4311,7 +4311,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Quantum Crossover",
-        "text": "量子交错"
+        "text": "量子交叠"
       }
     },
     "GH1knwqnj2K8C0mg": {
@@ -4347,26 +4347,26 @@
       }
     },
     "GLA4A7mUgcK1LWgX": {
-      "name": "船式摩托 Boatercycle",
+      "name": "水陆摩托 Boatercycle",
       "items": [
         {
           "id": "vl8dsa9RfjMaIMCF",
           "expectedName": "Reconfigure",
-          "name": "再配置",
-          "description": "<p>船式摩托转动车轮。它获得40尺速度，但失去游泳速度，或反向切换。</p>",
+          "name": "重构",
+          "description": "<p>水陆摩托转动其车轮。它获得40尺速度但失去游泳速度，或反之。</p>",
           "expectedDescription": "<p>The boatercycle rotates its wheels. It gains a Speed of 40 feet but loses its swim Speed, or vice versa.</p>"
         },
         {
           "id": "9gE8WPLgi6P9xDOL",
           "expectedName": "Pedal Power",
           "name": "脚踏动力",
-          "description": "<p>电池耗尽时，可以通过一个1分钟活动，将船式摩托配置为使用脚踏动力，以作应急。此时它按牵引式载具运作。</p>",
+          "description": "<p>作为电池耗尽时的应急手段，可通过1分钟活动将水陆摩托配置为脚踏动力。此时它按牵引载具运作。</p>",
           "expectedDescription": "<p>As an emergency measure if its battery runs dry, a boatercycle can be configured to use pedal power as a 1-minute activity. This functions as a pulled vehicle.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>With an aerodynamic shape and bidirectional wheels that swivel into twin propjets, a boatercycle's purpose is obvious. It can seamlessly transition between road and sea, allowing an adventurous pilot to traverse the glimmering beaches of resort worlds however they please.</p>",
-        "text": "<p>船式摩托采用流线造型，双向车轮可旋转成一对喷泵，其用途一望即知。它能在公路与海洋之间无缝切换，让爱冒险的驾驶员随心驰骋于度假世界闪耀的海滩。</p>"
+        "text": "<p>流线型车身加上可翻转成一对涵道螺旋桨的双向车轮，水陆摩托的用途一目了然。它能在公路与海面之间无缝切换，让爱冒险的驾驶员随心所欲地穿行于度假世界的闪光海滩。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -4382,14 +4382,14 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Boatercycle",
-        "text": "船式摩托"
+        "text": "水陆摩托"
       }
     },
     "HEQR3TLJIo8j9wLg": {
-      "name": "极奢游艇 Ultra-Luxe Yacht",
+      "name": "至尊豪华游艇 Ultra-Luxe Yacht",
       "cnText_system_details_description": {
         "expected": "<p>The wealthiest citizens of the Pact Worlds just can't help but show off their wealth, and luxurious yachts are designed to do just that. More a mobile marine resort than a vehicle, they contain everything needed to entertain the passengers for months at a time, including theaters, swimming pools, top-of-the-line holoprojectors, lavish sleeping quarters, and even a landing pad for small aircraft. Despite their size, these ships are meant to operate with almost no crew, to allow for the utmost privacy of the owner and their guests.</p>",
-        "text": "<p>协约世界最富有的公民总忍不住炫耀财富，豪华游艇正为此而设计。比起载具，它们更像移动的海上度假胜地，配有让乘客数月娱乐不休的一切设施，包括剧院、泳池、顶级全息投影仪、奢华卧室，甚至还有小型飞行器停机坪。尽管体型庞大，这些船仍被设计成几乎无需船员便可运作，为主人和宾客提供最大限度的隐私。</p>"
+        "text": "<p>协约世界最富有的公民总忍不住炫耀财富，而豪华游艇正是为此而造。它更像是移动的海上度假村而非载具，内部一应俱全，可让乘客连续数月娱乐：剧院、游泳池、顶级全息投影器、奢华卧舱，甚至还有小型飞行器的降落坪。尽管体量惊人，这些船的设计意图是以几乎为零的船员配置运转，以保证船主及其宾客的私密性。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -4405,35 +4405,35 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Ultra-Luxe Yacht",
-        "text": "极奢游艇"
+        "text": "至尊豪华游艇"
       }
     },
     "HJuohodEvhqZqpHd": {
-      "name": "古代炮击 Ancient Bombardment",
+      "name": "远古轰炸 Ancient Bombardment",
       "items": [
         {
           "id": "a0tg2Toje5B0uz3a",
           "expectedName": "Target Acquired",
-          "name": "锁定目标",
-          "description": "<p><strong>触发</strong>一艘星舰移动至危害6个区域内</p><hr /><p><strong>效果</strong>危害向该星舰发射四枚追踪导弹。导弹最初位于距触发星舰6个区域处。随后，陷阱掷先攻。</p>",
+          "name": "目标锁定",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该危害6区块内</p><hr /><p><strong>效果</strong>该危害向其发射四枚追踪导弹。导弹从距触发星舰6区块处出发。随后陷阱投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 6 zones of the hazard</p><hr /><p><strong>Effect</strong> The hazard launches four seeking missiles at it. The missiles begin 6 zones away from the triggering starship. The trap then rolls initiative.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Stray munitions from an ancient battle hurtle across space and time, seeking targets they were never intended for.</p>",
-        "text": "<p>一场古老战役遗留的流弹穿越时空，寻找原本不属于它们的目标。</p>"
+        "text": "<p>一场远古战役的流弹穿越时空飞驰，寻找着本不该被它们瞄准的目标。</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) Each missile moves 2 zones toward the triggering starship. When a missile reaches the starship's zone, it explodes, dealing @Damage[3d10[fire],3d10[piercing]] damage to the starship (@Check[reflex|dc:38|basic] save). Each missile pursues the triggering starship until it explodes or is disabled or destroyed.</p>",
-        "text": "<p>（1个动作）每枚导弹向触发星舰移动2个区域。导弹抵达星舰所在区域时爆炸，对星舰造成@Damage[3d10[fire],3d10[piercing]]伤害，并进行@Check[reflex|dc:38|basic]豁免。每枚导弹都会追逐触发星舰，直到爆炸、被解除或被摧毁。</p>"
+        "text": "<p>（1动作）每枚导弹向触发星舰移动2区块。导弹抵达该星舰所在区块时爆炸，对星舰造成@Damage[3d10[fire],3d10[piercing]]伤害（@Check[reflex|dc:38|basic]豁免）。每枚导弹都会追击触发星舰，直到爆炸、被解除或被摧毁。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The hazard resets after 1 day.</p>",
-        "text": "<p>危害在1日后重置。</p>"
+        "text": "<p>该危害在1天后重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Ancient Bombardment",
-        "text": "古代炮击"
+        "text": "远古轰炸"
       }
     },
     "I3S3uAIPmf8ferVO": {
@@ -4525,35 +4525,35 @@
       }
     },
     "JWUqNZIcNNReYwqQ": {
-      "name": "现实裂口 Rip in Reality",
+      "name": "现实裂隙 Rip in Reality",
       "items": [
         {
           "id": "JSWtaTjWrtoqk1id",
           "expectedName": "Void's Embrace",
-          "name": "虚空之拥",
-          "description": "<p><strong>触发</strong>一艘星舰进入陷阱所在区域</p><hr /><p><strong>效果</strong>陷阱试图将触发星舰上的所有生物拉入现实裂口。星舰上的每个生物都必须尝试一次@Check[will|dc:33]豁免。随后，陷阱掷先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物奋力爬出裂口。它陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}。</p>\n<p><strong>失败</strong>该生物被拉入裂口。它陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}和@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。</p>\n<p><strong>大失败</strong>该生物被拉入裂口。它陷入惊惧2和@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}，且直到陷阱被解除前都无法逃出裂口。</p>",
+          "name": "虚空拥抱",
+          "description": "<p><strong>触发</strong>一艘星舰进入该陷阱的区块</p><hr /><p><strong>效果</strong>陷阱试图把触发星舰上的所有生物拖入现实裂隙。舰上每个生物必须尝试一次@Check[will|dc:33]豁免。随后该陷阱投先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物从裂隙中挣扎而出。该生物@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 1}。</p>\n<p><strong>失败</strong>该生物被拖入裂隙。该生物@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢 Slowed 1}且@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 2}。</p>\n<p><strong>大失败</strong>该生物被拖入裂隙。该生物惊惧2且@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]，且在陷阱被解除前无法逃离裂隙。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the trap's zone</p><hr /><p><strong>Effect</strong> The trap attempts to pull all creatures on board the triggering starship into the reality breach. Each creature on the starship must attempt a @Check[will|dc:33] save. The trap then rolls initiative.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature claws out from the breach. The creature is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p><strong>Failure</strong> The creature is pulled into the breach. The creature is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 2}.</p>\n<p><strong>Critical Failure</strong> The creature is pulled into the breach. The creature is frightened 2 and @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilized}, and it can't escape from the breach until the trap is disabled.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Gnashing, toothy mouths and spiny tentacles grope and writhe inside a pit that just appeared out of nowhere.</p>",
-        "text": "<p>一个凭空出现的深坑中，长满牙齿的嘴不停咬合，棘刺触手摸索扭动。</p>"
+        "text": "<p>凭空出现的深坑里，咬牙切齿的利齿巨口与带刺触手相互摸索、扭动。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[occultism|dc:38] (master) or @Check[religion|dc:38] (master) to seal the pit (two successes are required to disable the trap), or @UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{Dispel Magic} (7th rank; counteract DC 37) or planar seal or planar tether (7th rank; counteract DC 33) to counteract the trap</p>",
-        "text": "<p>@Check[occultism|dc:38]（大师）或@Check[religion|dc:38]（大师）以封闭深坑，解除陷阱需要两次成功；或@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]{解除魔法}（7环；反制DC 37），或位面封锁、位面系留（7环；反制DC 33），以反制陷阱</p>"
+        "text": "<p>@Check[occultism|dc:38]（大师）或@Check[religion|dc:38]（大师），以封住深坑（解除该陷阱需两次成功）；或以@UUID[Compendium.pf2e.spells-srd.Item.9HpwDN4MYQJnW0LG]（7环；反制DC 37）、位面封锁或位面束缚（7环；反制DC 33）反制该陷阱</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) As an action, the trap manifests mind-rending visions of eldritch creatures from another reality. Each creature inside the reality breach takes @Damage[(3d10+16)[mental]] damage (@Check[will|dc:35|basic] save). A creature can attempt an Arcana or Occultism check in place of their saving throw, if desired.</p>",
-        "text": "<p>（1个动作）陷阱用一个动作呈现来自另一现实的诡异生物幻象，撕裂心智。现实裂口内的每个生物受到@Damage[(3d10+16)[mental]]伤害，并进行@Check[will|dc:35|basic]豁免。如果愿意，生物可以用奥法或神秘检定代替豁免。</p>"
+        "text": "<p>（1动作）陷阱作为1个动作，显现出另一现实中异界生物的撕心幻象。现实裂隙内的每个生物受到@Damage[(3d10+16)[mental]]伤害（@Check[will|dc:35|basic]豁免）。生物若愿意，可尝试一次奥秘或神秘检定来替代其豁免检定。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The trap resets after 1 hour.</p>",
-        "text": "<p>陷阱在1小时后重置。</p>"
+        "text": "<p>该陷阱在1小时后重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Rip in Reality",
-        "text": "现实裂口"
+        "text": "现实裂隙"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(master)</p>",
@@ -4561,56 +4561,56 @@
       }
     },
     "JfeI83zV00ZzGINh": {
-      "name": "神性恒星 Deific Star",
+      "name": "神性之星 Deific Star",
       "items": [
         {
           "id": "j3nvlZlAuRlsSkRw",
           "expectedName": "Divine Adoration",
-          "name": "神性崇拜",
-          "description": "<p><strong>触发</strong>一艘星舰移动至危害10个区域内</p><hr /><p><strong>效果</strong>神性恒星迫使渺小的生物崇拜自己。10个区域内的生物必须尝试一次@Check[will|dc:47]豁免。失败时，生物陷入@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{迷魂}，并须花费所有动作，将此危害奉为神明加以崇拜，直到危害的下个回合开始；期间无法使用反应。虔诚信奉其他神明的生物，在此豁免上获得+1状态加值。随后，危害掷先攻。</p>",
+          "name": "神圣崇敬",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该危害10区块内</p><hr /><p><strong>效果</strong>神性之星迫使较弱的生物崇拜它。10区块内的生物必须尝试一次@Check[will|dc:47]豁免。失败时，生物陷入@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]，并必须花费其全部动作把该危害当作神祇崇拜，直到该危害下个回合开始；此期间它们无法使用反应。对另一位神祇信仰坚定的生物，其豁免获得+1状态加值。随后该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 10 zones of the hazard</p><hr /><p><strong>Effect</strong> The deific star compels lesser creatures to worship it. Creatures within 10 zones must attempt a @Check[will|dc:47] save. On a failure, creatures are @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} and must spend all their actions worshipping the hazard as a god until the beginning of the hazard's next turn and can't use reactions during this time. Creatures with strong faith in another god gain a +1 status bonus to their save. The hazard then rolls initiative.</p>"
         },
         {
           "id": "KQj5LbyYkzwwdQQt",
           "expectedName": "Direct Herald",
-          "name": "指挥神使",
-          "description": "<p>危害在10个区域内的一艘星舰上召唤一个特定的18级或更低等级生物。该生物在危害被创建时决定，可以是天族、邪魔、棱光裔，或与神性恒星有关的其他类型生物。该生物掷先攻，并持续存在，直到被击败或召回。有人解除危害时，该生物也会消失。如果危害已有神使在场，则改为指示该生物在危害之后立即进行自己的回合，或召回神使。与大多数被召唤生物不同，召唤出的神使每轮可以使用3个动作和反应。</p>",
+          "name": "指令神使",
+          "description": "<p>该危害在10区块内一艘星舰上召唤一个特定的18级或更低生物。该生物在创建危害时确定。它可能是天族、魔族、棱镜人或与神性之星相关的任何其他生物类型。该生物投先攻，并留存至被击败或被召回。若有人解除该危害，该生物也会消失。若该危害已有神使在场，则改为指令该生物在该危害之后立即行动，或召回神使。与多数召唤生物不同，被召唤的神使每轮可使用3个动作，且可使用反应。</p>",
           "expectedDescription": "<p>This hazard summons a specific 18th-level or lower creature on board a starship within 10 zones. The creature is determined when the hazard is created. The creature might be a celestial, fiend, prismeni, or any other creature type associated with the deific star. The creature rolls initiative and remains until defeated or recalled. The creature also disappears if someone disables the hazard. If the hazard already has a herald present, the hazard instead directs the creature to take its turn immediately after the hazard or recalls the herald. The summoned herald can use 3 actions each round and reactions, unlike most summoned creatures.</p>"
         },
         {
           "id": "M1KltIrIdMTLWwM4",
           "expectedName": "Stellar Blessing",
-          "name": "恒星赐福",
-          "description": "<p>危害祝福一个目标。如果目标是星舰，其船体点与护盾点恢复至满值，且所有故障作战站位被修复。如果目标是生物，其生命值恢复至满值，且影响它的所有负面状态被移除。</p>",
+          "name": "星辰祝福",
+          "description": "<p>该危害祝福一个目标。若目标是一艘星舰，其HP与SP完全恢复，所有失灵的岗位得到修复。若目标是一个生物，其HP完全恢复，且影响它的所有负面状态被移除。</p>",
           "expectedDescription": "<p>The hazard blesses a target. If the target is a starship, its HP and SP are fully restored, and all malfunctioning battle stations are repaired. If the target is a creature, its HP is fully restored, and all negative conditions affecting it are removed.</p>"
         },
         {
           "id": "W3KBbWMDMuVnu5QT",
           "expectedName": "Stellar Smite",
-          "name": "恒星神罚",
-          "description": "<p>危害惩击一个目标，造成@Damage[(4d10+22)[fire]]伤害和@Damage[(4d10+22)[spirit]]伤害，进行一次@Check[fortitude|dc:47|basic]豁免。因恒星神罚的伤害而死的生物，除非获得神明的奇迹恩惠，否则无法以任何方法复活。</p>",
+          "name": "星辰惩击",
+          "description": "<p>该危害惩击一个目标，造成@Damage[(4d10+22)[fire]]伤害与@Damage[(4d10+22)[spirit]]伤害，@Check[fortitude|dc:47|basic]豁免。任何因星辰惩击的伤害而死亡的生物，除蒙受神祇的奇迹恩典外，无法以任何方式复活。</p>",
           "expectedDescription": "<p>The hazard smites a target, dealing @Damage[(4d10+22)[fire]] damage and @Damage[(4d10+22)[spirit]] damage with a @Check[fortitude|dc:47|basic] save. Any creature that dies from damage caused by Stellar Smite can't be brought back from the dead by any means other than a miraculous favor from a deity.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A sacred or profane entity with tremendous godlike power manifests as a living star.</p>",
-        "text": "<p>一个拥有如神般强大力量的神圣或亵渎实体，显现为一颗活体恒星。</p>"
+        "text": "<p>一个拥有巨大神力、神圣或昌渎的存在，显现为一颗活生生的恒星。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[deception|dc:48] (legendary; any battle station) or Diplomacy (legendary; any battle station) to earn the entity's favor, @Check[performance|dc:48] (legendary; any battle station) to challenge it to a contest and win, or @Check[religion|dc:48] (legendary; any battle station) to worship it or overwhelm it with another deity's power; four successes are required to disable the hazard</p>",
-        "text": "<p>@Check[deception|dc:48]（传奇；任意作战站位）或交涉（传奇；任意作战站位），以赢得实体青睐；@Check[performance|dc:48]（传奇；任意作战站位）以挑战并赢得竞赛；或@Check[religion|dc:48]（传奇；任意作战站位）以崇拜它或用另一神祇的力量压倒它；解除危害需要四次成功</p>"
+        "text": "<p>@Check[deception|dc:48]（传奇；任意战斗岗位）或交涉（传奇；任意战斗岗位），以赢得该存在的青睐；@Check[performance|dc:48]（传奇；任意战斗岗位），以向其发起比拼并取胜；或@Check[religion|dc:48]（传奇；任意战斗岗位），以崇拜它，或以另一位神祇的力量压制它；解除该危害需要四次成功</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(3 actions) If the hazard is hostile to any starships within 10 zones, it Directs Herald and orders it to attack all targets the hazard has judged unworthy. Then, it uses Stellar Smite to punish targets and Stellar Blessing to reward others, depending on how the deific star's edicts and anathemas align with present targets. The hazard's edicts and anathemas should be determined when the hazard is created.</p>",
-        "text": "<p>（3个动作）如果危害对10个区域内的任何星舰怀有敌意，就使用指挥神使，命令其攻击危害判为不配的所有目标。随后，根据神性恒星的敕令和禁忌与当前目标的关系，使用恒星神罚惩罚目标，并用恒星赐福奖励其他目标。危害的敕令和禁忌应在创建危害时确定。</p>"
+        "text": "<p>（3动作）若该危害对10区块内的任何星舰怀有敌意，它便指令神使，命其攻击所有被该危害判定为不配的目标。随后，它依据神性之星的典范与禁忌同当前目标的契合程度，用星辰惩击惩罚目标、用星辰祝福奖赏他人。该危害的典范与禁忌应在创建时确定。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>This hazard can't be destroyed except by a god or godlike entity and can reform at any time.</p>",
-        "text": "<p>除神祇或如神般的实体外，没有任何事物能够摧毁此危害，且它可以随时重塑。</p>"
+        "text": "<p>除神祇或神般存在外，该危害无法被摧毁，且可在任意时刻重新成形。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Deific Star",
-        "text": "神性恒星"
+        "text": "神性之星"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(legendary)</p>",
@@ -4618,33 +4618,33 @@
       }
     },
     "KeaTh28RoYhzBMP1": {
-      "name": "巅峰战舰 Apex Battleship",
+      "name": "巅峰战列舰 Apex Battleship",
       "items": [
         {
           "id": "56QyNixIWiCV4swN",
           "expectedName": "Artillery Battery",
-          "name": "炮组齐射",
-          "description": "<p><strong>频率</strong>每天四次</p><hr /><p><strong>效果</strong>战舰以炮组向200尺内的一个@Template[type:burst|distance:20]发起弹幕炮击。区域内的生物与物体受到@Damage[4d8[fire]|options:area-damage]伤害和@Damage[4d8[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:32|basic]豁免）。除了驾驶员，船员或乘客也可以使用此能力。</p>",
+          "name": "炮击阵列",
+          "description": "<p><strong>频率</strong>每日4次</p><hr /><p><strong>效果</strong>战舰以炮组齐射，瞄准200尺内一个@Template[type:burst|distance:20]区域。区域内的生物与物体受到@Damage[4d8[fire]|options:area-damage]伤害与@Damage[4d8[bludgeoning]|options:area-damage]伤害（@Check[reflex|dc:32|basic]豁免）。此能力可由驾驶员之外的船员或乘客使用。</p>",
           "expectedDescription": "<p><strong>Frequency</strong> four times per day</p><hr /><p><strong>Effect</strong> The battleship unleashes a barrage from its artillery batteries, targeting a @Template[type:burst|distance:20] within 200 feet. Creatures and objects in the area take @Damage[4d8[fire]|options:area-damage] damage and @Damage[4d8[bludgeoning]|options:area-damage] damage (@Check[reflex|dc:32|basic] save). This ability can be used by crew or passengers, in addition to the pilot.</p>"
         },
         {
           "id": "YOBXvsNcirCPPgyC",
           "expectedName": "EMP",
-          "name": "电磁脉冲（EMP）",
-          "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p><strong>效果</strong>战舰释放电磁脉冲，使敌舰失灵。@Template[type:emanation|distance:50]内的生物与物体必须尝试一次@Check[fortitude|dc:32]豁免检定。</p><hr /><p><strong>大成功</strong>目标不受影响。</p>\n<p><strong>成功</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障1}，持续1轮。</p>\n<p><strong>失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障2}，持续1分钟。</p>\n<p><strong>大失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障4}，持续1分钟。</p>",
+          "name": "电磁脉冲",
+          "description": "<p><strong>频率</strong>每10分钟1次</p><hr /><p><strong>效果</strong>战舰释放电磁脉冲，瘫痪敌方船只。@Template[type:emanation|distance:50]范围内的生物与物体必须尝试@Check[fortitude|dc:32]豁免。此能力可由驾驶员之外的船员或乘客使用。</p><hr /><p><strong>大成功</strong>目标不受影响。</p>\n<p><strong>成功</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 1}，持续1轮。</p>\n<p><strong>失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 2}，持续1分钟。</p>\n<p><strong>大失败</strong>目标陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 4}，持续1分钟。</p>",
           "expectedDescription": "<p><strong>Frequency</strong> once per 10 minutes</p><hr /><p><strong>Effect</strong> The battleship unleashes an electromagnetic pulse, disabling enemy ships. Creatures and objects in a @Template[type:emanation|distance:50] must attempt a @Check[fortitude|dc:32] saving throw.</p><hr /><p><strong>Critical Success</strong> The target is unaffected.</p>\n<p><strong>Success</strong> The target becomes @UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{Glitching 1} for 1 round.</p>\n<p><strong>Failure</strong> The target becomes @UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{Glitching 2} for 1 minute.</p>\n<p><strong>Critical Failure</strong> The target becomes @UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{Glitching 4} for 1 minute.</p>"
         },
         {
           "id": "ZscmaRm6vYkDjO7i",
           "expectedName": "Laser Sweep",
-          "name": "激光横扫",
+          "name": "激光扫射",
           "description": "<p><strong>频率</strong>每轮一次</p><hr /><p><strong>效果</strong>战舰以巨型激光横扫战场，对生物和物体造成@Damage[8d6[fire]|options:area-damage]伤害，作用范围为@Template[type:cone|distance:60]（@Check[reflex|dc:32|basic]豁免）。除驾驶员外，船员或乘客也能使用此能力。</p>",
           "expectedDescription": "<p><strong>Frequency</strong> once per round</p><hr /><p><strong>Effect</strong> The battleship sweeps its massive laser across the battlefield, dealing @Damage[8d6[fire]|options:area-damage] damage to creatures and objects in a @Template[type:cone|distance:60] (@Check[reflex|dc:32|basic] save). This ability can be used by crew or passengers, in addition to the pilot.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>This colossal ship is built for one purpose: war. It wears that purpose proudly, with its massive spinal laser cannon, reinforced batteries, and anti-artillery armor clearly displayed to make a bold statement on whichever sea it finds itself. The battleship's passenger quarters are typically filled with off-duty crew rather than civilians, allowing it to be active around the clock as its crew and pilot operate in shifts. Despite its size, the apex battleship is far from sluggish or clumsy, with massive turbine engines that allow it to keep pace with smaller craft in battle.</p>",
-        "text": "<p>这艘庞大巨舰仅为战争而建，并以此为荣。巨大的纵轴激光炮、强化炮组和抗炮击装甲毫不遮掩，无论驶入哪片海域，都以鲜明姿态宣示其用途。战舰客舱通常住着轮休船员而非平民，让驾驶员与船员轮班，全天候运作。尽管体型庞大，巅峰战舰绝不迟钝笨拙，巨大的涡轮引擎使其能在战斗中跟上小型船只。</p>"
+        "text": "<p>这艘巨舰为唯一目的而生：战争。它也自豪地展示这一目的——巨大的舰脊激光炮、加固炮组与反炮击装甲，无论驶向哪片海域都昭示着强硬立场。战舰的乘客舱通常住满轮休的船员而非平民，使其能昼夜不停运转，由船员与驾驶员轮班操作。尽管体型庞大，巅峰战列舰绝不迟钝笨拙，其巨型涡轮引擎足以在战斗中跟上更小的船只。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 Pilot, 8 crew",
@@ -4660,7 +4660,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Apex Battleship",
-        "text": "巅峰战舰"
+        "text": "巅峰战列舰"
       }
     },
     "KomnJHpQMJhDWKIk": {
@@ -4669,29 +4669,29 @@
         {
           "id": "630xnNptqs0H18Jp",
           "expectedName": "Prime Munition",
-          "name": "预备弹药",
-          "description": "<p><strong>触发</strong>一艘星舰进入陷阱所在区域</p><hr /><p><strong>效果</strong>陷阱的引爆值设为0，然后陷阱投掷先攻。</p>",
+          "name": "弹药起爆",
+          "description": "<p><strong>触发</strong>一艘星舰进入该陷阱的区块</p><hr /><p><strong>效果</strong>该陷阱的引爆值设为0，然后陷阱投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the trap's zone</p><hr /><p><strong>Effect</strong> The trap's detonation value is set to 0, then the trap rolls initiative.</p>"
         },
         {
           "id": "RPLFvFsUyPPCafPr",
           "expectedName": "Detonate",
           "name": "引爆",
-          "description": "<p><strong>触发</strong>引爆值达到5，有人解除或重新编程爆炸物的检定失败，或一艘星舰离开陷阱所在的区域</p><hr /><p><strong>效果</strong>陷阱爆炸，对1个区域范围内的所有星舰造成@Damage[(6d12+37)[fire]]伤害（@Check[reflex|dc:38|basic]豁免），并使舰上所有生物暴露于超强辐射。距离不超过2个区域的星舰受到@Damage[(4d12+26)[fire]]伤害，这些星舰上的生物暴露于重度辐射。</p>",
+          "description": "<p><strong>触发</strong>引爆值达到5、有人解除或重新编程炸药的检定失败，或一艘星舰离开该陷阱的区块</p><hr /><p><strong>效果</strong>陷阱爆炸，对1区块内所有星舰造成@Damage[(6d12+37)[fire]]伤害（@Check[reflex|dc:38|basic]豁免），并使舰上所有生物暴露于剧烈辐射（《主持人核心》91页）。最远2区块外的星舰受到@Damage[(4d12+26)[fire]]伤害，其舰上生物暴露于严重辐射（《主持人核心》91页）。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> The detonation value reaches 5, someone fails a check to disarm or reprogram the explosive, or a starship leaves the trap's zone</p><hr /><p><strong>Effect</strong> The trap explodes, dealing @Damage[(6d12+37)[fire]] damage to all starships within 1 zone (@Check[reflex|dc:38|basic] save) and exposing all creatures on board to incredible radiation. Starships up to 2 zones away take @Damage[(4d12+26)[fire]] damage, and creatures on board those starships are exposed to severe radiation.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A stray munition packed with powerful explosives is primed to detonate.</p>",
-        "text": "<p>一枚装满强力炸药的遗落弹药已准备引爆。</p>"
+        "text": "<p>一枚塞满强力炸药的流弹已进入待爆状态。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:38] (expert) to reprogram the explosive, or @Check[crafting|dc:34] (expert) to disarm the explosive, or @Check[religion|dc:43] (master) to pray for a miracle; three successes required to disable the trap</p>",
-        "text": "<p>@Check[computers|dc:38]（专家）以重编爆炸物；或@Check[crafting|dc:34]（专家）以拆除爆炸物；或@Check[religion|dc:43]（大师）以祈求奇迹；解除陷阱需要三次成功</p>"
+        "text": "<p>@Check[computers|dc:38]（专家），以重新编程炸药；@Check[crafting|dc:34]（专家），以解除炸药；或@Check[religion|dc:43]（大师），以祈求奇迹；解除该陷阱需三次成功</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The trap's detonation value goes up by 1. When the detonation value reaches 5, the trap emits a red light before it Detonates.</p>",
-        "text": "<p>（1个动作）陷阱的引爆值增加1。引爆值达到5时，陷阱先发出红光，随后引爆。</p>"
+        "text": "<p>（1动作）该陷阱的引爆值增加1。当引爆值达到5时，陷阱亮起红光，随后引爆。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Unstable Munition",
@@ -4771,32 +4771,32 @@
         {
           "id": "FcB6W0IWdoqHK8D6",
           "expectedName": "Organic Life Support",
-          "name": "有机维生系统",
-          "description": "<p>生物潜艇的鳃和内部肠道生物群能无限期地为船员提供空气、食物和水，但每天必须给潜艇喂食一个中型生物（通常是鱼），以维持这些系统。</p>",
+          "name": "有机生命维持",
+          "description": "<p>生物潜艇的鳃与内部肠道菌群可为其船员无限量产出空气、食物与水，但该船每日须被喂食一个中型生物（通常是鱼）以维持这些系统。</p>",
           "expectedDescription": "<p>A biosub's gills and internal gut biome can produce air, food, and water for its crew indefinitely, though the ship must be fed a Medium creature (usually a fish) every day to maintain these systems.</p>"
         },
         {
           "id": "4OGw8UGC1X5xLEbp",
           "expectedName": "Semi-Living",
-          "name": "半生命体",
-          "description": "<p>虽然生物潜艇有一部分是活体，其科技组件却使它更能抵御多数载具免疫的效应（反之亦然）。任何适用于生物或物体的效应都会影响生物潜艇，但对抗通常只影响其中一类的效应时，它的豁免获得+2环境加值。</p>",
+          "name": "半活体",
+          "description": "<p>尽管生物潜艇部分是活体，其技术组件使它比多数载具更能抵抗那些本应免疫的效果（反之亦然）。任何作用于生物或物体的效果都会影响生物潜艇，但它在通常只作用于其中一方的效果上获得+2环境加值豁免。</p>",
           "expectedDescription": "<p>Though a biosub is partially alive, its technological components make it more resistant to effects most vehicles are immune to (and vice versa). Any effect that applies to creatures or objects affects a biosub, though it gets a +2 circumstance bonus to saves against effects that would normally only affect one or the other.</p>"
         },
         {
           "id": "8CG4srpHCBbaTVe7",
           "expectedName": "Submersible",
-          "name": "潜水能力",
-          "description": "<p>生物潜艇能在水下航行，其构造能承受任何深度的水压。</p>",
+          "name": "可潜航",
+          "description": "<p>生物潜艇可在水面下航行，其构造可承受任意深度的水压。</p>",
           "expectedDescription": "<p>A biosub can travel beneath the surface of the water, built to withstand water pressure at any depth.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>In an effort to overcome the enormous challenge of creating vessels that can withstand the pressures of the deep sea, some engineers have capitalized on life's ability to adapt to even the most extreme conditions. Biosubs use a combination of cutting-edge submersible technology and advanced biotech grafts to create a semi-living ship. Thanks to this unique construction, they enjoy some of the benefits (and drawbacks) of being simultaneously a living creature and a piece of technology.</p>",
-        "text": "<p>建造能够承受深海压力的船只极为困难，一些工程师因此利用生命适应极端条件的能力。生物潜艇结合尖端潜水技术与先进的生物工程植入物，造出半活体船只。得益于这种独特构造，它们同时作为活物和科技产物，享有两者的部分优势，也承受部分弊端。</p>"
+        "text": "<p>为克服“制造能承受深海压力的船只”这一巨大挑战，一些工程师转而利用生命适应极端条件的能力。生物潜艇结合尖端潜航技术与先进生物工程嫁接，造就了半活体船只。得益于此种独特构造，它同时兼具活体生物与科技产物的部分优势（与劣势）。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 2 crew",
-        "text": "1名驾驶员，2名车组人员"
+        "text": "1名驾驶员，2名船员"
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 30), Diplomacy (DC 32), or Nature (DC 28)",
@@ -4824,47 +4824,47 @@
         {
           "id": "PRE1r2L8RCB0dYWW",
           "expectedName": "Detect Enemy",
-          "name": "侦测敌舰",
-          "description": "<p><strong>触发</strong>一艘敌方星舰在登舰舱周围3个区域内开始其回合</p><hr /><p><strong>效果</strong>登舰舱朝触发星舰移动1个区域，然后投掷先攻。</p>",
+          "name": "侦测敌人",
+          "description": "<p><strong>触发</strong>一艘敌方星舰在距登舰舱3区块内开始其回合</p><hr /><p><strong>效果</strong>登舰舱向触发星舰移动1区块，然后投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> An enemy starship starts its turn within 3 zones of the boarding pod</p><hr /><p><strong>Effect</strong> The boarding pod moves 1 zone toward the triggering starship, then rolls initiative.</p>"
         },
         {
           "id": "e3nPi9wAyI3KLrQh",
           "expectedName": "Collide",
           "name": "撞击",
-          "description": "<p>该危害飞向一艘星舰，试图与其相撞。目标必须成功通过@Check[reflex|dc:17]豁免，否则该危害便会嵌入星舰。它会随星舰一同移动，直到被摧毁或解除。</p>",
+          "description": "<p>该危害飞向一艘星舰并试图撞上它。目标必须成功通过@Check[reflex|dc:17]豁免，否则该危害嵌入星舰之中。它与该星舰一同移动，直到被摧毁或解除。</p>",
           "expectedDescription": "<p>This hazard flies toward a starship and attempts to collide with it. The target must succeed at a @Check[reflex|dc:17] save, or the hazard becomes embedded in the starship. It moves with the starship until it's destroyed or disabled.</p>"
         },
         {
           "id": "dXmqtpdfg2eEROwt",
           "expectedName": "Deploy Boarder",
-          "name": "部署登舰者",
-          "description": "<p><strong>需求</strong>该危害嵌入一艘星舰</p><hr /><p><strong>效果</strong>该危害释放其登舰小队，小队成员在创建该危害时决定。登舰生物投掷先攻，并战斗至被摧毁为止。登舰生物每轮能使用3个动作，也能使用反应。</p>",
+          "name": "部署登舰兵",
+          "description": "<p><strong>需求</strong>该危害已嵌入一艘星舰</p><hr /><p><strong>效果</strong>该危害放出其登舰队，成员在创建该危害时确定。登舰生物投先攻，并战斗至被摧毁。登舰生物每轮可使用3个动作，且可使用反应。</p>",
           "expectedDescription": "<p><strong>Requirements</strong> The hazard is embedded in a starship</p><hr /><p><strong>Effect</strong> This hazard unleashes its boarding party, determined when the hazard is created. The boarding creature rolls initiative and fights until destroyed. The boarding creature can use 3 actions each round and can use reactions.</p>"
         },
         {
           "id": "elBgurbKsVB8B0qU",
           "expectedName": "Jet Propel",
-          "name": "喷气推进",
-          "description": "<p>该危害移动2个区域。</p>",
+          "name": "喷射推进",
+          "description": "<p>该危害移动2区块。</p>",
           "expectedDescription": "<p>The hazard moves 2 zones.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A boarding pod containing a hostile boarding party launches through space.</p>",
-        "text": "<p>一个载有敌对登舰队的登舰舱发射出去，穿越太空。</p>"
+        "text": "<p>一具载着敌意登舰队的登舰舱穿越太空发射而来。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:17] (trained; scanners) to hack and disable the boarding pod before it collides (two successes are required to disable it in this way); @Check[piloting|dc:17] (trained; pilot's console) to shake off a boarding pod that has collided with the starship</p>",
-        "text": "<p>@Check[computers|dc:17]（受训；扫描仪）以在碰撞前骇入并解除登舰舱，以此方式解除需要两次成功；@Check[piloting|dc:17]（受训；驾驶控制台）以甩掉已经撞上星舰的登舰舱</p>"
+        "text": "<p>@Check[computers|dc:17]（受训；扫描仪），以在登舰舱撞击前骇入并解除它（以此方式解除需两次成功）；@Check[piloting|dc:17]（受训；飞行员操控台），以甩掉已撞上星舰的登舰舱</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(2 actions) The hazard Jet Propels, then Collides against a starship in its zone. If the hazard has successfully Collided against a starship, it instead Deploys Boarder.</p>",
-        "text": "<p>（2个动作）危害先使用喷气推进，随后对其所在区域内的一艘星舰碰撞。如果危害已经成功碰撞星舰，则改为部署登舰者。</p>"
+        "text": "<p>（2动作）该危害先喷射推进，然后对与其同区块的一艘星舰进行撞击。若该危害已成功撞击某艘星舰，则改为部署登舰兵。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>Manually salvage the boarding pod and repair it.</p>",
-        "text": "<p>手动打捞并修复登舰舱。</p>"
+        "text": "<p>手动打捞登舰舱并进行修理。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Boarding Pod",
@@ -4876,19 +4876,19 @@
       }
     },
     "OT7Lt067mN0XOsiE": {
-      "name": "岩浆巡航船 Magma Cruiser",
+      "name": "熔岩巡洋艇 Magma Cruiser",
       "items": [
         {
           "id": "HX5xhvB4dzVRflzA",
           "expectedName": "Thermal Shielding",
-          "name": "隔热防护",
-          "description": "<p>岩浆巡航船的防火屏障也会保护船员。岩浆巡航船上的生物免疫炎热或更低程度环境高温的效应。此外，它们会将酷热环境的效应降低至极热的效应。</p>",
+          "name": "隔热护罩",
+          "description": "<p>熔岩巡洋艇的防火护罩同样保护其船员。船上的生物免疫炎热（Severe heat）或更低程度的环境高温。此外，他们将酷热（Incredible heat）的影响降低为极热（Extreme heat）。</p>",
           "expectedDescription": "<p>A magma cruiser's fire shielding protects its crew as well. Creatures on board a magma cruiser are immune to the effects of severe environmental heat or less. In addition, they reduce the effects of incredible environmental heat to those of extreme heat.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>With innumerable planets in the galaxy, there are always worlds that are worth exploring but have inherently dangerous environments. Engineers and shipbuilders see these hazardous environments not as deterrents, but as challenges to overcome. Worlds covered in magma or lava are often ideal locations for manufacturing or mining facilities, but surveyors and future inhabitants need a way to safely traverse the surface of such planets. While these magma cruisers are most common in Near Space, similar vessels also exist for other hostile environments such as acid lakes.</p>",
-        "text": "<p>星系中行星无数，总有值得探索却环境险恶的世界。工程师和造船师将这些危险环境视为需要克服的挑战。岩浆或熔岩覆盖的世界通常适合建造生产或采矿设施，但勘测者和未来居民需要安全穿越行星表面的手段。岩浆巡航船在近宇最为常见，也有类似船只用于酸湖等其他恶劣环境。</p>"
+        "text": "<p>银河中行星无数，总有些世界值得探索，却天生环境险恶。工程师与造船师并不把这些危险环境视为阻碍，而是视为待克服的挑战。覆满岩浆或熔岩的世界常是理想的制造或采矿基地，但勘测者与未来的居民需要一种能安全穿越此类行星表面的手段。熔岩巡洋艇在近宇最为常见，也存在用于酸湖等其他敌对环境中的同类船只。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 3 crew",
@@ -4904,7 +4904,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Magma Cruiser",
-        "text": "岩浆巡航船"
+        "text": "熔岩巡洋艇"
       }
     },
     "P1PIh59Rksi87es9": {
@@ -4914,7 +4914,7 @@
           "id": "7NlXefjfn0RAVmrT",
           "expectedName": "Attach",
           "name": "附着",
-          "description": "<p><strong>触发</strong>一艘星舰移入该危害所在的区域</p><hr /><p><strong>效果</strong>星界藤壶对触发星舰进行吸盘打击。成功时，藤壶附着在触发星舰的船体上，该星舰的速度受到–1个区域的状态减值。藤壶的消化液具有腐蚀性，在星舰回合结束时对星舰造成@Damage[1d6[acid]]伤害，直至藤壶被解除或摧毁。藤壶在5轮后自动脱落。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰移入该危害的区块</p><hr /><p><strong>效果</strong>星界藤壶对触发星舰进行一次吸盘打击。成功时，藤壶紧附在触发星舰的船体上，该星舰的速度受到–1区块的状态减值。藤壶的消化液具有腐蚀性，在星舰回合结束时对其造成@Damage[1d6[acid]]伤害，直到藤壶被解除或摧毁为止。藤壶在5轮后自动脱落。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves into the hazard's zone</p><hr /><p><strong>Effect</strong> The astral barnacles make a sucker Strike against the triggering starship. On a success, the barnacles cling to the triggering starship's hull, and the starship takes a –1-zone status penalty to its Speed. The barnacles' digestive fluids are caustic, dealing @Damage[1d6[acid]] damage to the starship at the end of the starship's turn or until the barnacles are disabled or destroyed. The barnacles fall off automatically after 5 rounds.</p>"
         },
         {
@@ -4925,11 +4925,11 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>Floating barnacles cling to the starship passing by.</p>",
-        "text": "<p>漂浮的藤壶附着在经过的星舰上。</p>"
+        "text": "<p>漂浮的藤壶缠上途经的星舰。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[nature|dc:13] (trained; magic conduit) to repel, or @Check[piloting|dc:16] (trained; pilot's console) to shake off the barnacles</p>",
-        "text": "<p>@Check[nature|dc:13]（受训；魔法导管）以驱退藤壶；或@Check[piloting|dc:16]（受训；驾驶控制台）以甩掉藤壶</p>"
+        "text": "<p>@Check[nature|dc:13]（受训；魔法导管），以驱退；或@Check[piloting|dc:16]（受训；飞行员操控台），以甩掉藤壶</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Astral Barnacles",
@@ -4942,8 +4942,8 @@
         {
           "id": "zWneZhzcWSup0CR2",
           "expectedName": "Attack Formation",
-          "name": "攻击编队",
-          "description": "<p><strong>触发</strong>一艘星舰移动至作祟所在区域周围4个区域内</p><hr /><p><strong>效果</strong>四艘幽灵舰船在作祟所在区域显现。作祟对触发星舰进行两次幽灵激光打击，然后投掷先攻。</p>",
+          "name": "攻击队形",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该作祟所在区块4区块内</p><hr /><p><strong>效果</strong>四艘幽灵舰船在该作祟的区块中实体化。该作祟对触发星舰尝试两次幽灵激光打击，然后投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 4 zones of the haunt's zone</p><hr /><p><strong>Effect</strong> Four spectral vessels materialize in the haunt's zone. The haunt attempts two spectral laser Strikes against the triggering starship, then rolls initiative.</p>"
         },
         {
@@ -4956,26 +4956,26 @@
         {
           "id": "AvUmvc87HVIermrc",
           "expectedName": "Flyby Formation",
-          "name": "掠袭编队",
-          "description": "<p><strong>需求</strong>至少还剩两艘幽灵星舰</p><hr /><p><strong>效果</strong>两艘幽灵星舰一同移动至多4个区域。每艘星舰各自在移动途中的任意时点对一个目标进行幽灵激光打击；所有目标在对抗这些打击时都处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>",
+          "name": "掠飞队形",
+          "description": "<p><strong>需求</strong>至少有两艘幽灵星舰留存</p><hr /><p><strong>效果</strong>两艘幽灵星舰一同移动最多4区块。它们各自在移动途中的任意时点对目标尝试一次幽灵激光打击；所有目标对这些打击@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>",
           "expectedDescription": "<p><strong>Requirements</strong> At least two spectral starships remain</p><hr /><p><strong>Effect</strong> Two spectral starships move together up to 4 zones. Each attempts a spectral laser Strike against a target at any point during their movement; all targets are @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} to these Strikes.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Ghostly starships battle ceaselessly in this sector.</p>",
-        "text": "<p>幽灵星舰在这片星区中无休止地交战。</p>"
+        "text": "<p>幽灵般的星舰在这片星域中无休无止地交战。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[deception|dc:36] (master; scanners) to trick a spectral starship into believing its battle is won; @Check[religion|dc:34] (master; magic conduit) to exorcise one spectral starship; one success disables a spectral starship, and four successes are required to disable the haunt</p>",
-        "text": "<p>@Check[deception|dc:36]（大师；扫描仪）以骗过一艘幽灵星舰，使其相信战斗已经获胜；@Check[religion|dc:34]（大师；魔法导管）以驱除一艘幽灵星舰；一次成功解除一艘幽灵星舰，解除作祟需要四次成功</p>"
+        "text": "<p>@Check[deception|dc:36]（大师；扫描仪），以诱使一艘幽灵星舰相信其战斗已获胜；@Check[religion|dc:34]（大师；魔法导管），以驱除一艘幽灵星舰；一次成功可解除一艘幽灵星舰，解除该作祟需四次成功</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action per spectral starship) The spectral starships operate in pairs and maneuver to surround their targets whenever possible. On a typical round, one pair performs Flyby Formation, while the other pair opens fire, each of them firing one spectral laser Strikes. The haunt fights until all spectral starships are exorcised or temporarily destroyed.</p>",
-        "text": "<p>（每艘幽灵星舰1个动作）幽灵星舰两艘一组行动，尽可能机动包围目标。通常一轮中，一组使用掠袭编队，另一组开火，各进行一次幽灵激光打击。作祟会持续战斗，直到所有幽灵星舰被驱除或暂时摧毁。</p>"
+        "text": "<p>（每艘幽灵星舰1动作）幽灵星舰成对行动，并尽可能机动包抄目标。在典型的回合中，一对执行掠飞队形，另一对则开火，各自进行一次幽灵激光打击。该作祟会战斗到所有幽灵星舰都被驱除或暂时摧毁为止。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The spectral starships can't be permanently destroyed unless they're exorcised. They reform over the course of 24 hours, after which the haunt can trigger again.</p>",
-        "text": "<p>除非被驱除，否则幽灵星舰无法永久摧毁。它们会在24小时内重塑，之后作祟可以再次触发。</p>"
+        "text": "<p>除非被驱除，幽灵星舰无法被永久摧毁。它们会在24小时内重新成形，此后该作祟可再次触发。</p>"
       },
       "cnText_system_attributes_hp_details": {
         "expected": "25 HP for each Spectral Starship",
@@ -4991,40 +4991,40 @@
       }
     },
     "QhRHHJ5FlXWo5rfd": {
-      "name": "水下滑行艇 Underwater Skimmer",
+      "name": "水下掠行艇 Underwater Skimmer",
       "items": [
         {
           "id": "rrI9yFldy718fm3y",
           "expectedName": "Improved Cornering",
-          "name": "强化转向",
-          "description": "<p>处于水面模式时，水下滑行艇每向前移动一个车身长度便可转向至多180度，而非通常的90度。</p>",
+          "name": "改良转向",
+          "description": "<p>处于水面模式时，水下掠行艇每前进一个载具长度可完成至多180度转向，而非通常的90度。</p>",
           "expectedDescription": "<p>While in surface mode, an underwater skimmer can turn up to 180 degrees for every vehicle length it moves forward, instead of the normal 90 degrees.</p>"
         },
         {
           "id": "4ybLpq8UYCSKtJXZ",
           "expectedName": "Reconfigure",
-          "name": "再配置",
-          "description": "<p>滑行艇在水面模式与潜行模式之间切换。</p>",
+          "name": "重构",
+          "description": "<p>掠行艇在水面模式与潜行模式之间切换。</p>",
           "expectedDescription": "<p>The skimmer switches between surface mode and stealth mode.</p>"
         },
         {
           "id": "pVkpAARwc6Yzm9LL",
           "expectedName": "Submersible",
-          "name": "潜水能力",
-          "description": "<p>处于潜行模式时，水下滑行艇能在水下航行，最深可至1000尺。其储气罐能供1个中型生物维持至多4小时，之后该生物必须屏息，否则便开始窒息，直至滑行艇再次浮出水面。</p>",
+          "name": "可潜航",
+          "description": "<p>处于潜行模式时，水下掠行艇可在水面下航行，深度可达1,000尺。其储气罐可为一个中型生物提供至多4小时的呼吸，之后该生物必须屏息或开始窒息，直至掠行艇再次浮出水面。</p>",
           "expectedDescription": "<p>While in stealth mode, an underwater skimmer can travel beneath the surface of the water, to a depth of up to 1,000 feet. Its air reservoir can sustain 1 Medium creature for up to 4 hours, after which they must hold their breath or begin to suffocate until the skimmer surfaces again.</p>"
         },
         {
           "id": "wIxesVtKwTvpkewL",
           "expectedName": "Underwater Infiltration",
           "name": "水下渗透",
-          "description": "<p>水下滑行艇处于潜行模式且潜入水下时，驾驶员可以用一个载具动作进行[[/act hide]]，将其效果赋予滑行艇。这样做时，可以用驾驶检定代替隐秘检定。</p>",
+          "description": "<p>当水下掠行艇处于潜行模式并已下潜时，驾驶员可以以载具动作进行[[/act hide]]，将益处赋予该艇。此时其可用驾驶检定代替隐秘检定。</p>",
           "expectedDescription": "<p>While an underwater skimmer is in stealth mode and submerged, the pilot can [[/act hide]] as a vehicle action, conferring the benefits to the skimmer. They can roll Piloting instead of Stealth to do so.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>These nimble scout vessels can move quickly or stealthily in naval theaters, changing between configurations to meet the needs of the mission. Though they were originally military vehicles, they're also widely used by marine xenobiologists, divers, and others who need a versatile undersea craft.</p>",
-        "text": "<p>这些灵巧侦察船能在海战中迅速或隐秘地行动，切换配置以满足任务需求。虽然最初是军用载具，如今海洋异星生物学家、潜水者以及其他需要多用途水下载具的人也广泛使用它们。</p>"
+        "text": "<p>这些灵巧的侦察艇能在海战中快速或隐秘地移动，通过切换构型满足任务需求。它们原本是军用载具，如今也广泛用于海洋异星生物学家、潜水员以及其他需要多功能水下船只的人。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5036,11 +5036,11 @@
       },
       "cnText_system_details_speed": {
         "expected": "swim 50 feet (motorized; surface mode), swim 35 feet (motorized; stealth mode)",
-        "text": "游泳50尺（机动；水面模式），游泳35尺（机动；隐秘模式）"
+        "text": "游泳50尺（机动；水面模式），游泳35尺（机动；潜行模式）"
       },
       "cnText_prototypeToken_name": {
         "expected": "Underwater Skimmer",
-        "text": "水下滑行艇"
+        "text": "水下掠行艇"
       }
     },
     "SBKIdzyEghJyQfgr": {
@@ -5076,35 +5076,35 @@
       }
     },
     "T2xb9NaE2RbisYry": {
-      "name": "遭骇入的漂流域信标 Hacked Drift Beacon",
+      "name": "被骇入的漂流信标 Hacked Drift Beacon",
       "items": [
         {
           "id": "1tKRt8KmvJgMXFgy",
           "expectedName": "Spam Storm",
-          "name": "垃圾广告风暴",
-          "description": "<p><strong>触发</strong>一艘星舰移动至该危害周围1个区域内，或使用任意扫描仪站位动作，以该危害所在区域为目标</p><hr /><p><strong>效果</strong>陷阱投放一则定向广告，诱使观众花费信用点购买产品或服务。所有能看见、听见或感知该广告的生物（包括通过星舰传感器感知）都必须进行@Check[will|dc:17]豁免。陷阱投掷先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物处于@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}状态。</p>\n<p><strong>失败</strong>该生物处于目眩和@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{迷魂}状态，直到该危害被解除。</p>\n<p><strong>大失败</strong>该生物处于目眩和迷魂状态，除操作最近的计算机或通讯装置并按照广告指示购物之外，不能采取任何动作；这些效应持续至该危害被解除。</p>",
+          "name": "垃圾信息风暴",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该危害1区块内，或使用任何以该危害所在区块为目标的扫描仪岗位动作</p><hr /><p><strong>效果</strong>该陷阱投放一则定向广告，诱使观看者在某项产品或服务上花费信用点。所有能看见、听见或感知到这则广告的生物（包括通过星舰传感器感知者）必须尝试一次@Check[will|dc:17]豁免。该陷阱投先攻。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]。</p>\n<p><strong>失败</strong>该生物目眩且@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]，直到该危害被解除。</p>\n<p><strong>大失败</strong>该生物目眩且迷魂，并且除访问最近的计算机或通讯单元、按广告指示购物外，无法采取任何动作；这些效果持续到该危害被解除。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 1 zone of the hazard or uses any scanners station action targeting the hazard's zone</p><hr /><p><strong>Effect</strong> The trap launches a targeted ad enticing viewers to spend credits on a product or service. All creatures that can see, hear, or sense the ad (including through starship sensors) must attempt a @Check[will|dc:17] save. The trap rolls initiative.</p><hr /><p><strong>Critical Success</strong> The creature is unaffected.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{Dazzled}.</p>\n<p><strong>Failure</strong> The creature is dazzled and @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} until the hazard is disabled.</p>\n<p><strong>Critical Failure</strong> The creature is dazzled and fascinated, and it can't take any actions except to access the nearest computer or comm unit and make purchases as directed by the ad; these effects last until the hazard is disabled.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A hijacked Drift beacon broadcasts obnoxious ads or some other repetitive message.</p>",
-        "text": "<p>一个被劫持的漂流信标播放令人厌烦的广告或其他重复信息。</p>"
+        "text": "<p>一座被劫持的漂流信标广播着惹人厌的广告，或其他循环往复的信息。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:20] (trained) to repair the Drift beacon's code, @Check[crafting|dc:22] (trained) to disassemble the trap, or @Check[religion|dc:23] (trained) to consecrate it for Triune</p>",
-        "text": "<p>@Check[computers|dc:20]（受训）以修复漂流信标代码；@Check[crafting|dc:22]（受训）以拆卸陷阱；或@Check[religion|dc:23]（受训）以为三贤一祝圣信标</p>"
+        "text": "<p>@Check[computers|dc:20]（受训），以修复漂流信标的代码；@Check[crafting|dc:22]（受训），以拆解该陷阱；或@Check[religion|dc:23]（受训），以为三贤一将其祝圣</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The hazard plays a new ad, forcing all creatures that can sense it to attempt a new save against Spam Storm.</p>",
-        "text": "<p>（1个动作）危害播放一则新广告，迫使所有能感知广告的生物再次对垃圾信息风暴尝试豁免。</p>"
+        "text": "<p>（1动作）该危害播放一则新广告，迫使所有能感知到它的生物对垃圾信息风暴重新尝试豁免。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The trap deactivates and resets after 1 minute.</p>",
-        "text": "<p>陷阱在1分钟后停用并重置。</p>"
+        "text": "<p>该陷阱在1分钟后停止运作并重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Hacked Drift Beacon",
-        "text": "遭骇入的漂流域信标"
+        "text": "被骇入的漂流信标"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(trained)</p>",
@@ -5117,14 +5117,14 @@
         {
           "id": "rFcPSQBeD9p0ulOc",
           "expectedName": "Too Fast",
-          "name": "速度过快",
-          "description": "<p>水翼艇以机动性为代价换取速度。它必须移动完整速度的距离才能转向至多90度，而非通常只需移动一个车身长度。此外，其驾驶员进行具有鲁莽特征的载具动作所需的驾驶检定时，受到–2状态减值。</p>",
+          "name": "过快",
+          "description": "<p>水翼艇的速度以牺牲机动性为代价。它必须移动其全速才能完成至多90度的转向，而非通常的一个载具长度。此外，其驾驶员在带有鲁莽特征的载具动作上承受–2状态减值。</p>",
           "expectedDescription": "<p>A hydrofoil's speed comes at the cost of maneuverability. It must move its full speed to turn up to 90 degrees, instead of the normal vehicle length. In addition, its pilot takes a –2 status penalty to Piloting checks for vehicle actions with the reckless trait.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>These long and narrow boats are made to go extremely fast in straight lines but aren't much good at anything else; even experienced operators have trouble getting much maneuverability out of the fragile vessels. When you need to get light cargo or a few passengers across a body of water as quickly as possible, though, a hydrofoil is hard to beat.</p>",
-        "text": "<p>这些狭长小艇旨在以极快速度直线航行，却几乎不擅长其他事；即使经验丰富的操纵者也难以让脆弱的船身灵活机动。不过，如果需要尽快将轻型货物或少量乘客运过一片水域，很少有比水翼艇更好的选择。</p>"
+        "text": "<p>这些细长的船只为在直线上极速行驶而造，除此之外几乎一无是处；即便是老练的操作者，也很难让这脆弱的船体发挥多少机动性。不过，若你需要尽快把轻货或几名乘客送过一片水域，水翼艇几乎无可匹敌。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 1 crew",
@@ -5144,33 +5144,33 @@
       }
     },
     "TzlnFwSGU2nJCf41": {
-      "name": "终点巨轮卡车 Terminus Monster Truck",
+      "name": "终末怪兽卡车 Terminus Monster Truck",
       "items": [
         {
           "id": "LHiIcpsUGy8pFk5q",
           "expectedName": "Crusher",
           "name": "碾碎者",
-          "description": "<p>当终点巨轮卡车碾过并撞击一个目标时，如果目标因碰撞伤害而降至0生命值，巨轮卡车及其驾驶员和乘客便不受到伤害。</p>",
+          "description": "<p>当终末怪兽卡车以冲撞动作撞击目标时，若目标因碰撞伤害降至0生命值，则该卡车及其驾驶员与乘客不受伤害。</p>",
           "expectedDescription": "<p>When a terminus monster truck Runs Over and rams a target, if the target is reduced to 0 Hit Points by the collision damage, the monster truck and its pilots and passengers take no damage.</p>"
         },
         {
           "id": "CKRj9Yq7uvABREmM",
           "expectedName": "Huge Wheels",
-          "name": "巨大车轮",
-          "description": "<p>终点巨轮卡车能驶上并越过至多5尺高的障碍，但它将这些空间视为困难地形，巨型悬挂车轮不会忽略这种困难地形。</p>",
+          "name": "巨型车轮",
+          "description": "<p>终末怪兽卡车可翻越高达5尺的障碍物，但会将这些空间视为困难地形，且超级悬挂车轮无法忽略该地形。</p>",
           "expectedDescription": "<p>A terminus monster truck can move up and over obstacles up to 5 feet in height, though it treats such spaces as difficult terrain that mega suspension wheels doesn't ignore.</p>"
         },
         {
           "id": "a54azmq4TW5K2qaY",
           "expectedName": "Mega Suspension Wheels",
-          "name": "巨型悬挂车轮",
-          "description": "<p>终点巨轮卡车忽略非魔法困难地形和非魔法高等困难地形。此外，卡车的悬挂系统能吸收部分冲击，使其将坠落距离视为缩短15尺。</p>",
+          "name": "超级悬挂车轮",
+          "description": "<p>终末怪兽卡车忽略非魔法困难地形与高等困难地形。此外，其悬挂可吸收部分冲击，坠落时按短15尺计算。</p>",
           "expectedDescription": "<p>A terminus monster truck ignores non-magical difficult terrain and greater difficult terrain. In addition, it treats falls as 15 feet shorter as the truck's suspension absorbs some of the impact.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>This gargantuan eight-wheeled vehicle is a commercial variant of prototype models developed for a destructive, vehicular arena combat sport played on Akiton and in the depths of Absalom Station. Although these initial prototypes made use of flashy and over-the-top weaponry, such as buzz saws and flamethrowers, the commercial model strips back these pyrotechnics in favor of a more dedicated, utility-orientated off-road design.</p>",
-        "text": "<p>这种庞大的八轮载具是某种原型车的商用版本。原型车专为一种充满破坏性的载具竞技场运动开发，流行于阿基顿及艾巴萨罗姆空间站深处。最初的原型装有圆锯、火焰喷射器等华丽而夸张的武器；商用型号削减这些炫目武装，转而采用更专注实用性的越野设计。</p>"
+        "text": "<p>这台八轮巨车是某种破坏性载具竞技运动原型车的商用版本，该运动在阿基顿与艾巴萨罗姆空间站深处举行。原型车曾装备圆锯、火焰喷射器等浮夸至极的武器，商用版则剥去这些噱头，转而采用更实用、更偏向越野的设计。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5186,11 +5186,11 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Terminus Monster Truck",
-        "text": "终点巨轮卡车"
+        "text": "终末怪兽卡车"
       }
     },
     "UA91yafF7cN2n8Xd": {
-      "name": "船体破口 Hull Breach",
+      "name": "船体破裂 Hull Breach",
       "items": [
         {
           "id": "FkqBeRPHexq4cNGN",
@@ -5202,33 +5202,33 @@
         {
           "id": "E29HxZ5ajNKfR1ho",
           "expectedName": "Vacuum Breech",
-          "name": "真空裂口",
-          "description": "<p><strong>触发</strong>星舰已没有任何剩余护盾点时，一个回合开始</p>\n<p><strong>需求</strong>星舰位于真空中，且星舰内部不是真空</p><hr /><p><strong>效果</strong>空气迅速从破口逸出。该危害充斥其当前空间周围10尺内的每个空间，除非这些空间被气闸或同样坚固且气密的屏障隔开。然后，陷阱投掷先攻。</p>",
+          "name": "真空破口",
+          "description": "<p><strong>触发</strong>星舰已无剩余护盾值时，一个回合开始</p>\n<p><strong>需求</strong>星舰处于真空中，且星舰内部并非真空</p><hr /><p><strong>效果</strong>空气自裂口急速逸出。该危害填充其当前空间10尺内的每个格子，除非这些格子被气闸或类似的坚固气密屏障阻隔。随后该陷阱投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A turn starts while the starship doesn't have any remaining Shield Points</p>\n<p><strong>Requirements</strong> The starship is in a vacuum, and the inside of the starship isn't a vacuum</p><hr /><p><strong>Effect</strong> Air rapidly escapes through the breach. The hazardous fills every space within 10 feet of its current space, unless those spaces are blocked by an airlock or a similarly strong and airtight barrier. The trap then rolls initiative.</p>"
         },
         {
           "id": "F0VJuo7cOrqPlXFf",
           "expectedName": "Pull Into Space",
           "name": "吸入太空",
-          "description": "<p>处于危险气流空间内的生物必须进行@Check[fortitude|dc:20]豁免。失败时，生物沿最短路径被拉向船体破口15尺（大失败时30尺）。未固定的大型或更小物体也会被拉动，并自动失败。穿过船体破口的生物和物体会飘入太空。如果未固定，它们会以每分钟1个区域的速度，沿星舰航向的反方向远离星舰所在的区域。</p>",
+          "description": "<p>处于危险气流格子内的生物必须尝试一次@Check[fortitude|dc:20]豁免。失败时，生物沿最短路径被拉向船体破裂15尺（大失败时30尺）。未固定的大型或更小物体也会被拉动，且自动失败。被拉出船体破裂的生物与物体漂入太空。若它们未被固定，则以每分钟1区块的速度朝星舰航向的反方向远离星舰所在区块。</p>",
           "expectedDescription": "<p>Creatures in the spaces of hazardous airflow must attempt a @Check[fortitude|dc:20] save. On a failure, a creature is pulled 15 feet toward the hull breach along the shortest possible path (30 feet on critical failure). Untethered Large or smaller objects are also pulled and automatically fail. Creatures and objects pulled through the hull breach float into space. If they're untethered, they move away from the starship's zone, opposite of its heading, at a rate of 1 zone per minute.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A 5-foot breach in the airlock or hull sucks everything inside a starship into space.</p>",
-        "text": "<p>气闸或船壳上的一个5尺破口，将星舰内的一切吸入太空。</p>"
+        "text": "<p>气闸或船体上一道5尺长的裂口，把星舰内的一切吸入太空。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[crafting|dc:19] (trained) to patch up the hull, or restore 10 or more Hull Points to the starship; restoring 5 or more Shield Points to the starship suppresses the trap until the starship loses all its Shield Points but doesn't disable the trap; @Check[acrobatics|dc:19] to Maneuver in Flight or Athletics to Grab a Ledge avoids or stops the effects of Pull Into Space (this doesn't disable the trap)</p>",
-        "text": "<p>@Check[crafting|dc:19]（受训）以修补船壳，或为星舰恢复10点或更多船体点；恢复5点或更多护盾点会压制陷阱，直到星舰失去全部护盾点，但不会解除陷阱；@Check[acrobatics|dc:19]以空中机动，或运动以抓住边缘，可避免或停止吸入太空的效果，这不会解除陷阱</p>"
+        "text": "<p>@Check[crafting|dc:19]（受训），以修补船体；或为星舰恢复10点或更多船体值；为星舰恢复5点或更多护盾值可压制该陷阱，直到星舰失去全部护盾值为止，但不会解除它；@Check[acrobatics|dc:19]，以空中机动，或运动，以抓住边缘，可避免或中止吸入太空的效果（不会解除该陷阱）</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The trap Pulls Into Space.</p>",
-        "text": "<p>（1个动作）陷阱使用吸入太空。</p>"
+        "text": "<p>（1动作）该陷阱使用吸入太空。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Hull Breach",
-        "text": "船体破口"
+        "text": "船体破裂"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert)</p>",
@@ -5236,19 +5236,19 @@
       }
     },
     "UcjPlzUao36BOmUd": {
-      "name": "蛛行爬行车 Spider-Crawler",
+      "name": "蜘蛛爬行车 Spider-Crawler",
       "items": [
         {
           "id": "Eum1xBJChqbfICLR",
           "expectedName": "Platform Mode",
           "name": "平台模式",
-          "description": "<p><strong>需求</strong>蛛行爬行车附着在稳定表面上</p><hr /><p><strong>效果</strong>蛛行爬行车展开成一个20尺长、10尺宽的平坦平台，其船员和乘客站在平台上。驾驶员可以用一个互动动作结束此效应，使船员和乘客回到座位，并让其他所有生物从平台上掉下。</p>",
+          "description": "<p><strong>需求</strong>蜘蛛爬行车已附着于稳固表面</p><hr /><p><strong>效果</strong>蜘蛛爬行车展开成一块20尺×10尺的平坦平台，其船员与乘客便站在其上。驾驶员可用单个交互动作结束此效果，让船员与乘客回到座位，并将其他生物从平台上抛落。</p>",
           "expectedDescription": "<p><strong>Requirements</strong> The spider-crawler is attached to a stable surface</p><hr /><p><strong>Effect</strong> The spider-crawler unfolds into a 20-foot by 10-foot flat platform, which its crew and passengers are standing on. The pilot can end the effect with a single Interact action, returning its crew and passengers to their seats and dropping any other creatures off the platform.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Designed for heavily forested areas, the spider-crawler is a sturdy buggy that's equally at home navigating mountainous areas and scaling trees. Instead of wheels, it's equipped with four long, spider-like legs that make it remarkably nimble. Spider-crawlers are occasionally used by special ops teams, as their ability to unfold into a larger stationary platform allows for uniquely convenient sniping positions.</p>",
-        "text": "<p>蛛行爬行车是为密林环境设计的坚固越野车，既适合穿越山地，也适合攀树。它没有车轮，而是配备四条细长蛛腿，因此格外灵活。特战小队有时也会使用蛛行爬行车，因为它可以展开成更大的固定平台，提供独特而便利的狙击位置。</p>"
+        "text": "<p>蜘蛛爬行车为密林地带而生，是一台既能在山地穿行、又能攀上树冠的坚固越野车。它不用车轮，而是装了四条修长的蛛状腿，机动性极佳。特种作战小队偶尔也会使用蜘蛛爬行车，因为它能展开成更大的固定平台，提供独特便利的狙击点。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5264,7 +5264,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Spider-Crawler",
-        "text": "蛛行爬行车"
+        "text": "蜘蛛爬行车"
       }
     },
     "W99e0xmHEm2h0wen": {
@@ -5302,13 +5302,13 @@
           "id": "ZSGQnxgnxfCyExyQ",
           "expectedName": "Dual Weapon Mounts",
           "name": "双武器架",
-          "description": "<p>装甲运兵车有两个武器架，左右两侧各一个；每个武器架均可通过两个互动动作安装或移除任意远程武器。运兵车的任何乘客都能以这样安装的武器进行打击。以这种方式安装且需要电池的武器可以直接从运兵车引擎供能，因此开火时不消耗任何充能。</p>",
+          "description": "<p>装甲运兵车设有两个武器架，分列两侧，每个都可通过两个交互动作安装或卸下任意远程武器。车内任何乘客都能使用以此方式安装的武器进行打击。以此方式安装的武器若需要电池，开火时不消耗任何充能，因为它们可直接从引擎取电。</p>",
           "expectedDescription": "<p>An armored personnel carrier has two weapon mounts, one on each side, which can each have any ranged weapon installed or removed with two Interact actions. Any of the carrier's passengers can make Strikes with weapons installed this way. Weapons installed this way that require batteries don't consume any charges when fired, as they can draw power directly from the carrier's engine.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>While numerous high-tech means exist to deploy troops into combat, a sturdy armored personnel carrier remains standard throughout most of the Pact Worlds, thanks to its relative affordability and reliability. Since the carrier's size and hardened armor slow its movement, it's also equipped with a pair of weapon mounts that allow the troops within to unleash suppressive fire on nearby threats.</p>",
-        "text": "<p>尽管已有诸多高科技手段能将部队投入战斗，坚固的装甲运兵车凭借相对低廉的价格和可靠性，仍是协约世界大部分地区的标准装备。车身尺寸与硬化装甲使其移动缓慢，因此还配有一对武器支架，让车内士兵能向附近威胁倾泻压制火力。</p>"
+        "text": "<p>尽管将部队投入战斗的高科技手段层出不穷，但在协约世界的大部分地区，坚固的装甲运兵车仍是标配——这归功于它相对低廉的价格与可靠性。由于体积与硬化装甲拖慢了速度，它还装有一对武器架，让车内士兵能对附近威胁倾泻压制火力。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5324,26 +5324,26 @@
       }
     },
     "WIs50GCgJyRrc15h": {
-      "name": "梦行舱 Somnambupod",
+      "name": "梦游舱 Somnambupod",
       "items": [
         {
           "id": "3Z8f7qlodlgQIwpC",
           "expectedName": "AI Navigation",
-          "name": "人工智能导航",
-          "description": "<p>除了正常驾驶外，驾驶员还可以尝试@Check[computers|dc:12]检定，将目的地输入梦行舱的机载人工智能。</p><hr /><p><strong>大成功</strong>梦行舱比预期更快抵达目的地。其速度获得+15尺状态加值，直到抵达目的地。</p>\n<p><strong>成功</strong>梦行舱抵达目的地。</p>\n<p><strong>失败</strong>梦行舱纹丝不动。</p>\n<p><strong>大失败</strong>梦行舱朝着与目的地相反方向上10千米外的一点移动。</p>",
+          "name": "AI 导航",
+          "description": "<p>除正常驾驶外，驾驶员还可以通过尝试@Check[computers|dc:12]检定，将目的地输入梦游舱的机载AI。</p><hr /><p><strong>大成功</strong>梦游舱比预期更快抵达目的地。在抵达前其速度获得+15尺状态加值。</p>\n<p><strong>成功</strong>梦游舱抵达目的地。</p>\n<p><strong>失败</strong>梦游舱纹丝不动。</p>\n<p><strong>大失败</strong>梦游舱朝目的地反方向10公里处的一点移动。</p>",
           "expectedDescription": "<p>In addition to being driven normally, the pilot can enter their destination into a somnambupod's onboard AI by attempting a @Check[computers|dc:12] check.</p><hr /><p><strong>Critical Success</strong> The somnambupod arrives at its destination faster than expected. It gains a +15-foot status bonus to its Speed until it arrives.</p>\n<p><strong>Success</strong> The somnambupod arrives at its destination.</p>\n<p><strong>Failure</strong> The somnambupod doesn't move an inch.</p>\n<p><strong>Critical Failure</strong> The somnambupod moves toward a point 10 kilometers in the opposite direction from its destination.</p>"
         },
         {
           "id": "t8tp8VPSNFHYIx8K",
           "expectedName": "Complete Luxury Relaxation",
-          "name": "奢华彻底放松",
-          "description": "<p>乘坐梦行舱时，驾驶员可以选择启动奢华彻底放松模式。舱壁变得不透明，遮住外部景象，同时播放舒缓音乐，让人容易入睡。以这种方式乘坐时，驾驶员不能采取任何动作，包括载具动作；但如果旅程至少持续6小时，便获得休息8小时的益处。</p>",
+          "name": "完全奢华放松",
+          "description": "<p>乘坐梦游舱时，驾驶员可选择启动完全奢华放松模式。舱体外壳变为不透明，遮蔽外界，并播放舒缓音乐以便入睡。以此方式乘坐时驾驶员不能采取任何动作（包括载具动作），但若旅程至少6小时，其可获得相当于8小时休息的益处。</p>",
           "expectedDescription": "<p>While riding in a somnambupod, the pilot can choose to initiate complete luxury relaxation mode. The pod's enclosure becomes opaque, obscuring the outside world, and it plays calming music to allow for easy sleep. The pilot can take no actions while riding this way, including vehicle actions, but if the journey is at least 6 hours long, they gain the benefits of 8 hours of rest.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The somnambupod was designed as a luxury machine for the technology-inclined elite. Resembling a small bed-shaped pod with four crablike legs, the somnambupod's guiding design ethos is to provide riders relaxing, luxurious sleep during their journey. While it succeeds in this goal, it proved to lack mass appeal, leading one Pact Worlds journalist to famously state, \"Who would even want something like this?\"</p>",
-        "text": "<p>梦行舱原是为热衷科技的上流人士设计的奢侈机器。它形似一张小床，下有四条蟹足；核心设计理念是让乘客在旅途中享受轻松奢华的睡眠。虽然实现了这一目标，却未能吸引大众，一位协约世界记者因此留下名言：“到底谁会想要这种东西？”</p>"
+        "text": "<p>梦游舱是为热衷科技的上层精英设计的奢华机器。它形似一张带四条蟹状腿的小床舱，设计理念是在旅途中为乘坐者提供放松而奢华的睡眠。这一目标确实达成了，但事实证明它缺乏大众吸引力，以致一位协约世界记者曾有名言：“谁会想要这种东西？”</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 passenger",
@@ -5359,53 +5359,53 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Somnambupod",
-        "text": "梦行舱"
+        "text": "梦游舱"
       }
     },
     "WrxTAvO8sot7x98D": {
-      "name": "邪秽涡旋 Unholy Vortex",
+      "name": "邪秽漩涡 Unholy Vortex",
       "items": [
         {
           "id": "ohV2SjkOYJcDKDON",
           "expectedName": "Cosmic Insignificance",
-          "name": "宇宙中的渺小",
-          "description": "<p>生物和星舰首次在自身传感器范围内观察到该危害时，必须进行@Check[will|dc:44]豁免。成功时，生物或星舰处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}状态。失败时，生物或星舰处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧3}状态，并被存在的虚无感淹没（大失败时为@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧4}）。</p>",
+          "name": "太空渺小感",
+          "description": "<p>生物与星舰首次在传感器范围内观察到该危害时，必须尝试一次@Check[will|dc:44]豁免。成功时，该生物或星舰@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 1}。失败时，该生物或星舰@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 3}，并被存在主义的倦怠所淹没（大失败时@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 Frightened 4}）。</p>",
           "expectedDescription": "<p>Creatures and starships must attempt a @Check[will|dc:44] save when they first observe the hazard within their sensor range. On a success, a creature or starship is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 1}. On a failure, the creature or starship is @UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 3} and overwhelmed with existential ennui (@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{Frightened 4} on a critical failure).</p>"
         },
         {
           "id": "q8u33KzDyv39k1QI",
           "expectedName": "Inescapable Void",
-          "name": "无可逃脱的虚空",
-          "description": "<p><strong>触发</strong>一艘星舰移动至危害10个区域内</p><hr /><p><strong>效果</strong>触发星舰被拉向该危害1个区域，并困在该危害的轨道中。受困时，星舰不能改变航向，除朝向该危害移动外，也不能采取任何移动任意数量区域的动作；每轮都必须有人解除该危害，才能摆脱此限制。该危害孳生不死生物，然后投掷先攻。</p>",
+          "name": "不可逃脱的虚空",
+          "description": "<p><strong>触发</strong>一艘星舰移动到该危害10区块内</p><hr /><p><strong>效果</strong>触发星舰被拉向该危害1区块，并被困在该危害的轨道中。被困期间，星舰无法改变朝向，也不能采取任何动作移动任意区块，除非朝该危害移动，直到有人每轮解除它为止。该危害先召唤不死生物，然后投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves within 10 zones of the hazard</p><hr /><p><strong>Effect</strong> The triggering starship is pulled 1 zone toward the hazard and is trapped in the hazard's orbit. While trapped, the starship can't Change Heading or take any actions to move any number of zones except toward the hazard until someone disables it each round. The hazard Spawns Undead, then rolls initiative.</p>"
         },
         {
           "id": "Vv0IIonU9qrMjJAx",
           "expectedName": "Spawn Undead",
-          "name": "孳生不死生物",
-          "description": "<p>该危害在10个区域内的一艘星舰上召唤一个特定的17级不死生物。生物种类在创建该危害时决定。该生物投掷先攻，并持续存在，直到被击败或召回。如果有人解除该危害，该生物也会消失。如果该危害已经有一个不死生物存在，则改为指示该生物在危害之后立即进行其回合，或将不死生物召回。与大多数召唤生物不同，被召唤的不死生物每轮能使用3个动作和反应。</p>",
+          "name": "衍诞不死生物",
+          "description": "<p>该危害在10区块内一艘星舰上召唤一个特定的17级不死生物。该生物在创建危害时确定。它投先攻，并留存至被击败或被召回。若有人解除该危害，该生物也会消失。若该危害已有不死生物在场，则改为指令该生物在该危害之后立即行动，或召回不死生物。与多数召唤生物不同，被召唤的不死生物每轮可使用3个动作，且可使用反应。</p>",
           "expectedDescription": "<p>This hazard summons a specific 17th-level undead creature on board a starship, within 10 zones. The creature is determined when the hazard is created. The creature rolls initiative and remains until defeated or recalled. The creature also disappears if someone disables the hazard. If the hazard already has an undead present, the hazard instead directs the creature to take its turn immediately after the hazard or recalls the undead. The summoned undead can use 3 actions each round and reactions, unlike most summoned creatures.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A supernatural black hole sucks all heat and light into its maw.</p>",
-        "text": "<p>一个超自然黑洞将所有热量与光线吸入巨口。</p>"
+        "text": "<p>一个超自然的黑洞把所有热量与光吸入其巨口。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:47] (expert; scanners), Nature (expert; magic conduit), or Physical Science Lore (trained; generator or scanners) to take protective measures, or @Check[piloting|dc:50] (expert; pilot's console) to avoid the gravitational pull; one success is required per round for the triggering starship to act normally.</p>",
-        "text": "<p>@Check[computers|dc:47]（专家；扫描仪）、自然（专家；魔法导管）或物理科学学识（受训；发电机或扫描仪），以采取防护措施；或@Check[piloting|dc:50]（专家；驾驶控制台）以避开引力牵引；触发星舰每轮需要一次成功才能正常行动。</p>"
+        "text": "<p>@Check[computers|dc:47]（专家；扫描仪）、自然（专家；魔法导管）或物理科学学识（受训；发电机或扫描仪），以采取防护措施；或@Check[piloting|dc:50]（专家；飞行员操控台），以避开引力牵引；触发星舰每轮需一次成功才能正常行动（见下文）</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(2 action actions) The hazard Spawns Undead, then pulls the starship 1 zone toward it and continues to trap the starship. The starship experiences additional effects depending on how close it is to the hazard. A starship's speed cannot be reduced below 1 from this hazard.</p><p><strong>Within 10 zones:</strong> The starship's Speed is reduced by 1 zone.</p><p><strong>Within 6 zones:</strong> The starship's Speed is reduced by 2 zones.</p><p><strong>Within 4 zones:</strong> The starship's Speed is reduced by 4 zones, and two random battle stations are malfunctioning.</p><p><strong>Within 2 zones:</strong> The starship's Speed is reduced to 1 zone, and all battle stations are malfunctioning.</p><p><strong>Event Horizon (Hazard's Zone)</strong> A starship in the hazard's zone is @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilized} and can't take any actions to move any number of zones or Change Heading. Battle stations are malfunctioning. The starship takes @Damage[(4d10+20)[force]] damage each round (@Check[fortitude|dc:46|basic] save). If the starship is destroyed, all creatures and objects inside take damage instead.</p>",
-        "text": "<p>（2个动作）危害先孳生不死生物，再将星舰向自身拉近1个区域，并继续困住星舰。星舰根据距离危害的远近受到额外效果。此危害无法将星舰速度降至1以下。</p><p><strong>10个区域内：</strong>星舰速度降低1个区域。</p><p><strong>6个区域内：</strong>星舰速度降低2个区域。</p><p><strong>4个区域内：</strong>星舰速度降低4个区域，且随机两个作战站位发生故障。</p><p><strong>2个区域内：</strong>星舰速度降至1个区域，且所有作战站位发生故障。</p><p><strong>事件视界（危害所在区域）</strong>危害所在区域内的星舰@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}，不能采取任何移动区域或改变朝向的动作。作战站位发生故障。星舰每轮受到@Damage[(4d10+20)[force]]伤害，并进行@Check[fortitude|dc:46|basic]豁免。如果星舰被摧毁，改为由内部所有生物和物体承受伤害。</p>"
+        "text": "<p>（2动作）该危害先召唤不死生物，然后把星舰拉近1区块并继续将其困住。星舰会因其与该危害的距离而承受额外效果。该危害无法将星舰的速度降至1以下。</p><p><strong>10区块内</strong>：星舰的速度降低1区块。</p><p><strong>6区块内</strong>：星舰的速度降低2区块。</p><p><strong>4区块内</strong>：星舰的速度降低4区块，且两个随机确定的战斗岗位陷入失灵。</p><p><strong>2区块内</strong>：星舰的速度降至1区块，且所有战斗岗位陷入失灵。</p><p><strong>事件视界（危害所在区块）</strong>：处于该危害区块内的星舰@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]，且不能采取任何动作移动任意区块或改变朝向。战斗岗位陷入失灵。星舰每轮受到@Damage[(4d10+20)[force]]伤害（@Check[fortitude|dc:46|basic]豁免）。若星舰被摧毁，则改为其中的所有生物与物体受伤。</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>This hazard can't be permanently disabled, only escaped, and resets immediately.</p>",
-        "text": "<p>此危害不能永久解除，只能逃离，并会立即重置。</p>"
+        "text": "<p>该危害无法被永久解除，只能逃离，并且立即重置。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Unholy Vortex",
-        "text": "邪秽涡旋"
+        "text": "邪秽漩涡"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(legendary)</p>",
@@ -5455,13 +5455,13 @@
           "id": "kgqPiYJB2CVwytwo",
           "expectedName": "Weapon Compartment",
           "name": "武器暗格",
-          "description": "<p>电动战车设有数个隐藏隔间，总共能储存2负载的武器。驾驶员能将超过轻型负载的武器藏匿在这些隔间中，并能以交互动作取出其中的任意武器，如同这些武器正由自己携带一般。</p>",
+          "description": "<p>电动战车设有多个隐藏隔间，共可存放2负载的武器。驾驶员可将负载高于轻的武器藏入这些隔间，并可通过交互动作取出存放其中的任意武器，如同其正被携带一般。</p>",
           "expectedDescription": "<p>An electric chariot features several hidden compartments and can store a total of 2 Bulk worth of weapons. The pilot can Conceal weapons of greater than light Bulk in these compartments and can Interact to draw any weapon stored in these compartments as if they were being carried.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Though it began its life as an upscale model of motorized mobility aid, the version of the electric chariot that reached store shelves also boasts remarkable combat capabilities, including armored panels and a hidden weapon compartment.</p>",
-        "text": "<p>电动战车最初只是一款高档电动助行工具，但最终上市的版本还具有出色的战斗能力，包括装甲板和隐藏武器舱。</p>"
+        "text": "<p>电动战车最初是一款高档的机动代步辅助器，但最终上架的版本还具备惊人的战斗能力，包括装甲板与隐藏的武器暗格。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5513,50 +5513,50 @@
       }
     },
     "YUNntTLCeITOXCOh": {
-      "name": "轨道空雷 Orbital Mine",
+      "name": "轨道水雷 Orbital Mine",
       "items": [
         {
           "id": "msYb9Kd4udDaSP17",
           "expectedName": "Detonate",
           "name": "引爆",
-          "description": "<p><strong>触发</strong>一艘星舰移入陷阱所在的区域，或空雷被摧毁</p><hr /><p><strong>效果</strong>空雷引爆，对其所在区域内的所有星舰造成1d6+2穿刺伤害和@Damage[(1d6+2)[fire]]伤害（@Check[reflex|dc:16|basic]豁免）。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰移入该陷阱的区块，或水雷被摧毁</p><hr /><p><strong>效果</strong>水雷引爆，对其区块内所有星舰造成1d6+2穿刺伤害与@Damage[(1d6+2)[fire]]伤害（@Check[reflex|dc:16|basic]豁免）。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves into the trap's zone the mine is destroyed</p><hr /><p><strong>Effect</strong> The mine detonates, dealing 1d6+2 piercing and @Damage[(1d6+2)[fire]] damage to all starships in its zone (@Check[reflex|dc:16|basic] save).</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A mine packed with powerful explosives is concealed in plain sight.</p>",
-        "text": "<p>一枚装满强力炸药的太空雷隐藏在眼前。</p>"
+        "text": "<p>一枚塞满强力炸药的暗雷就藏在明处。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:15] (trained; generator, scanners) to hack the mine, or @Check[crafting|dc:16] (trained; drone console) to rewire it</p>",
-        "text": "<p>@Check[computers|dc:15]（受训；发电机、扫描仪）以骇入太空雷；或@Check[crafting|dc:16]（受训；无人机控制台）以重新连接其线路</p>"
+        "text": "<p>@Check[computers|dc:15]（受训；发电机、扫描仪），以骇入水雷；或@Check[crafting|dc:16]（受训；无人机操控台），以改接线路</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Orbital Mine",
-        "text": "轨道空雷"
+        "text": "轨道水雷"
       }
     },
     "ZBFVGGGOlLAVY0Fb": {
-      "name": "一日游代步车 Daytripper Person Carrier",
+      "name": "日游者载人车 Daytripper Person Carrier",
       "items": [
         {
           "id": "kXEXCe9i7gvaGJ9c",
           "expectedName": "Eco Charger",
-          "name": "环保充电器",
-          "description": "<p>一日游代步车内置的商用型电池会自动通过太阳能和背景辐射充电，只要未被使用，便能在24小时内充满电。如果电池已充满电，可将另一个电池供能设备接入其充电口，耗尽代步车电池的所有充能，并将这些充能转移至另一设备的电池。</p>",
+          "name": "生态充能",
+          "description": "<p>日游者的内置商用电池可通过太阳能与背景辐射自动充电，只要未在使用，24小时内即可充满。若电池已充满，可将另一台电池驱动的设备接入其充电口，耗尽日游者电池的全部充能并转移至该设备的电池。</p>",
           "expectedDescription": "<p>A daytripper's internal commercial battery charges automatically from solar power and background radiation, fully recharging over the course of 24 hours as long as it isn't in use. If the battery is fully charged, another battery-powered device can be connected to its charging port, depleting all the daytripper battery's charges and transferring them to the other device's battery.</p>"
         },
         {
           "id": "Jv9aWG47lJCfBatE",
           "expectedName": "Portable",
           "name": "便携",
-          "description": "<p>一日游代步车以纳米机器人技术制造，能以一个交互动作缩成小立方体。以这种方式折叠时，代步车可作为1负载的物品携带。必须再用一个交互动作将其重新组装，才能用作载具。</p>",
+          "description": "<p>日游者采用纳米技术制造，可用单个交互动作缩小成一个小方块。处于此种收拢状态时，日游者可作为1负载的物品携带。须再用一个交互动作重新组装后才能作为载具使用。</p>",
           "expectedDescription": "<p>Daytrippers are built with nanite technology, allowing them to shrink into a small cube as a single Interact action. While collapsed this way, the daytripper can be carried as an item with 1 Bulk. The daytripper must be reassembled as another Interact action before it can be used as a vehicle.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>This simple electric vehicle looks like a round platform with handles on each side, but it's equipped with an automatic balancing system that allows the pilot to propel it forward simply be leaning in that direction. Originally developed decades ago, it found unimpressive initial sales due to its awkward design and poor versatility. In recent years, however, fans of retro vehicles have expressed an ironic fondness for the \"overlooked\" daytripper, often stylizing refurbished units with lights, holo-etchings, and flashy paint jobs.</p>",
-        "text": "<p>这种简单电动车形似两侧带扶手的圆形平台，但配有自动平衡系统，驾驶员只需向前倾斜就能推动它。它在数十年前开发，最初因设计别扭、用途有限而销量平平。近年来，复古载具爱好者却对这款“被忽视”的一日游代步车产生带着反讽的喜爱，常为翻新车辆加装灯光、全息蚀刻和炫目的涂装。</p>"
+        "text": "<p>这台简易电动车看起来像个两侧带扶手的圆形平台，却配备了自动平衡系统，驾驶员只需朝某方向倾斜身体便能驱动其前进。它诞生于数十年前，因造型别扭、用途单一而初期销量平平。然而近年来，复古载具爱好者开始对这款“被忽视”的日游者报以反讽式的喜爱，常常给翻新机加装灯饰、全息蚀刻与花哨涂装。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5572,30 +5572,30 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Daytripper Person Carrier",
-        "text": "一日游代步车"
+        "text": "日游者载人车"
       }
     },
     "Zthp4bKQAzY271AW": {
-      "name": "球动飞行器 Spheridyne",
+      "name": "球旋机 Spheridyne",
       "items": [
         {
           "id": "ngYUjjh5xda8Fn4m",
           "expectedName": "Gyroscopic Maneuverability",
           "name": "陀螺机动性",
-          "description": "<p>球动飞行器能快速转向、原地转向，甚至倒着飞行。在少于一个车身长度的距离内每转向90度，额外消耗5尺移动距离；它能以完整速度向后飞行。</p>",
+          "description": "<p>球旋机可以迅速转向、原地转向，甚至倒飞。每次在不足一个载具长度内完成的90度转向需额外消耗5尺移动力，且它能以全速倒飞。</p>",
           "expectedDescription": "<p>A spheridyne can turn swiftly, turn in place, and even fly backward. Each 90-degree turn made in less than a vehicle length costs 5 extra feet of movement, and it can Fly backward at its full speed.</p>"
         },
         {
           "id": "mlvSFKzwuVC2uFXv",
           "expectedName": "Hover Thrusters",
           "name": "悬浮推进器",
-          "description": "<p>如果球动飞行器在驾驶员回合结束时位于空中，且本轮未使用飞行动作，它不会坠落，而是悬停在原地。</p>",
+          "description": "<p>若球旋机在驾驶员回合结束时仍在空中且本轮未使用飞行动作，它不会坠落，而是原地悬停。</p>",
           "expectedDescription": "<p>A spheridyne doesn't fall if it's airborne at the end of the pilot's turn and didn't use a Fly action this round, hovering in place instead.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Though the craft's design is a bit jarring, few can argue with its aerial maneuverability. Using a series of independently rotating, carefully angled discs, a spheridyne offers the ability to turn, stop, and reverse direction in an instant, perfect for the customer with unpredictable needs.</p>",
-        "text": "<p>球动飞行器的设计虽然有些怪异，但其空中机动性几乎无可争议。它利用一系列独立旋转、精心调整角度的圆盘，能够瞬间转向、停止或掉头，特别适合需求难以预料的顾客。</p>"
+        "text": "<p>尽管这载具的外形设计有些令人错愕，但几乎无人能质疑其空中机动性。球旋机通过一系列独立旋转、角度精密的圆盘，能够瞬间转向、停止与逆向行驶，正合需求难以预测的客户之意。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5611,11 +5611,11 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Spheridyne",
-        "text": "球动飞行器"
+        "text": "球旋机"
       }
     },
     "Zv4TNdngZmk5i3Xw": {
-      "name": "诅咒中继器 Cursed Relay",
+      "name": "诅咒中继站 Cursed Relay",
       "items": [
         {
           "id": "7NlXefjfn0RAVmrT",
@@ -5632,11 +5632,11 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>Drifting through space, a garbled and eerie audio or holovid recording repeats the painful final moments of a cursed crew's lives on tech devices.</p>",
-        "text": "<p>一段混乱而诡异的音频或全息录像漂流在太空中，通过科技装置反复播放一群受诅咒船员生命中最后的痛苦时刻。</p>"
+        "text": "<p>一段扭曲而诡异的音频或全息影像在太空中漂流，借科技设备反复播放一队受诅咒船员临终的痛苦时刻。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:16] (trained) to hack the relay, @Check[occultism|dc:14] (trained) to soothe the spirits, or @Check[religion|dc:14] (trained) to release the spirits</p>",
-        "text": "<p>@Check[computers|dc:16]（受训）以骇入中继器；@Check[occultism|dc:14]（受训）以安抚精魂；或@Check[religion|dc:14]（受训）以释放精魂</p>"
+        "text": "<p>@Check[computers|dc:16]（受训），以骇入中继站；@Check[occultism|dc:14]（受训），以安抚精魂；或@Check[religion|dc:14]（受训），以释放精魂</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The haunt resets in 24 hours unless the spirits are released.</p>",
@@ -5644,7 +5644,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Cursed Relay",
-        "text": "诅咒中继器"
+        "text": "诅咒中继站"
       }
     },
     "aLAYt73bHyxzDgxf": {
@@ -5681,30 +5681,30 @@
       }
     },
     "b10J895fElbPX5tt": {
-      "name": "巨人运输艇 Jotuncraft",
+      "name": "巨人艇 Jotuncraft",
       "items": [
         {
           "id": "czSoTliDXcpBzGlp",
           "expectedName": "Giant Cargo",
-          "name": "巨量货载",
-          "description": "<p>巨人运输艇能运载至多500负载的货物。</p>",
+          "name": "巨型货舱",
+          "description": "<p>巨人艇最多可运载500负载的货物。</p>",
           "expectedDescription": "<p>A jotuncraft can carry up to 500 Bulk of cargo.</p>"
         },
         {
           "id": "cYAbLwK9F723lrr8",
           "expectedName": "Weapon Mount",
-          "name": "武器挂架",
-          "description": "<p>巨人运输艇设有一个武器架炮位，能以两个交互动作安装或移除任意远程武器。运输艇的船员能使用以此方式安装的武器进行打击。以这种方式安装且需要电池的武器能直接从引擎供能，因此开火时不消耗任何充能。</p>",
+          "name": "武器架",
+          "description": "<p>巨人艇设有一座武器架炮位，可通过两个交互动作安装或卸下任意远程武器。船员可以使用以此方式安装的武器进行打击。以此方式安装的武器若需要电池，开火时不消耗任何充能，因为它们可直接从引擎取电。</p>",
           "expectedDescription": "<p>A jotuncraft has a weapon mount emplacement, which can have any ranged weapon installed or removed with two Interact actions. The craft's crew can make Strikes with weapons installed this way. Weapons installed this way that require batteries don't consume any charges when fired, as they can draw power directly from the ray's engine.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>The immense mass and utilitarian design of these monstrous crafts make them look more like bunkers than flying vehicles while stationary. The fortress-like jotuncraft are usually painted in drab colors and are equipped with massive cargo doors on the back and bottom and a reinforced turret emplacement. Originally designed for use by giants, a burst of unexpected commercial success meant modern models are largely retrofitted for smaller ancestries, leaving an oversized cargo bay perfect for large shipments.</p>",
-        "text": "<p>这些巨大飞行器质量庞大、设计实用，静止时更像地堡而非飞行载具。堡垒般的巨人运输艇通常涂着暗淡颜色，后方和底部设有巨大货舱门，并配有强化炮塔座。它最初为巨人设计，却意外获得商业成功，如今大多数型号都改装为适合较小族裔使用，留下超大的货舱，正适合大宗运输。</p>"
+        "text": "<p>这些庞然大物的巨大体量与实用主义设计，使它们静止时看上去更像掩体而非飞行器。堡垒般的巨人艇通常涂装成暗哑的颜色，尾部与底部装有巨大的货舱门，并设有一座加固炮位。它最初是为巨人使用而设计，但意外的商业成功使现代型号大多改装为适合较小族裔的版本，于是留下了一个超大货舱，非常适合大宗货运。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot, 2 crew",
-        "text": "1名驾驶员，2名车组人员"
+        "text": "1名驾驶员，2名船员"
       },
       "cnText_system_details_pilotingCheck": {
         "expected": "Piloting (DC 24), Computers (DC 26), or Engineering Lore (DC 26)",
@@ -5716,17 +5716,17 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Jotuncraft",
-        "text": "巨人运输艇"
+        "text": "巨人艇"
       }
     },
     "eAAlLec6iEgYZUWm": {
-      "name": "炼狱钳制 Infernal Vice",
+      "name": "炼狱钳夹 Infernal Vice",
       "items": [
         {
           "id": "XeJRA29WlSQGDDXU",
           "expectedName": "Infernal Grasp",
           "name": "炼狱之握",
-          "description": "<p><strong>触发</strong>一艘星舰进入陷阱所在区域</p><hr /><p><strong>效果</strong>陷阱对触发星舰进行炼狱锁链打击。然后，陷阱投掷先攻。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰进入该陷阱的区块</p><hr /><p><strong>效果</strong>陷阱对触发星舰进行一次炼狱锁链打击。随后该陷阱投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the trap's zone</p><hr /><p><strong>Effect</strong> The trap makes an infernal chain Strike against the triggering starship. The trap then rolls initiative.</p>"
         },
         {
@@ -5746,29 +5746,29 @@
         {
           "id": "Qh1LlSkc9aQXxUax",
           "expectedName": "Heat Up",
-          "name": "升温",
-          "description": "<p>陷阱向星舰灌注炼狱热浪。操纵作战站位的船员受到@Damage[2d8[fire]]伤害，并进行@Check[fortitude|dc:22|basic]豁免。失败时，他们操纵的作战站位发生故障，直到陷阱被解除或该站位被修复。</p>",
+          "name": "炎热升温",
+          "description": "<p>陷阱以炼狱高温灌满星舰。掌舵战斗岗位的船员受到@Damage[2d8[fire]]伤害，@Check[fortitude|dc:22|basic]豁免。失败时，其所掌舵的战斗岗位陷入失灵，直到陷阱被解除或岗位被修复。</p>",
           "expectedDescription": "<p>The trap floods the starship with infernal heat. Crew members helming a battle station take @Damage[2d8[fire]] damage with a @Check[fortitude|dc:22|basic] save. On a failure, the battle station they're helming becomes malfunctioning until the trap is disabled or the station is repaired.</p>"
         },
         {
           "id": "cLvdwkcqpmb2vNuv",
           "expectedName": "Hell's Hush",
-          "name": "地狱噤声",
-          "description": "<p>4个区域内的一艘星舰必须进行@Check[will|dc:22]豁免。失败时，星舰上的所有魔法和科技通讯停止运作。通讯装置无法收发数据，星舰无法骇入通讯。在不同房间操纵作战站位的船员无法使用正常的舰内通讯。心灵感应及其他能让生物交流的法术停止运作。通过族裔或群聊等职业能力具有天生心灵感应的生物，其心灵通讯暂时被阻断；位于危害周围4个区域内时，只能收到其他生物模糊的情绪印象。操纵星舰魔法导管的生物可以使用反制魔法来反制地狱噤声（3环；DC 20）。</p>",
+          "name": "地狱静默",
+          "description": "<p>4区块内的一艘星舰必须尝试一次@Check[will|dc:22]豁免。失败时，星舰上所有魔法与科技通讯停止运作。通讯单元无法收发数据，星舰也无法骇入通讯。在不同舱室掌舵战斗岗位的船员无法使用正常的舰内通讯。心灵感应及其他允许生物交流的法术停止运作。拥有族裔先天心灵感应或群体聊天等职业特性的生物，其心灵交流暂时受阻，在该危害4区块内只能收到其他生物模糊的情绪印象。掌舵该星舰魔法导管的生物可使用反制魔法来反制地狱静默（3环；DC 20）。</p>",
           "expectedDescription": "<p>A starship within 4 zones must attempt a @Check[will|dc:22] save. On a failure, all magic and technological communications on board the starship cease to function. Comm units can't send or receive data, and starships can't Hack Comms. Crew helming battle stations in different rooms can't use normal ship communications. Telepathy and other spells that allow creatures to communicate cease functioning. Creatures with innate telepathy from their ancestry or class features like group chat are temporarily blocked from psychic communication, receiving only vague emotional impressions from other creatures while within 4 zones of the hazard. A creature helming the starship's magic conduit can use Counter Magic to counteract Hell Hush (3rd rank; DC 20).</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Massive starmetal jaws blaze with diabolical runes that reek of sulfur and brimstone.</p>",
-        "text": "<p>巨大的星金钳口上，魔鬼符文炽烈燃烧，散发浓烈硫磺气息。</p>"
+        "text": "<p>巨大的星金巨颅闪耀着恶魔符文，散发着硫确与炎焰的恶臭。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[Legal Lore|dc:25] (expert; scanners) or Religion (expert; magic conduit) to rewrite the trap's diabolical bindings, or Counter Magic (magic conduit; 3rd rank; counteract DC 20) to counteract the trap</p>",
-        "text": "<p>@Check[Legal Lore|dc:25]（专家；扫描仪）或宗教（专家；魔法导管），以改写陷阱的魔鬼束约；或反制魔法（魔法导管；3环；反制DC 20）以反制陷阱</p>"
+        "text": "<p>@Check[Legal Lore|dc:25]（专家；扫描仪）或宗教（专家；魔法导管），以改写陷阱的恶魔束缚；或用反制魔法（魔法导管；3环；反制DC 20）反制该陷阱</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(3 actions) The trap moves up to 4 zones, then makes an infernal chain Strike against a starship in range. If it's attached to a starship, it spends its final action to Heat Up. Otherwise, it spends its final action to block a target's comms with Hell's Hush to block the target's comms.</p>",
-        "text": "<p>（3个动作）陷阱移动至多4个区域，随后对射程内的一艘星舰进行一次炼狱锁链打击。如果已经附着于星舰，它用最后一个动作升温；否则，用最后一个动作施展地狱噤声，阻断目标通讯。</p>"
+        "text": "<p>（3动作）陷阱最多移动4区块，然后对射程内的一艘星舰进行一次炼狱锁链打击。若它已附着在某艘星舰上，则用最后一个动作炎热升温。否则，它用最后一个动作以地狱静默阻断目标的通讯。</p>"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>or @Check[religion|dc:22] (expert) to understand the divine magic at play, or Scan for Magic</p>",
@@ -5776,30 +5776,30 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Infernal Vice",
-        "text": "炼狱钳制"
+        "text": "炼狱钳夹"
       }
     },
     "fQMcFKNDjxU9ZME6": {
-      "name": "硬光超轻型飞行器 Hardlight Ultralight",
+      "name": "实光超轻型机 Hardlight Ultralight",
       "items": [
         {
           "id": "bGDsXECa9jVZ2ns9",
           "expectedName": "Bank",
-          "name": "倾侧",
-          "description": "<p>硬光超轻型飞行器的驾驶员可以为一个驾驶动作添加鲁莽特征；如果它原本已有鲁莽特征，则改为在驾驶检定中承受–1环境减值。如此便能在移动途中的任意时点，将载具向任一侧平移5尺，而不改变航向。</p>",
+          "name": "倾斜",
+          "description": "<p>实光超轻型机的驾驶员可以在驱动动作中加入鲁莽特征，或在此动作已带鲁莽特征时以–1环境减值尝试驾驶检定，以在移动过程中的任意时刻向任一侧平移5尺，而不改变其朝向。</p>",
           "expectedDescription": "<p>The pilot of a hardlight ultralight can add the reckless trait to a Drive action or attempt the Piloting check with a –1 circumstance penalty if it was already reckless, to shift the vehicle 5 feet to either side at any point during the movement without changing its heading.</p>"
         },
         {
           "id": "are0FAmfgK3a9Gdb",
           "expectedName": "Hardlight Storage",
-          "name": "硬光收纳",
-          "description": "<p>未使用时，操作者可以通过一个1分钟的活动关闭或重新启动投影器。关闭时，硬光机翼完全收起，超轻型飞行器可以作为2负载的物品携带。</p>",
+          "name": "实光收纳",
+          "description": "<p>未使用时，操作者可通过1分钟活动关闭或重新启动投影器。关闭期间，实光翼完全收拢，该超轻型机可作为2负载的物品携带。</p>",
           "expectedDescription": "<p>When not in use, an operator can deactivate or reactivate the projector as a 1-minute activity. While deactivated, the hardlight wings collapse entirely, and the ultralight can be carried as an item with 2 Bulk.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Hardlight ultralights are the ultimate convenient, ready-to-go transport. While inactive, these vehicles are contained entirely within a hardlight projector small enough for most people to carry in a backpack. Once activated, the projector unfolds into a large, brightly-color craft with dramatically angled contours and a roughly triangular body.</p>",
-        "text": "<p>硬光超轻型飞行器提供极致便利，随时可以出发。未启用时，载具全部收纳在一台硬光投影仪中，小到多数人都能放进背包。启用后，投影仪展开成色彩鲜艳的大型飞行器，轮廓棱角分明，机身大致呈三角形。</p>"
+        "text": "<p>实光超轻型机是终极便利的即用型交通工具。未启用时，整台载具收纳在一个小到多数人能塞进背包的实光投影器内。一旦启动，投影器便展开成一架体型庞大、色彩鲜亮、轮廓夸张、整体近似三角形的飞行器。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5815,17 +5815,17 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Hardlight Ultralight",
-        "text": "硬光超轻型飞行器"
+        "text": "实光超轻型机"
       }
     },
     "hTinFs4gAlImzS7f": {
-      "name": "布雷瑟达鳐艇 Brethedan Ray",
+      "name": "布雷瑟达魟 Brethedan Ray",
       "items": [
         {
           "id": "c62UVYDAs2etqVix",
           "expectedName": "Weapon Mount",
-          "name": "武器挂架",
-          "description": "<p>布雷瑟达鳐艇的机鼻设有一个武器架，能以两个互动动作安装或移除任意远程武器。鳐艇的船员能使用以此方式安装的武器进行打击。以这种方式安装且需要电池的武器能直接从鳐艇的引擎供能，因此开火时不消耗任何充能。</p>",
+          "name": "武器架",
+          "description": "<p>布雷瑟达魟的船首设有一个武器架，可通过两个交互动作安装或卸下任意远程武器。船员可以使用以此方式安装的武器进行打击。以此方式安装的武器若需要电池，开火时不消耗任何充能，因为它们可直接从引擎取电。</p>",
           "expectedDescription": "<p>A Brethedan ray has a weapon mount in the nose, which can have any ranged weapon installed or removed with two Interact actions. The ray's crew can make Strikes with weapons installed this way. Weapons installed this way that require batteries don't consume any charges when fired, as they can draw power directly from the ray's engine.</p>"
         }
       ],
@@ -5843,7 +5843,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Brethedan Ray",
-        "text": "布雷瑟达鳐艇"
+        "text": "布雷瑟达魟"
       }
     },
     "hbdqlc2qJEf2mJ8O": {
@@ -5935,13 +5935,13 @@
       }
     },
     "jn95HMXltrnHisIR": {
-      "name": "拾荒者罗网 Junker's Snare",
+      "name": "拾荒者的陷阱 Junker's Snare",
       "items": [
         {
           "id": "7NlXefjfn0RAVmrT",
           "expectedName": "Snare Starship",
-          "name": "网缚星舰",
-          "description": "<p><strong>触发</strong>一艘星舰移入或移出陷阱所在的区域</p><hr /><p><strong>效果</strong>陷阱对触发星舰进行牵引钩打击。命中时，该星舰的速度受到–1个区域的环境减值，直到陷阱被解除，或星舰船员移除牵引钩。移除需要在星舰船体外侧工作10分钟。</p>",
+          "name": "缠住星舰",
+          "description": "<p><strong>触发</strong>一艘星舰移入或移出该陷阱的区块</p><hr /><p><strong>效果</strong>陷阱对触发星舰进行一次拖钩打击。若命中，该星舰的速度受到–1区块的环境减值，直到陷阱被解除，或星舰船员拆下拖钩为止；拆钩需要在星舰船体外侧作业10分钟。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves in or out of the trap's zone</p><hr /><p><strong>Effect</strong> The trap makes a towing hook Strike against the triggering starship. If it hits, the starship takes a –1-zone circumstance penalty to its Speed until the trap is disabled or the starship's crew removes the towing hook, requiring 10 minutes of work on the exterior of the starship's hull.</p>"
         },
         {
@@ -5952,15 +5952,15 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>Space junk hides a jury-rigged yet ingenious snare.</p>",
-        "text": "<p>太空垃圾中隐藏着一个临时拼装却精巧的陷阱。</p>"
+        "text": "<p>太空垃圾中藏着一具拼凑而成却精巧异常的陷阱。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[crafting|dc:17] (trained; drone console, pilot's console) or Thievery (trained; drone console) to disable the mechanism</p>",
-        "text": "<p>@Check[crafting|dc:17]（受训；无人机控制台、驾驶控制台）或贼活（受训；无人机控制台），以解除机构</p>"
+        "text": "<p>@Check[crafting|dc:17]（受训；无人机操控台、飞行员操控台）或盗术（受训；无人机操控台），以解除该机关</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Junker's Snare",
-        "text": "拾荒者罗网"
+        "text": "拾荒者的陷阱"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(expert)</p>",
@@ -5968,19 +5968,19 @@
       }
     },
     "jsvRzxXJD3i9Wohk": {
-      "name": "飞行摩托 Aerobike",
+      "name": "飞空摩托 Aerobike",
       "items": [
         {
           "id": "ZBAGCDWsmHzHHJNU",
           "expectedName": "Bank",
-          "name": "倾侧",
-          "description": "<p>飞行摩托的驾驶员可以为一个驾驶动作添加鲁莽特征；如果它原本已有鲁莽特征，则改为在驾驶检定中承受–1环境减值。如此便能在移动途中的任意时点，将载具向任一侧平移5尺，而不改变航向。</p>",
+          "name": "倾斜",
+          "description": "<p>飞空摩托的驾驶员可以在驱动动作中加入鲁莽特征，或在此动作已带鲁莽特征时以–1环境减值尝试驾驶检定，以在移动过程中的任意时刻向任一侧平移5尺，而不改变其朝向。</p>",
           "expectedDescription": "<p>The pilot of an aerobike can add the reckless trait to a Drive action, or attempt the Piloting check with a –1 circumstance penalty if it was already reckless, to shift the vehicle 5 feet to either side at any point during the movement without changing its heading.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A favorite of would-be aerial daredevils for their relatively low price and impressive maneuverability, these wonders of engineering feature a lightweight, hollow frame and two pairs of narrow wings. Amateur aerobike racing leagues have sprouted up across the Pact Worlds in recent years, especially on Castrovel.</p>",
-        "text": "<p>这些工程奇迹配有轻质中空框架和两对窄翼，价格相对低廉、机动性出色，深受向往空中冒险者喜爱。近年，业余飞行摩托竞赛联盟在协约世界各地兴起，卡斯卓韦尤为盛行。</p>"
+        "text": "<p>这些工程奇迹采用轻质中空骨架与两对窄翼，以相对低廉的价格和惊人的机动性，成为心怀空中特技梦的冒险者的最爱。近年来，协约世界各地涌现出业余飞空摩托竞速联赛，卡斯卓韦尤为盛行。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -5996,7 +5996,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Aerobike",
-        "text": "飞行摩托"
+        "text": "飞空摩托"
       }
     },
     "l1LNK7i6q1VqJgzH": {
@@ -6006,17 +6006,17 @@
           "id": "IxWIpkj6SSNQWi15",
           "expectedName": "Detonate",
           "name": "引爆",
-          "description": "<p><strong>触发</strong>一艘星舰移入陷阱所在的区域，或有人重新连接空雷线路的检定失败</p><hr /><p><strong>效果</strong>空雷引爆，对触发星舰造成2d8穿刺伤害和@Damage[2d8[fire]]伤害（@Check[reflex|dc:24|basic]豁免）。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰移入该陷阱的区块，或有人改接水雷的检定失败</p><hr /><p><strong>效果</strong>水雷引爆，对触发星舰造成2d8穿刺伤害与@Damage[2d8[fire]]伤害（@Check[reflex|dc:24|basic]豁免）。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves into the trap's zone or someone fails a check to rewire the mines</p><hr /><p><strong>Effect</strong> The mines detonate, dealing 2d8 piercing and @Damage[2d8[fire]] damage to the triggering starship (@Check[reflex|dc:24|basic] save).</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Mines packed with powerful explosives float in a concealed location.</p>",
-        "text": "<p>装满强力炸药的太空雷漂浮在隐蔽地点。</p>"
+        "text": "<p>塞满强力炸药的水雷漂浮在隐蔽位置。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[computers|dc:19] (trained; scanners) or Perception (expert; any battle station) to locate the mines, or @Check[crafting|dc:25] (trained; generator) or Thievery (expert; drone console) to rewire the mines</p>",
-        "text": "<p>@Check[computers|dc:19]（受训；扫描仪）或察觉（专家；任意作战站位），以定位太空雷；或@Check[crafting|dc:25]（受训；发电机）或贼活（专家；无人机控制台），以重新连接太空雷线路</p>"
+        "text": "<p>@Check[computers|dc:19]（受训；扫描仪）或察觉（专家；任意战斗岗位），以定位水雷；或@Check[crafting|dc:25]（受训；发电机）或盗术（专家；无人机操控台），以改接水雷线路</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Orbital Mine Field",
@@ -6073,21 +6073,21 @@
           "id": "ow3wGb35u1tHX9WN",
           "expectedName": "Gravitational Anomaly",
           "name": "引力异常",
-          "description": "<p><strong>触发</strong>一艘星舰位于该危害周围3个区域内</p><hr /><p><strong>效果</strong>该危害将3个区域内的所有星舰拉近1个区域。这些星舰陷入该危害的引力井。受困星舰不能向远离该危害的方向移动，以这种方式受困期间被摧毁的星舰会被吸入事件视界，无法挽回。然后，该危害投掷先攻。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰位于该危害3区块内</p><hr /><p><strong>效果</strong>该危害把所有3区块内的星舰拉近1区块。这些星舰被困在该危害的引力井中。被困星舰无法远离该危害，以此方式被困时被摧毁的星舰会被不可挽回地拖入事件视界。随后该危害投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship is within 3 zones of the hazard</p><hr /><p><strong>Effect</strong> The hazard pulls all starships within 3 zones 1 zone closer. These hazards become trapped in the hazard's gravity well. A trapped starship can't move away from the hazard, and a starship that's destroyed while trapped in this way is drawn irretrievably into the event horizon. The hazard then rolls initiative.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A mote of super-compressed matter pulls everything toward it.</p>",
-        "text": "<p>一粒极度压缩的物质将一切拉向自身。</p>"
+        "text": "<p>一粒超压缩物质把一切拉向自己。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[piloting|dc:28] (expert; pilot's console) to avoid the event horizon, @Check[crafting|dc:28] (expert; generator) to divert enough power to the engines to avoid being pulled in, @Check[computers|dc:26] (expert; scanners), Nature (expert; magic conduit), or Physical Science Lore (trained; scanners) to calculate a safe path around the hazard</p>",
-        "text": "<p>@Check[piloting|dc:28]（专家；驾驶控制台）以避开事件视界；@Check[crafting|dc:28]（专家；发电机）以向引擎转移足够能量，避免被吸入；@Check[computers|dc:26]（专家；扫描仪）、自然（专家；魔法导管）或物理科学学识（受训；扫描仪），以计算绕过危害的安全路线</p>"
+        "text": "<p>@Check[piloting|dc:28]（专家；飞行员操控台），以避开事件视界；@Check[crafting|dc:28]（专家；发电机），以将足够的动力转向引擎、避免被吸入；@Check[computers|dc:26]（专家；扫描仪）、自然（专家；魔法导管）或物理科学学识（受训；扫描仪），以计算绕过该危害的安全路径</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) Each starship within 0 zones of the hazard and each creature on board those starships takes @Damage[(2d10+11)[bludgeoning]] damage with a @Check[fortitude|dc:26|basic] save.</p><hr><p><strong>Special</strong> This hazard draws in any starship within 3 zones every round. It can't be permanently disabled, only escaped, and resets immediately. Effects that would disable it instead make the disabling starship and creatures on board immune to the hazard for 1 round.</p>",
-        "text": "<p>（1个动作）距离危害0个区域内的每艘星舰，以及这些星舰上的每个生物，都受到@Damage[(2d10+11)[bludgeoning]]伤害，并进行@Check[fortitude|dc:26|basic]豁免。</p><hr><p><strong>特殊</strong>此危害每轮吸引3个区域内的任何星舰。它不能永久解除，只能逃离，并会立即重置。原本会解除危害的效果，改为使解除它的星舰及舰上生物免疫此危害1轮。</p>"
+        "text": "<p>（1动作）位于该危害0区块内的每艘星舰及舰上每个生物受到@Damage[(2d10+11)[bludgeoning]]伤害，@Check[fortitude|dc:26|basic]豁免。</p><hr><p><strong>特殊</strong>该危害每轮都会吸入3区块内的任何星舰。它无法被永久解除，只能逃离，并且立即重置。本会解除它的效果，改为使实施解除的星舰及舰上生物在1轮内免疫该危害。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Micro Black Hole",
@@ -6099,13 +6099,13 @@
       }
     },
     "otz1rbzsOF0gGSCd": {
-      "name": "电离气云 Ionized Gas Cloud",
+      "name": "电离气体云 Ionized Gas Cloud",
       "items": [
         {
           "id": "7NlXefjfn0RAVmrT",
           "expectedName": "Ionize",
           "name": "电离",
-          "description": "<p><strong>触发</strong>一艘星舰移入该危害所在的区域</p><hr /><p><strong>效果</strong>该危害对触发星舰进行闪电打击。命中时，星舰上的所有科技生物和物品陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障3}状态，所有作战站位发生故障；@Check[fortitude|dc:17]豁免成功的生物不受影响，其操纵的任何作战站位以及持有的任何装备也不受影响。这些效应持续1分钟。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰移入该危害的区块</p><hr /><p><strong>效果</strong>该危害对触发星舰进行一次闪电打击。若命中，该星舰上所有科技生物与物品陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障 Glitching 3}，所有战斗岗位陷入失灵；成功通过@Check[fortitude|dc:17]豁免的生物不受影响，其掌舵的战斗岗位与随身装备也不受影响。这些效果持续1分钟。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship moves into the hazard's zone</p><hr /><p><strong>Effect</strong> The hazard makes a lightning Strike against the triggering starship. If it hits, all tech creatures and items on board the starship are @UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{Glitching 3}, and all battle stations become malfunctioning; creatures that succeed at a @Check[fortitude|dc:17] save are unaffected, as are any battle stations they're helming and any gear in their possession. These effects last for 1 minute.</p>"
         },
         {
@@ -6116,11 +6116,11 @@
       ],
       "cnText_system_details_description": {
         "expected": "<p>A cloud of superheated gas crackles with electricity.</p>",
-        "text": "<p>一团过热气体中，电光噼啪作响。</p>"
+        "text": "<p>一团过热气体噼啪作响，电光闪烁。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[nature|dc:18] (trained; any battle station) to find a safe route through it, or @Check[piloting|dc:17] (trained; pilot's console) to ride the turbulence safely</p>",
-        "text": "<p>@Check[nature|dc:18]（受训；任意作战站位）以找到安全通路；或@Check[piloting|dc:17]（受训；驾驶控制台）以安全驾驭湍流</p>"
+        "text": "<p>@Check[nature|dc:18]（受训；任意战斗岗位），以在其中找出一条安全通路；或@Check[piloting|dc:17]（受训；飞行员操控台），以安全穿过湍流</p>"
       },
       "cnText_system_details_reset": {
         "expected": "<p>The gas particles ionize again in 1 hour.</p>",
@@ -6128,7 +6128,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Ionized Gas Cloud",
-        "text": "电离气云"
+        "text": "电离气体云"
       },
       "cnText_system_attributes_stealth_details": {
         "expected": "<p>(trained)</p>",
@@ -6196,61 +6196,61 @@
       }
     },
     "x3VX3rwdjldWHVBV": {
-      "name": "管线破裂 Pipe Breakage",
+      "name": "管道破裂 Pipe Breakage",
       "items": [
         {
           "id": "2b7FE1hmcVpSF0Ni",
           "expectedName": "Pipe Rupture",
           "name": "管道爆裂",
-          "description": "<p><strong>触发</strong>陷阱周围10尺内的一个生物使用站位动作</p><hr /><p><strong>效果</strong>陷阱灼烧周围环境。然后，陷阱投掷先攻。</p>",
+          "description": "<p><strong>触发</strong>陷阱10尺内的一个生物使用岗位动作</p><hr /><p><strong>效果</strong>陷阱灼烧周围。随后该陷阱投先攻。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A creature within 10 feet of the trap uses a station action</p><hr /><p><strong>Effect</strong> The trap Scorches its surroundings. The trap then rolls initiative.</p>"
         },
         {
           "id": "gfAEMYrE64jDfEh6",
           "expectedName": "Scorch",
           "name": "灼烧",
-          "description": "<p>陷阱周围10尺内的生物受到@Damage[(1d10+6)[fire]]伤害，并进行@Check[reflex|dc:20|basic]豁免。受影响区域内的作战站位发生故障。</p>",
+          "description": "<p>陷阱10尺内的生物受到@Damage[(1d10+6)[fire]]伤害，@Check[reflex|dc:20|basic]豁免。受影响区域内的战斗岗位陷入失灵。</p>",
           "expectedDescription": "<p>Creatures within 10 feet of the trap take @Damage[(1d10+6)[fire]] damage with a @Check[reflex|dc:20|basic] save. Battle stations within the affected area become malfunctioning.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A pipe ruptures in the starship, creating a 5-foot space of scorching hot air on the ground within 10 feet of a battle station.</p>",
-        "text": "<p>星舰内一根管道破裂，在作战站位10尺内的地面上形成一处5尺大小的灼热空气空间。</p>"
+        "text": "<p>星舰内一条管道破裂，在某个战斗岗位10尺内的地面上造出一爇5尺见方的灼热空气。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[crafting|dc:16] (trained) to repair the pipe, or @Check[thievery|dc:18] (expert) to patch up the rupture</p>",
-        "text": "<p>@Check[crafting|dc:16]（受训）以修复管道；或@Check[thievery|dc:18]（专家）以补住破口</p>"
+        "text": "<p>@Check[crafting|dc:16]（受训），以修理管道；或@Check[thievery|dc:18]（专家），以补好裂口</p>"
       },
       "cnText_system_details_routine": {
         "expected": "<p>(1 action) The trap Scorches its surroundings.</p>",
-        "text": "<p>（1个动作）陷阱灼烧周围环境。</p>"
+        "text": "<p>（1动作）该陷阱灼烧周围。</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Pipe Breakage",
-        "text": "管线破裂"
+        "text": "管道破裂"
       }
     },
     "xzU1RRwXyq5Z7jjv": {
-      "name": "微群载具 Wealcol",
+      "name": "威科尔 Wealcol",
       "items": [
         {
           "id": "7h6Mx5HzO3EQ05aZ",
           "expectedName": "Magnetic Protection",
-          "name": "磁力防护",
-          "description": "<p>组成微群载具的微小组件会自动调整位置，将驾驶员移离危险并保护其免受撞击。当驾驶员碾过并撞击一个目标时，微群载具可以对抗自身的碰撞DC进行基础反射豁免，以保护驾驶员免受碰撞伤害。</p>",
+          "name": "磁力护盾",
+          "description": "<p>构成威科尔的微小部件会自动重排，将驾驶员移出险境并为其挡住冲击。当驾驶员以冲撞动作撞击目标时，威科尔可针对自身的碰撞DC尝试基础反射豁免，以保护驾驶员免受碰撞伤害。</p>",
           "expectedDescription": "<p>The tiny components that make up a wealcol automatically reposition to move the pilot out of danger and shield them from impact. When the pilot Runs Over and rams a target, the wealcol can make a basic Reflex save against its own collision DC to protect the pilot from the collision damage.</p>"
         },
         {
           "id": "yxUgYkdBGYnxO7VG",
           "expectedName": "Swarm Form",
           "name": "集群形态",
-          "description": "<p>微群载具的流动特性使它能挤过原本过于狭小的空间。微群载具可以尝试驾驶穿过一个小于其某一边尺寸的开口，为该动作赋予鲁莽特征。如果驾驶员维持对载具的控制，微群载具便会即时变形，能通过任何驾驶员能够通过的开口。</p>",
+          "description": "<p>威科尔的流体特性使其能挤过原本对它而言过于狭小的空间。对于一处开口，即使其尺寸在载具的至少一个维度（长、宽、高）上小于该载具自身，威科尔仍可尝试以它执行一次驾驶（Drive）动作穿过，该动作获得鲁莽特征。若驾驶员成功维持对载具的控制，威科尔便会在行进中实时改变形态，从而通过任何驾驶员本人能够通过的开口。</p>",
           "expectedDescription": "<p>A wealcol's fluid nature allows it to squeeze through spaces that would otherwise be too small for it. A wealcol can attempt to Drive through an opening that's smaller than one of its dimensions, giving the action the reckless trait. If the pilot maintains control of the vehicle, the wealcol changes its shape on the fly and can fit through any opening the pilot could.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>A unique, highly specialized single-passenger transport with a fluid design, this vehicle is composed of tens of thousands of autonomous, 1-inch cubic robots working in tandem in a specially designed magnetic field. The wealcol can adapt on the fly, compacting itself to fit through tight spaces and bending to keep its operator away from harm.</p>",
-        "text": "<p>这种独特而高度专用的单人载具采用流动式设计，由数以万计的自主机器人构成；每个机器人都是边长1英寸的立方体，在特制磁场中协同工作。微群载具可以随时适应情况，压缩自身穿过狭窄空间，或弯曲形体使操纵者避开伤害。</p>"
+        "text": "<p>这是一种独特而高度专门化的单座交通工具，外形流动，由数万个1英寸立方形自主机器人在特制磁场中协同构成。威科尔能随机应变：压缩自身穿过狭窄空间，并弯折躯体让操作者远离伤害。</p>"
       },
       "cnText_system_details_crew": {
         "expected": "1 pilot",
@@ -6266,7 +6266,7 @@
       },
       "cnText_prototypeToken_name": {
         "expected": "Wealcol",
-        "text": "微群载具"
+        "text": "威科尔"
       }
     },
     "z4GstmlFZmjPYccT": {
@@ -6276,17 +6276,17 @@
           "id": "PNs215dTGMyRwsxh",
           "expectedName": "Energy Overload",
           "name": "能量过载",
-          "description": "<p><strong>触发</strong>一艘星舰进入危害所在区域</p><hr /><p><strong>效果</strong>该危害对触发星舰造成@Damage[(4d12+26)[electricity]]伤害（@Check[fortitude|dc:29|basic]豁免）。大失败时，星舰的发电机发生故障。</p>",
+          "description": "<p><strong>触发</strong>一艘星舰进入该危害的区块</p><hr /><p><strong>效果</strong>该危害对触发星舰造成@Damage[(4d12+26)[electricity]]伤害（@Check[fortitude|dc:29|basic]豁免）。大失败时，该星舰的发电机陷入失灵。</p>",
           "expectedDescription": "<p><strong>Trigger</strong> A starship enters the hazard's zone</p><hr /><p><strong>Effect</strong> The hazard deals @Damage[(4d12+26)[electricity]] damage to the triggering starship (@Check[fortitude|dc:29|basic] save). On a critical failure, the starship's generator becomes malfunctioning.</p>"
         }
       ],
       "cnText_system_details_description": {
         "expected": "<p>Unstable faster-than-light particles released by a powerful energy emission penetrate the starship's shields.</p>",
-        "text": "<p>强大能量释放出的不稳定超光速粒子，穿透星舰护盾。</p>"
+        "text": "<p>一次强力能量释放所产生的不稳定超光速粒子，穿透了星舰的护盾。</p>"
       },
       "cnText_system_details_disable": {
         "expected": "<p>@Check[arcana|dc:25] (expert; magic conduit) or Nature (master; magic conduit) to repel particles, or @Check[computers|dc:27] (expert; scanners) or Physical Science Lore (expert; scanners) to calculate evasion protocol</p>",
-        "text": "<p>@Check[arcana|dc:25]（专家；魔法导管）或自然（大师；魔法导管），以排斥粒子；或@Check[computers|dc:27]（专家；扫描仪）或物理科学学识（专家；扫描仪），以计算规避方案</p>"
+        "text": "<p>@Check[arcana|dc:25]（专家；魔法导管）或自然（大师；魔法导管），以驱散粒子；或@Check[computers|dc:27]（专家；扫描仪）或物理科学学识（专家；扫描仪），以计算规避方案</p>"
       },
       "cnText_prototypeToken_name": {
         "expected": "Tachyon Burst",

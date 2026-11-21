@@ -14,10 +14,12 @@
   },
   "entries": {
     "eqmLD72i3cG8ybAn": {
-      "name": "悬浮 Hover"
+      "name": "悬浮 Hover",
+      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Hover]</p>"
     },
     "rePdFswJLQfoeDSp": {
-      "name": "无需呼吸 No Breath"
+      "name": "无需呼吸 No Breath",
+      "description": "<p>@Localize[PF2E.NPC.Abilities.Glossary.NoBreath]</p>"
     },
     "1b4aCeJDd3tiKQOO": {
       "name": "（恶意人工智能）能量射线 (Malevolent AI) Energy Beam"

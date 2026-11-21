@@ -466,7 +466,7 @@
     },
     "qeUf6JINKUrCMxgh": {
       "name": "魔法科技专家 Magitech Specialist",
-      "description": "<p>先驱者遗址以融汇魔法科技而闻名：先进技术与魔法协同运作，创造出独一无二的事物。你研究过现代魔法科技，也研究过先驱者遗址周围奇异的魔法异常与扭曲现实。你确信，这些研究将在归航者残骸中派上大用场。</p>\n<p>选择两项属性提升。其中一项必须用于<strong>智力</strong>或<strong>感知</strong>，另一项为自由属性提升。你受训于奥法或神秘技能中的一项，以及魔法科技学识技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.IlOQuCQIhjJpig3S]{迅速辨识}技能专长。</p>"
+      "description": "<p>先驱者遗址以融汇魔法科技而闻名：先进技术与魔法协同运作，创造出独一无二的事物。你研究过现代魔法科技，也研究过先驱者遗址周围奇异的魔法异常与扭曲现实。你确信，这些研究将在归航者残骸中派上大用场。</p>\n<p>选择两项属性提升。其中一项必须用于<strong>智力</strong>或<strong>感知</strong>，另一项为自由属性提升。</p>\n<p>你受训于奥法或神秘技能中的一项，以及魔法科技学识技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.IlOQuCQIhjJpig3S]技能专长。</p>"
     },
     "rBQfRoJoXp5VuwyR": {
       "name": "科技祭司 Tech Priest",
