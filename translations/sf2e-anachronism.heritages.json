@@ -1387,7 +1387,7 @@
     },
     "vaA5HFp4bfvEU86l": {
       "name": "荡劫星域伊扎古恩 Scoured Stars Izalguun",
-      "description": "<p>大多数伊扎古恩逃离时，你的祖先留在了荡劫星域星系的母星阿吉拉4号。留下的人不得不放弃主要聚居地；随着幸存者转而过上游牧生活，这些聚居地逐渐沦为废墟，他们只能从旧文明遗迹中回收科技。你习惯了在缺乏合适工具的情况下摆弄科技设备。</p>\n<p>你受训于计算机。如果你本就会自动受训于计算机（例如来自背景或职业），则改为受训于另一项自选技能。你无需@UUID[Compendium.sf2e-anachronism.equipment.Item.qqjDcCW118ySAlAS]{黑客工具包}便可连接计算机并执行@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]动作，而是利用手边现有的工具凑合完成。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.A2T7BjMzvTg8KMMd]反应。</p>"
+      "description": "<p>当大多数伊扎古恩逃离时，你的祖先留在了荡劫星域恒星系的母星阿吉莱四号。留下的人不得不放弃主要聚居地；幸存者开始游牧，从昔日文明的遗迹中搜寻科技，而聚居地逐渐化为废墟。你习惯在缺少适当工具的情况下操作科技设备。</p>\n<p>你的计算机变为受训。如果你会自动变为计算机受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你进行@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]{骇入}动作时，无需使用@UUID[Compendium.sf2e-anachronism.equipment.Item.qqjDcCW118ySAlAS]{黑客工具包}连接计算机，而是能用手边的任何工具凑合完成。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.A2T7BjMzvTg8KMMd]{撤销，撤销！}反应。</p>"
     },
     "xMH48HHPJ8Nsiuyu": {
       "name": "疾行球行族 Locomotive Bantrid",

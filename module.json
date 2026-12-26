@@ -2,14 +2,14 @@
   "id": "sf2e-anachronism-zh-cn",
   "title": "SF2e Anachronism 中文汉化",
   "description": "SF2e Anachronism 2.5.2 的独立 Babele 中文补丁，支持双语名称、中文搜索和角色卡内嵌条目。",
-  "version": "0.3.15",
+  "version": "0.3.16",
   "compatibility": {
     "minimum": "14.371",
     "verified": "14",
     "maximum": "14"
   },
   "manifest": "https://raw.githubusercontent.com/TenteiGengetsu/anachronism-cn/main/module.json",
-  "download": "https://github.com/TenteiGengetsu/anachronism-cn/releases/download/v0.3.15/anachronism-cn.zip",
+  "download": "https://github.com/TenteiGengetsu/anachronism-cn/releases/download/v0.3.16/anachronism-cn.zip",
   "url": "https://github.com/TenteiGengetsu/anachronism-cn",
   "esmodules": [
     "scripts/register.mjs",

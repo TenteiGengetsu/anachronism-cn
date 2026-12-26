@@ -3294,7 +3294,7 @@
     },
     "133i2CJObrpd3oHW": {
       "name": "熔融刃 Molten Edge",
-      "description": "<p><strong>强化：</strong> 0</p><hr /><p>这把多用斧拔出并接触空气后发出亮白光芒，在一次打击后便熔成过热的熔渣。</p>"
+      "description": "<p><strong>强化：</strong> 0</p><hr /><p>这把多用途斧在拔出并接触空气时发出耀眼白光，一次打击后便熔解为过热的熔渣。</p>"
     },
     "1D3q4AvssIZ1eVTG": {
       "name": "完美型二元回路 Duality Circuit (Paragon)",
@@ -3318,7 +3318,7 @@
     },
     "1wY65KLrp4AqWQKC": {
       "name": "刺客绞索 Assassin's Garrote",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根纤细的导电丝可以从手镯中放出，以窒息手段暗杀。如果你正使用一条你已受训的刺客绞索@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]某生物，它便开始窒息，持续至不再处于 @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}，而且每当你用刺客绞索对该生物造成伤害时，它都会损失1轮的空气（重击时损失的空气另计）。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根纤细的导电丝线可从手环中放出，用以勒杀目标。若你正以自己受训的刺客绞索@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}一个生物（使其处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}状态），则只要它仍受擒，它便开始窒息；且你每次以刺客绞索伤害该生物，它都会失去相当于1回合摄氧量的空气（若你造成重击，它还会额外失去空气）。</p>"
     },
     "2SlMHaMMoUYmkWex": {
       "name": "战术型主播法术服务器 Spell Server of the Streamer (Tactical)",
@@ -3329,8 +3329,8 @@
       "description": "<p>此降热模组可以用低温巧妙地使敌人失去行动能力。</p>\n<p><strong>启动—冷冻</strong> <span class=\"action-glyph\">r</span> （寒冷）</p>\n<p><strong>触发</strong> 你以所安装武器造成的伤害，将一个生物降至0生命值</p>\n<p><strong>效果</strong> 目标必须成功通过 @Check[fortitude|dc:31] 豁免，否则会完全冻结， @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹} ，直至解冻（使用医疗包和大量热水处理一小时），而非陷入濒死。目标可以选择豁免失败。</p>"
     },
     "2iuk5aKX2z7fOS4U": {
-      "name": "电击链枷 Electroflail",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件威慑性链枷是日蚀骑士团（Order of the Eclipse）地狱骑士偏爱的武器，其带刺锤头连在2尺长的锁链上。每次致命挥击后，锁链都会不祥地在空中停悬数秒，噼啪作响的电流足以烧焦敌人与电路。如果你在电击链枷上受训，当你以打击取得重击，或[[/act trip]]尝试取得大成功时，你使目标持用的一件科技物品获得@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]状态，状态值等于你的武器伤害骰数量的两倍（若目标本身具有科技特征，也可以改为使目标获得该状态）。</p>"
+      "name": "电击连枷 Electroflail",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>日蚀骑士团的地狱骑士钟爱这柄凶险的连枷：带刺的锤头系在一条2尺长的锁链上，每次致命打击后都会诡异地自行悬停片刻，噼啪放电，足以烧毁敌人与电路。若你受训于电击连枷，当你以打击或[[/act trip]]{摔绊}尝试造成重击时，你使目标持用的一件科技物品陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障}，其值等于你武器伤害骰数的两倍（若目标自身具有科技特征，则改为目标本身陷入该故障）。</p>"
     },
     "2jZBn3NMSiN8EmlT": {
       "name": "法术重构矩阵 Spell Refactoring Matrix",
@@ -3372,8 +3372,8 @@
       "description": "<p>这种合成生物网安装在护甲内部，以紧贴身体、宛如坏死组织的材料取代织物基底。此网是为伊奥克斯军队与其协约世界盟友的联合任务设计的。如果你具有虚能治疗能力，盟友在对你使用命能效应时，可以选择将你视为活物或不死生物，而且你可以被具有命能特征的治疗效果治疗。命能伤害仍会对你造成伤害。</p>"
     },
     "4gVQ2PRwoqBQ3nra": {
-      "name": "单分子鞭 Monowhip",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这条鞭子的握柄能放出一根长单分子线，可以惊人地轻易在目标身上切开严重伤口。</p>"
+      "name": "单丝鞭 Monowhip",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这柄鞭子的握柄能放出长长的单丝，以惊人的轻易在目标身上割出重伤。</p>"
     },
     "4ga0bG72TCkn1E4m": {
       "name": "完美型腐蚀手雷 Corrosive Grenade (Paragon)",
@@ -3506,8 +3506,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作）</p><hr /><p>抗生素的配方有助于身体抵抗疾病。你在对抗疾病的强韧豁免中获得+2物品加值，持续24小时；此加值也适用于每天对抗疾病进展的豁免。</p>"
     },
     "9fPviMVFtIbNhQEi": {
-      "name": "电离熔渣抛射器 Ionized Slag Lobber",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>此武器抛射出一团电离熔渣，命中时灼烤生物。如果你在此武器上受训，受影响的方格会成为危害地形，持续至你下个回合结束。生物每次移入其中一个方格时，每颗武器伤害骰都会使其受到 1点火焰伤害（@Damage[(@item.system.damage.dice)[fire]|shortLabel]）。电离熔渣抛射器每次装填时都必须加入至少轻负载的无价值废料，但电离过程不考虑废料是否由珍贵材料制成。</p>"
+      "name": "电离熔渣抛射炮 Ionized Slag Lobber",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把武器抛出一颗电离熔渣珠，撞上目标时将其烤焦。若你对此武器受训，你会在受影响方格留下有害地形，直至你的下个回合结束。生物每次移入这些方格时，受到每颗武器伤害骰1点火焰伤害（@Damage[(@item.system.damage.dice)[fire]|shortLabel]）。每次装填电离熔渣抛射炮时，都必须装入至少轻负载的无用废料，但电离过程不在乎废料是否由任何珍贵材料制成。</p>"
     },
     "9n8JAoRw5u9aseSm": {
       "name": "终极型二元回路 Duality Circuit (Ultimate)",
@@ -3523,7 +3523,7 @@
     },
     "A8TzoRIpghVGPnnN": {
       "name": "二元爆能枪 Binary Blaster",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把霰弹枪可以在两根枪管之间转动切换：一根是发射激光的扁平开口，另一根是发射实弹的竖直枪口。激光使用一枚容量为40、消耗为4的电池。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把霰弹枪在两套枪管之间切换：用于激光的扁平排气口，或用于实弹弹壳的竖直枪口。激光模式使用容量40、耗弹4的电池。</p>"
     },
     "AMHG2owFI5DBOuHl": {
       "name": "战术型尾气扩散单元 Exhaust Disperal Unit (Tactical)",
@@ -3559,7 +3559,7 @@
     },
     "B14tsTPlMi11vUDo": {
       "name": "原子矛 Atomic Spear",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些矛可以在普通尖头和充满熵能的降解刃之间切换。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些长矛可在普通的锋利矛尖与充入熵能的崩解刃之间切换。</p>"
     },
     "BA9W7yxshVmu5Rlh": {
       "name": "加速弹药 Accelerator Ammunition",
@@ -3578,8 +3578,8 @@
       "description": "<p>这些突出的尖刺使护甲显得咄咄逼人。当你受到能量伤害时，尖刺会充入该类型的能量，直到下一次被启动（即使伤害已被抗力完全抵消，也一样）。</p>\n<p><strong>启动—穿刺</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>频率</strong> 每轮一次</p>\n<p><strong>触发</strong> 你的回合开始</p>\n<p><strong>需求</strong> 你处于 @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}, @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}，或被生物吞咽，或你已擒住或束缚了一个生物</p><hr /><p><strong>效果</strong> 你造成 @Damage[2d4[untyped]] 伤害，施加给规定的生物。此伤害为@Damage[2d4[piercing]]{穿刺}伤害，除非尖刺已充入某种类型的能量；在这种情况下，你可以改为让它们造成该类型的伤害。</p>"
     },
     "BSwPoQJZN3ETjXkG": {
-      "name": "刻法刃 Spellcarver",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件长柄武器末端通常有一片修长弯曲的水晶刃，能够获得法术宝石或万古石的魔法特性。</p>\n<p><strong>启动—保护法术</strong> <span class=\"action-glyph\">1</span> （力场、塑法）</p>\n<p><strong>费用</strong> 10电池充能</p><hr /><p><strong>效果</strong> 进行一次打击。若打击成功，且你的下一个动作是施法，长柄武器的力场会保护你，使此次施法不会触发你打击目标的反应。</p>"
+      "name": "刻法长枪 Spellcarver",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件长柄武器的末端通常是一柄修长弯曲的水晶刃，可承载法术宝石或万古石的魔法属性。</p>\n<p><strong>启动—护咒</strong> <span class=\"action-glyph\">1</span>（力场，塑法）</p>\n<p><strong>开销</strong> 10电池充能</p><hr /><p><strong>效果</strong> 进行一次打击。若你的打击成功，且你的下个动作是施放法术，则长柄武器的力场会保护你，且施放该法术不会触发你打击目标的反应。</p>"
     },
     "BVCQFla90m2JDepV": {
       "name": "法术宝石（5环法术） Spell Gem (5th-Rank Spell)",
@@ -3598,8 +3598,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作、变身）</p><hr /><p>这个银色小盒上布满精细电路。你打开盒子将其启动时，盒内会发出明亮的蓝光，迸发的能量将你包裹，随后扩展成一台巨大的硬光机器人，而你位于中央驾驶舱中。效果持续1分钟，或直到你解消此效果或生命值降至0，以先发生者为准。此机器人是一种战斗形态，赋予你以下数值和能力。</p><ul><li><p>AC=22+你的等级。忽略你的护甲检定减值和速度降低。</p></li><li><p>25临时生命值</p></li><li><p>速度40尺，飞行速度70尺</p></li><li><p>黑暗视觉</p></li><li><p>以下无武装攻击，是你唯一能用来打击的攻击。你在这些攻击上受训，攻击调整值为+31，使用列明的伤害。这两种攻击都基于力量（例如在判断力竭状态的影响时）。若你自身的无武装攻击调整值更高，可以改为使用它；</p></li><li><p><strong>近战</strong> <span class=\"action-glyph\">1</span> 恒星刃（触及15尺），伤害3d12+15点挥砍；</p></li><li><p><strong>远程</strong> <span class=\"action-glyph\">1</span> 银河光束（射程增量120尺），伤害6d6+6点力场。</p></li><li><p>运动调整值+33，除非你自己的调整值更高。</p></li></ul>"
     },
     "C4hNwCwFSYV26uYD": {
-      "name": "低温卡宾枪 Cryo-Carbine",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些低密度碳纤维步枪采用更紧凑的型号，能比同类手枪在更远距离造成寒冷伤害。</p>"
+      "name": "冻寒卡宾枪 Cryo-Carbine",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些低密度碳纤维步枪采用更紧凑的型号，使冻寒伤害的射程较其手枪同类更远。</p>"
     },
     "C5mvn2Phs4LfBUTN": {
       "name": "战术型肾上腺素自动注射器 Adrenal Autoinjectors (Tactical)",
@@ -3683,7 +3683,7 @@
     },
     "FJ7EOlmjgYSRWZMv": {
       "name": "猩红爪 Crimson Claw",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只爪形手套的指尖是锋利钢刺，其中微量星金合金的过热脉络使其发出鲜红光芒。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只带爪手套的指尖收束为锋利的钢尖，因微量星金合金形成的过热纹路而发出明亮的红光。</p>"
     },
     "FM97Pfj6jWJSSiK0": {
       "name": "维生服 Lifesuit",
@@ -3747,7 +3747,7 @@
     },
     "Hx2qRbaV9C9SjTo6": {
       "name": "球状闪电炮 Ball Lightning Cannon",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种三重线圈火炮式电离大气增幅器，也称球状闪电炮，能制造缓慢移动的电球，在最终命中目标时以闪电弧的形式引爆。如果你对此武器具有受训熟练度，在@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]的爆发范围内对其反射豁免失败或大失败的每个生物，都会向10尺内最近的、未受到此次区域射击任何伤害的生物放出电弧，对后者造成电击伤害，每个武器伤害骰造成1伤害（@Damage[(@item.system.damage.dice)[electricity]|shortLabel]）。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这门三重线圈火炮是一种离子化大气增幅器，又称球状闪电炮；它制造出缓慢移动的电球，电球最终击中目标时爆开成电弧。若你对此武器受训，@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}会从爆发范围内每个反射豁免失败（或大失败）的生物，向10尺内最近的、未因该区域射击受到伤害的生物跃出一道电弧，对其造成电击伤害，数值等于每颗武器伤害骰1点（@Damage[(@item.system.damage.dice)[electricity]|shortLabel]）。</p>"
     },
     "I2wNz9bewcnbZufS": {
       "name": "警戒钟表 Watchful Timepiece",
@@ -3779,7 +3779,7 @@
     },
     "J4Lc32paQp5F4BN6": {
       "name": "万古风暴 Aeon Storm",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把冲锋枪是阿兹兰特星际帝国（Azlanti Star Empire）菁英突击部队偏爱的武器。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把冲锋枪是阿兹兰特星际帝国精锐突击部队钟爱的武器。</p>"
     },
     "JOz3bGC8AGOPuAZl": {
       "name": "维斯克鳞甲 Vesk Scales",
@@ -3802,7 +3802,7 @@
     },
     "JhFPdI5raMNEu8Pn": {
       "name": "符文镐 Runic Pick",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>持用者施法时，此镐表面会闪烁着精致符文。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>当持用者施放法术时，这把镐的表面会浮现纤细的符文并闪动微光。</p>"
     },
     "Jkk5MDtZdiYb88OX": {
       "name": "战术型环境反转器 Environmental Inverter (Tactical)",
@@ -3846,7 +3846,7 @@
     },
     "KXt5RgRSrBA1I82r": {
       "name": "和弦末日 Chordpocalypse",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把夺人眼球的科技电吉他在演奏时会释放音波能量，通常以扫奏强力和弦来增强效果。如果你在此武器上受训，@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]时可以消耗11充能，将射程增加至20尺。若你未在此武器上受训，其区域射击的射程减至@Template[cone|distance:10]{10尺}。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把惊艳全场的电音吉他一旦弹奏，便会释放一道音波能量，通常靠扫奏强力和弦来过充能。若你对此武器受训，你可以消耗11充能，使@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}的射程增至20尺。若你未对此武器受训，其区域射击的射程降至@Template[cone|distance:10]{10尺}。</p>"
     },
     "KZhgAm5kmlv5KWIQ": {
       "name": "先进型胶子水晶 Gluon Crystal (Advanced)",
@@ -3880,8 +3880,8 @@
       "description": "<p><em>把戏装置</em> 是供魔法使用者利用的小型装置，拥有各式各样的设计。购买魔术道具时，你选择一个主题，它会应用于你持握该物品时施放的所有法术，但不会改变法术效果。例如，赌徒的 @UUID[Compendium.pf2e.spells-srd.Item.gKKqvLohtrSJj3BM]{力场飞弹} 可能看起来像投掷纸牌。你可以在每日准备期间为把戏装置重新编程，改变其主题。有些把戏装置还可以在施法前启动，附加额外效果。</p>\n<p>这件入门级 <em>把戏装置</em> 只会改变法术的主题，而不会改变其任何效果；唯一的例外是，法术的表现变得足够不同，以至于准备了该法术或法术库中有该法术的施法者，也无法自动知道这是什么法术。</p>\n<p><strong>启动—变戏法！</strong> <span class=\"action-glyph\">1</span> （魔法、塑法）</p>\n<p><strong>频率</strong> 每10分钟一次</p><hr /><p><strong>效果</strong> 如果你的下个动作是施法，它会改变该法术的主题，但不会改变其任何效果；唯一的例外是，法术的表现变得足够不同，以至于准备了该法术或法术库中有该法术的施法者，也无法自动知道这是什么法术。</p>"
     },
     "Loioronlqpzxd3I5": {
-      "name": "激光圆盘 Laserdisc",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>此圆盘经过改装，投出时会生成锋利无比的环形硬光刃。异星考古学家发现了一些证据，显示某些古董激光圆盘可能曾是一种简陋的数据存储媒介，不过要找到能读取这些数据的设备恐怕很困难。</p>"
+      "name": "激光碟 Laserdisc",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这张碟片经改装后，在掷出时会生成一圈锋利的实光圆刃。异种考古学家找到过一些证据，表明某些古董激光碟可能曾用作原始的数据存储，但想找到能读取那些数据的设备恐怕是件难事。</p>"
     },
     "M3L1Y9RdyCUYQ9nR": {
       "name": "精英型镖弹发射器 Flechette Launcher (Elite)",
@@ -3901,7 +3901,7 @@
     },
     "MFl90rBZYTcJzP2H": {
       "name": "解离步枪 Disintegration Rifle",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>尽管使用弹壳，解离步枪发射的弹体实际装填的是电离浓缩化学气体，而非实体弹丸。因此，包括魔法弹药和以特殊材料制成的弹药在内的特殊弹药，不会影响解离步枪的打击。被解离步枪降至0生命值的活物不会留下尸体，但其装备不受影响。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>尽管使用弹壳，解离步枪射出的弹丸内含的却是离子化凝聚化学气体，而非实体射弹，因此特殊弹药（包括魔法弹药与以特殊材料制成的弹药）不会影响以解离步枪进行的打击。被解离步枪降至0生命值的活物不会留下尸体，但其装备不受影响。</p>"
     },
     "MZJuwJNsG4RDEFdd": {
       "name": "掩护墙 Shelter Wall",
@@ -3921,11 +3921,11 @@
     },
     "NaNmPmpDsgW3gqb0": {
       "name": "挽歌手枪 Dirge Pistol",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把小型手枪常用一阵阵声响扰乱敌人的方向感，许多人将其声音形容为杂乱刺耳的尖叫。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把小型手枪常用来以阵阵声波扰乱敌人；许多人形容那声音宛如一片尖啸的杂音。</p>"
     },
     "NiJncSkqSoqbJyrU": {
-      "name": "质量分配锤 Mass-Distributed Hammer",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把锤子能自行分配质量，改善使用者的挥击。</p>"
+      "name": "分布式重锤 Mass-Distributed Hammer",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把锤子的质量可自行分配，使其使用者的挥击更有力。</p>"
     },
     "Nwl7YydQ0r8cAhw7": {
       "name": "法术宝石（3环法术） Spell Gem (3rd-Rank Spell)",
@@ -3940,20 +3940,20 @@
       "description": "<p>创造胶囊是一台带可编程界面的小型3D打印机，让你能快速制作物品，所用能力为 @UUID[Compendium.sf2e-anachronism.feats.Item.jiNuKNa9NcU27Bh2] 技能专长。与通常的制作不同，准备并完成此过程需要10分钟的工作，但你不能花费额外的休整期天数来降低完成物品所需消耗的材料价值。你必须拥有该物品的配方，而且不能制作等级高于创造胶囊等级的物品。制作负载超过1的物品时，每额外一负载都需要额外使用一个创造胶囊，但你仍然只进行一次制作检定。</p>"
     },
     "OQVB8NClF4GxYnlp": {
-      "name": "霜喉 Frostmaw",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>对崔阿克斯太空蠕虫的研究推动了低温麻醉学的发展，进而催生了最初的霜喉：一种覆甲、多齿、可以作为武器持用的管状生物。霜喉无法装填弹药，但其内部的液体会以每轮1发的速度再生。这些武器是活物，能够由具有心灵感应能力的持用者指挥。与大多数区域武器不同，霜喉可以进行远程打击，消耗一发弹药，射程增量为15尺。</p>"
+      "name": "霜噬 Frostmaw",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>对崔阿克斯太空蠕虫的低温麻醉研究，造就了第一支霜噬：一条披甲、长满利齿、可作为武器持用的管状物。霜噬无法装填，但内部液体每轮会再生1发射弹。这些武器是活体生物，可由心灵感应的持用者指挥。与多数区域武器不同，霜噬可以进行远程打击，每次消耗1发射弹，射程增量为15尺。</p>"
     },
     "OhiofAS5iehBrScA": {
       "name": "战术型回弹促动器 Rebound Actuator (Tactical)",
       "description": "<p>这些动能执行器将爆炸产生的原始冲击力和过热气流转化为移动。</p>\n<p><strong>启动—回火</strong> <span class=\"action-glyph\">r</span> （气、移动、穿行）</p>\n<p><strong>频率</strong> 每分钟一次</p>\n<p><strong>触发</strong> 你对一个造成伤害的效应进行反射豁免，且没有大失败</p>\n<p><strong>效果</strong> 结算触发效应后，你 [[/act leap]]。如果你在触发豁免中大成功，则可以改为行走。启动时，一个自愿的相邻生物会随你一同移动，抵达你目的地相邻的一处空位。</p>"
     },
     "OnhZ9jBsiqfR2Sa5": {
-      "name": "生机均衡器 Biotic Equalizer",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这门沉重的生物科技炮具有几丁质外壳，装有泵，将强酸和过氧化物混合后抛射化学弹药。如果你在此武器上受训，以远程打击攻击单个生物时，其耗弹为1；例如你若具有士兵的@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]职业能力，攻击主目标时就适用此规则。</p>"
+      "name": "生物均衡炮 Biotic Equalizer",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这门重型生物科技炮的外壳为甲壳质，饰有泵机，将酸与过氧化物混合，以抛射化学载荷。若你对此武器受训，当你对单一生物进行远程打击时（例如当你拥有该士兵职业特性而攻击你的@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]{主目标}时），其耗弹为1。</p>"
     },
     "OvSox4RqZLotLhPW": {
-      "name": "爆破刀 Blast Knife",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把精金匕首的底部折叠着一片可燃材料，可以使用刀鞘内的遥控器远程引爆。当你成功打击一个生物，且所用武器是一把<em>爆破刀</em>时，你可以花费一个反应动作松开刀，使其嵌入目标体内。生物必须花费一个交互动作，才能移除嵌入体内的<em>爆破刀</em>。</p>\n<p><strong>启动—遥控引爆</strong> <span class=\"action-glyph\">1</span> （火焰、操作）</p>\n<p><strong>频率</strong> 每10分钟一次</p><hr /><p><strong>效果</strong> 你的爆破刀爆炸，造成@Damage[1d6[fire]|options:area-damage]伤害，影响@Template[type:emanation|distance:10]内的所有生物；如果刀嵌在一个目标体内，则改为每颗武器伤害骰造成2d6火焰伤害（@Damage[(2*(@item.system.damage.dice))d6[fire]|options:area-damage|shortLabel]）。生物以@Check[reflex|against:class|basic|options:area-damage]豁免对抗你的职业DC。随后，刀会灵巧地返回刀鞘，安全避开沿途的生物与障碍物。</p>"
+      "name": "爆裂短刀 Blast Knife",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把精金短刀的基部折入了一片可燃材料，可用其刀鞘中的遥控器遥控引爆。当你以<em>爆裂短刀</em>成功打击一个生物时，你可以花费反应将短刀脱手，嵌入目标体内。生物必须花费1个交互动作，才能拔出一把嵌入的<em>爆裂短刀</em>。</p>\n<p><strong>启动—遥控引爆</strong> <span class=\"action-glyph\">1</span>（火焰，操作）</p>\n<p><strong>频率</strong> 每10分钟一次</p><hr /><p><strong>效果</strong> 你的爆裂短刀爆炸，对@Template[type:emanation|distance:10]{10尺弥漫范围}内所有生物造成@Damage[1d6[fire]|options:area-damage]伤害；若短刀已嵌入目标，则改为每颗武器伤害骰造成2d6火焰伤害（@Damage[(2*(@item.system.damage.dice))d6[fire]|options:area-damage|shortLabel]）。@Check[reflex|against:class|basic|options:area-damage]{基础反射豁免}的DC等于你的职业DC。短刀会自行飞回刀鞘，途中安全避开生物与障碍，抵达目的地。</p>"
     },
     "OypV6fQRmh5bS7aN": {
       "name": "商用型移动强化器（殖装） Mobility Enhancer (Augmentation, Commercial)",
@@ -4007,8 +4007,8 @@
       "description": "<p>这根可折叠长杆的四周连接着屏幕和摄像头，顶部有一个超大的硬光表情符号。它配有摄像设备，让你能同时在多个平台向本地信息圈直播，并在过程中显得格外讨喜。使用法术服务器直播并直接询问观众时，你用于@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]的技能检定获得+1物品加值，并可以使用[[/act access-infosphere skill=performance]]代替计算机进行此检定。</p><ul><li><p><strong>戏法</strong> 颜文字</p></li><li><p><strong>1环</strong> 表情喷射、 @UUID[Compendium.sf2e-anachronism.spells.Item.5ZZca1GGJs44OxC8]{激励铃声、} 光学画面</p></li><li><p><strong>2环</strong> 表情护盾、 @UUID[Compendium.sf2e-anachronism.spells.Item.tVTJS07cKDA5rNgc], @UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]</p></li></ul>"
     },
     "R52nISb4cpI517oW": {
-      "name": "超充动力扇 Supercharged Dynafan",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些战扇成对出售和持用（所列价格为单把的价格），不过即使未持握其中一把，另一把也依然可以持用。这对武器共享强化槽，因此强化一把战扇会自动强化另一把，无需额外费用。如果你对此武器具有受训熟练度，每次用它打击时，它都会获得1充能（最多3充能），持续1分钟。具有3充能的超充能动力扇可以作为远程武器进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]，具有区域（锥形）特征和@Template[cone|distance:20]{20尺}射程。</p>"
+      "name": "超充能动能扇 Supercharged Dynafan",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些战扇成对出售并成对持用（所列为单把价格），但即使不持另一把，仍可单独持用其中一把。这对武器共享强化槽，因此升级一把扇会自动升级另一把，无需额外花费。若你对此武器受训，每次你进行打击时，它便获得1点充能（至多3点），持续1分钟。拥有3点充能的超载动能扇可作为具区域（锥形）特征、射程@Template[cone|distance:20]{20尺}的远程武器进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}。</p>"
     },
     "R6LuVXimv1Hh8ehE": {
       "name": "法术宝石（1环法术） Spell Gem (1st-Rank Spell)",
@@ -4020,7 +4020,7 @@
     },
     "R8RDLCTvR0dB6anc": {
       "name": "无形锯 Unseen Saw",
-      "description": "<p><strong>强化：</strong> 2</p><hr /><p>此护腕装有一片旋转刀刃，可藏在隐蔽拉链之下。若你在此武器上受训，并且 @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}，你可以使用 @UUID[Compendium.sf2e-anachronism.feats.Item.ddlozAEqoOI8ZsUU] 技能专长，视为此武器已经通过过充能特征充能。</p>"
+      "description": "<p><strong>强化：</strong> 2</p><hr /><p>这件护腕装有一片旋转锯刃，可藏于暗拉链之下。若你对此武器受训且处于@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}状态，你可以使用@UUID[Compendium.sf2e-anachronism.feats.Item.ddlozAEqoOI8ZsUU]{助推反冲}技能专长（第82页），视同此武器已处于过充能状态。</p>"
     },
     "R8d8zi0vsNf8vbSJ": {
       "name": "战术型石塑形体法术安瓿 Cairn Form Spell Amp (Tactical)",
@@ -4051,8 +4051,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙 1}，持续至该生物不再因瘴气手雷而处于 @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心}状态</p><hr /><p>这种手雷装满非致命化学混合物，释放后会散发难闻的有毒气味。治安人员用它们在人口密集的城区安全地平息骚乱和解救人质。如果你拥有手雷的重击专精效果，对瘴气手雷豁免大失败的生物会 @UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙}.</p>\n<p>爆发半径为 @Template[burst|distance:20]，失败时该生物陷入 @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 2}.</p>"
     },
     "SdyB0VMpz3jTtHgm": {
-      "name": "灼技步枪 Frytech Rifle",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把步枪能够干扰科技。它会展开一个伸缩圆环，环内的线圈因电磁能量而发出蓝光。如果你对灼技步枪具有受训熟练度，用它进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]时，你可以消耗10充能而非5充能，不造成任何伤害，改为使区域内的所有生物和被持用的科技物品陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]状态。在对抗此次区域射击的豁免中失败的生物陷入故障，状态值等于武器伤害骰数量（大失败时为武器伤害骰数量的两倍）。</p>"
+      "name": "电灼步枪 Frytech Rifle",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这支步枪能够扰乱科技。它展开一个可伸缩的环，环内装着绕成卷状的导线，因电磁能量而发出蓝光。当你以自己受训的电灼步枪进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}时，你可以消耗10充能而非5充能，使区域内所有生物与正被持用的科技物品陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障}，而不造成任何伤害。对抗区域射击的豁免失败的生物陷入故障，其值等于武器伤害骰数量（大失败时为武器伤害骰数量的两倍）。</p>"
     },
     "SwcPMpE4ateF8qNH": {
       "name": "商用型内爆手雷 Implosion Grenade (Commercial)",
@@ -4157,8 +4157,8 @@
       "name": "战术型化学罐 Chem Tank (Tactical)"
     },
     "XRgcX29Z9obKHoVR": {
-      "name": "黄蜂切割者 Waspslicer",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把手枪深受卡莉丝翠（Calistra）的复仇者喜爱，其玻璃镖弹会留下通常涂有毒药的玻璃碎片。</p>"
+      "name": "黄蜂切割枪 Waspslicer",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>卡莉丝翠的卫道者青睐此枪。它发射的玻璃镖会留下玻璃碎片，通常涂有毒素。</p>"
     },
     "XXQhsRsShBRRUTY4": {
       "name": "战术型充能尖刺 Energized Spikes (Tactical)",
@@ -4173,8 +4173,8 @@
       "description": "<p>这组传感器通过安装在头盔上的抬头显示器，提供周围环境的详细信息。</p>\n<p>你还获得30尺范围的灵敏嗅觉作为模糊感官，且启动频率变为每天两次。</p>\n<p><strong>启动—扫描</strong> <span class=\"action-glyph\">1</span> （操作）</p>\n<p><strong>频率</strong> 每天一次</p><hr /><p><strong>效果</strong> 你获得30尺范围的震颤感知作为模糊感官，持续10分钟。</p>"
     },
     "YM7RbKOpF7LBjJme": {
-      "name": "黏合剂发射器 Adhesive Dispenser",
-      "description": "<p><strong>强化：</strong> 0</p><hr /><p>你射出会在半空中凝结为非致命团块的黏合剂。用此武器@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]时，你不造成伤害，改为在影响区域内创造困难地形，持续2轮。如果你在此武器上受训，在该困难地形中结束回合的生物会 @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}。生物可以尝试对抗你的职业DC进行逃脱，移除禁足状态。如果你具有@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]职业能力，你可以尝试 [[/act trip]] 你的主要目标，代替打击（承受–2环境减值，如远程摔绊特征通常所述）。</p>"
+      "name": "黏合剂喷射器 Adhesive Dispenser",
+      "description": "<p><strong>强化：</strong> 0</p><hr /><p>你射出黏合剂，它在半空中凝固成非致命的黏团。当你以此武器进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}时，改为在受影响区域创造困难地形、而非造成伤害，持续2轮。若你对此武器受训，在困难地形中结束回合的生物陷入@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}。生物可以尝试一次逃脱检定对抗你的职业DC，以移除禁足状态。若你拥有@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]{主目标}职业特性，你可以尝试[[/act trip]]{摔绊}你的主目标，而非打击（承受–2环境减值，一如远程摔绊特征通常的规定）。</p>"
     },
     "YX508hRpcGmHVS7V": {
       "name": "战术型冲击增幅器 Impact Enhancer (Tactical)",
@@ -4222,7 +4222,7 @@
     },
     "aGQDfOYG21rRaBlk": {
       "name": "伏打步枪 Voltaic Rifle",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种超充武器的早期型号过于危险，直到加装绝缘甲板后才适合持用。战场上的士兵发现，步枪的形状和增加的体积也让它适合格挡近战攻击。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种超载武器的早期型号过于危险，难以持用，直到加装绝缘护板才得以改善。战地士兵发现，这把步枪的外形与额外重量使它适于招架近战攻击。</p>"
     },
     "aNMPca2ThUaTMmNP": {
       "name": "废品漏斗 Junk Hopper",
@@ -4246,15 +4246,15 @@
     },
     "bETDhx1kN7S5qf2h": {
       "name": "反生命弩 Anti-Life Crossbow",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>此弩的弩矢可以充入虚能，在命中时使活物的细胞解体。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把弩的弩矢可充入虚能能量，命中时瓦解活物的细胞。</p>"
     },
     "bQzvRAg0aWMiSgfD": {
-      "name": "等离子长枪 Plasma Pike",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把高科技矛源于光谱族（spectra）技术，能够喷出等离子体，触及任何敌人。</p>\n<p><strong>启动—雷鸣长枪</strong> <span class=\"action-glyph\">1</span> 至 <span class=\"action-glyph\">2</span> （操作）</p>\n<p><strong>需求</strong> 你在此武器上受训</p>\n<p><strong>费用</strong> 10电池充能</p><hr /><p><strong>效果</strong> 你的等离子刺短暂地变长、膨胀并脉动，在此效果持续期间获得电弧特征，且触及提高至15尺。每为此能力花费一个动作，你就进行一次打击，但每次打击都必须以不同的目标为对象。</p>"
+      "name": "等离子长矛 Plasma Pike",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根高科技长矛源自光谱技术，能喷出一股等离子，触及任何敌人。</p>\n<p><strong>启动—雷爆长矛</strong> <span class=\"action-glyph\">1</span>至<span class=\"action-glyph\">2</span>（操作）</p>\n<p><strong>需求</strong> 你受训于该武器</p>\n<p><strong>开销</strong> 10电池充能</p><hr /><p><strong>效果</strong> 你的等离子矛尖短暂伸长、扩张并脉动，在效果持续期间获得电弧特征，且长触及增至15尺。你每为此能力花费1个动作，便进行一次打击，但每次打击必须针对不同目标。</p>"
     },
     "bUAvFWPGAnEgMmbe": {
       "name": "虚能弯刀 Void Cutlass",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>有些虚能弯刀以凝聚为缓慢振动状态的虚能制成；据传，另一些在吸收999个灵魂后会演化，不再需要实体刀刃或电池来容纳虚能。此武器对免疫虚能伤害的生物改为造成命能伤害，而非虚能伤害。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>虽然有些虚能弯刀是由凝聚成缓慢振动状态的虚能能量制成，但有传言称，有些弯刀在吸收了999个灵魂后会发生进化，不再需要实体刀刃或电池来容纳虚能能量。此武器对免疫虚能伤害的生物改为造成命能伤害。</p>"
     },
     "br2hX2bUc71j3Nr7": {
       "name": "先进型镖弹发射器 Flechette Launcher (Advanced)",
@@ -4265,24 +4265,24 @@
       "description": "<p>这台通常安装在肩部的弹出式发射器能够发射箭形弹。镖弹发射器可以容纳六发标准射弹弹药。重新装填十分费工，只能在每日准备期间进行。</p><hr /><p><strong>启动—弹幕</strong> <span class=\"action-glyph\">3</span> （操作）</p>\n<p><strong>需求</strong> 镖弹发射器中至少装有一发弹筒</p>\n<p><strong>效果</strong> 你发射任意数量的弹筒。每发弹筒自动命中120尺内的一个生物，造成 @Damage[(1d4+1)[piercing]] 伤害。若多枚镖弹命中同一目标，先合并伤害，再应用抗力、弱点等。</p>"
     },
     "cS9QKT3CEczwe6oX": {
-      "name": "清算者 Liquidator",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件无情的武器结构紧凑、能耗极高，旋转枪管将能使物体液化的腐蚀性能量风暴泼洒到战场上。它以能造成严重附带破坏而闻名，因而在不择手段的佣兵和@UUID[Compendium.pf2e.deities.Item.Iwgr8NVomfEuX4WR]（Devourer）邪教徒中格外受欢迎。</p>"
+      "name": "液化枪 Liquidator",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这柄残忍的武器紧凑却耗电，旋转枪管向战场喷出一阵腐蚀性的液化能量风暴。众所周知，它能造成大量附带损害，因而在无良雇佣兵与@UUID[Compendium.pf2e.deities.Item.Iwgr8NVomfEuX4WR]{吞噬者}信徒中颇具人气。</p>"
     },
     "cUks0bsnFkfxeojU": {
       "name": "法术芯片（8环法术） Spell Chip (8th-Rank Spell)",
       "description": "<p><strong>用法</strong> 已安装于计算机或通讯单元中；</p><hr /><p>这些芯片可以安装在通讯单元和其他计算机中，使设备能够施放法术。每台设备只能安装一枚法术芯片。从法术芯片施法时，你必须用一只手持握计算机或通讯单元，并用施法行动启动它，消耗该法术通常所需的动作数。该法术必须在你的法术列表中。由于施法者是你，因此使用你的法术攻击调整值和法术DC。该法术必须属于你的施法根源。如果法术需要施法载体（locus），从法术芯片施放时你仍然必须拥有该施法载体。法术芯片不能容纳戏法或仪式。此物品的特征随其中容纳的法术而变化。</p>\n<p>除了施法所消耗的充能，短时间内连续使用也可能毁坏法术芯片核心晶格中的精密组件。一天内尝试使用法术芯片超过一次，就必须将其超频。再次施放该法术，然后进行一次 @Check[flat|dc:10]。成功时，法术芯片破损。失败时，法术芯片被摧毁。如果任何人试图超频一枚在当天已经被超频过的法术芯片，该芯片都会自动被摧毁（即使已经修复），而且不会施放任何法术。</p>\n<p><strong>启动</strong> 施法</p>\n<p><strong>频率</strong> 每天一次，另可超频</p>\n<p><strong>效果</strong> 你以指定环阶施放该法术。</p>"
     },
     "cinn4BsQb2ztK63s": {
-      "name": "轰鸣射击 Boom Shot",
-      "description": "<p><strong>强化：</strong> 0</p><hr /><p>这把霰弹枪用压缩空气发出巨大轰鸣。轰鸣射击不使用电池，而是利用离心力；每当你交互为武器过充能时，它就恢复1充能（最多3充能）。</p>"
+      "name": "轰鸣霰弹枪 Boom Shot",
+      "description": "<p><strong>强化：</strong> 0</p><hr /><p>这把霰弹枪以压缩空气制造出一声巨响。轰鸣霰弹枪不使用电池，而是利用离心力：当你交互为武器过充能时，它恢复1点充能（至多3点）。</p>"
     },
     "crqZYSijrzjI0rm2": {
       "name": "商用型辐射模组 Radiation Module (Commercial)",
       "description": "<p>这个放射性核心使武器带有辐射。武器额外造成1d6点毒素伤害。重击时，目标必须进行一次 @Check[fortitude|dc:22] 豁免，对抗严重放射病。</p>"
     },
     "dW1QLhkAsjpBhZmL": {
-      "name": "回响刀 Reverb Knife",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>此刀以惊人的速度振动，提高穿透能力，还能扰乱受害者的听觉。</p>"
+      "name": "混响短刀 Reverb Knife",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把短刀以惊人的高速振动，因此具备更强的穿透力，并能扰乱受害者的听觉。</p>"
     },
     "ddGVBmRwF7tKSncX": {
       "name": "商用型远程锁控应用 Remote Lock App (Commercial)",
@@ -4335,8 +4335,8 @@
       "description": "<p>你的装甲科皮珊瑚外骨骼提供+3AC物品加值，具有+1敏捷上限、–2检定减值和+3力量阈值，并具有舒适和暴露特征。你对自己的外骨骼具有受训熟练度。你可以穿戴一件 @UUID[Compendium.sf2e-anachronism.equipment.Item.dnv1OFVU6BpyfAWi]，但你不能穿戴其他护甲。你不能在外骨骼上安装护甲强化模块或蚀刻护甲符文。</p>"
     },
     "h8Pv44yfRMIfTly8": {
-      "name": "恐惧冲锋枪 Phoboverge",
-      "description": "<p><strong>强化：</strong> 2</p><hr /><p>这把阴险的冲锋枪以微型奇点为核心，汲取它投射给他人的负面情绪。传言称，恐惧锋枪会为某个未知的异位面实体收集并精选格外精妙的痛苦。</p>"
+      "name": "惧源冲锋枪 Phoboverge",
+      "description": "<p><strong>强化：</strong> 2</p><hr /><p>这把阴森的冲锋枪中心有一颗微型奇点，会将投射向他人的负面情绪吸入其中。有传言称，惧源冲锋枪为某个未知的异界存在收集并炮制格外精致的痛苦。</p>"
     },
     "hA6PckW47NsPA4IM": {
       "name": "完美型恶臭手雷 Miasmatic Grenade (Paragon)",
@@ -4372,7 +4372,7 @@
     },
     "iANhSMVTStYEyUzi": {
       "name": "注射步枪 Injection Rifle",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把步枪受到追猎顽强猎物的大型猎物猎手的青睐，让他们能够从安全距离使用镇静剂乃至更致命的注射剂制服敌人。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>追猎顽固猎物的猛兽猎人青睐这支步枪，它让人能从安全距离使用麻醉剂或更致命的注射剂制服敌人。</p>"
     },
     "iQUNB0IdVkSH4hds": {
       "name": "拾荒蜗族甲壳 Gnarefuroid Carapace",
@@ -4383,12 +4383,12 @@
       "description": "<p>这种尖端符文网织物可以吸收并重定向生死的根本能量。</p>\n<p><strong>启动—吸收</strong> <span class=\"action-glyph\">r</span> （操作）</p>\n<p><strong>频率</strong> 每天一次</p>\n<p><strong>触发</strong> 你将受到命能或虚能效应的伤害，或被其治疗</p>\n<p><strong>效果</strong> 你获得对触发伤害的抗力，数值等于你等级的四倍，或将你恢复的生命值减少同样数值。</p><hr /><p><strong>启动—重定向</strong> <span class=\"action-glyph\">1</span> 至 <span class=\"action-glyph\">3</span> （操作）</p>\n<p><strong>需求</strong> 自你上个回合结束以来，你使用过吸收反应</p>\n<p><strong>效果</strong> 你反转并重定向吸收的能量。你施放2环 @UUID[Compendium.pf2e.spells-srd.Item.wdA52JJnsuQWeyqz]{伤害术} 或 @UUID[Compendium.pf2e.spells-srd.Item.rfZpqmj0AIIdkVIs]{治疗术} 法术，所用动作数与你为此次启动花费的动作数相同。如果你吸收了虚能效果，就施放治疗术；如果吸收了命能效应，就施放伤害术。</p>"
     },
     "ibOlE6puxx0Usnou": {
-      "name": "指节弹炮 Knuckle Sheller",
-      "description": "<p><strong>强化：</strong> 0</p><hr /><p>指节弹炮类似于在腕部伸出两根大型枪管的战斗手套。训练有素的佣兵常用它在近距离战斗中出其不意地攻击敌人。如果同一只手持用着远程武器，就不能使用此武器进行远程攻击。若你在此武器上未受训却开火，你会受到 @Damage[1[bludgeoning]] 伤害，且在你恢复至满生命值前，不能再次使用该手。</p>"
+      "name": "指虎炮 Knuckle Sheller",
+      "description": "<p><strong>强化：</strong> 0</p><hr /><p>指虎炮形似战斗手套，腕部伸出两根大枪管。训练有素的雇佣兵常用此武器在近身战中偷袭敌人。若你同一只手上正持用一把远程武器，便不能用此武器进行远程攻击。若你开火时未对此武器受训，你受到@Damage[1[bludgeoning]]伤害，且在恢复至满生命值前不能再次使用那只手。</p>"
     },
     "icfkAt37QyH9AVYZ": {
       "name": "分形钩 Fractal Hook",
-      "description": "<p><strong>强化：</strong> 2</p><hr /><p>这些武器弯曲的刃缘上排列着逐渐缩小的重复分形，几乎能锯穿任何东西。如果你对此武器具有受训熟练度，并打击一个正在承受持续伤害的生物，该生物只有在结束持续伤害的纯骰检定中掷出20，才能摆脱持续伤害（若其正受到特别合适的援助，则为15）。此效果持续至你的下个回合结束。</p>"
+      "description": "<p><strong>强化：</strong> 2</p><hr /><p>这些武器弯成沿刃缘不断缩小、层层重复的分形纹路，几乎能锯开任何东西。若你对此武器受训，并打击一个正承受持续伤害的生物，则该生物只有在其纯骰检定中掷出20（若它获得了特别合适的帮助，则掷出15），才能从持续伤害中恢复。此效果持续至你的下个回合结束。</p>"
     },
     "icgDHyiDNUspNcR7": {
       "name": "商用型胶子水晶 Gluon Crystal (Commercial)",
@@ -4415,8 +4415,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1d4[persistent,acid]]</p><hr /><p>此手雷爆炸时，其 @Template[burst|distance:10] 被一层腐蚀性强酸喷雾覆盖，造成酸蚀伤害，进行 @Check[reflex|against:class|basic] 豁免。</p>"
     },
     "k5oH53qTQraBgrza": {
-      "name": "疾爬杖 Skitterstaff",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些长杖末端呈三角钩形，配重设计便于将生物移位至安全位置。</p>\n<p><strong>启动—协助移位</strong> <span class=\"action-glyph\">1</span></p><hr /><p><strong>效果</strong> 你 [[/act reposition]] 触及内一名自愿盟友。如果你使用此动作时用第三只手操纵疾爬杖，便可以将武器勾住一名15尺内自愿盟友的武器，使该盟友移位。大失败时，目标不能移动你。此动作不计入多重攻击减值，你的多重攻击减值也不适用于这次移位尝试。</p>"
+      "name": "轻灵杖 Skitterstaff",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些长钩末端呈三角形，配重恰到好处，能把生物挪出危险之地。</p>\n<p><strong>启动—协助移位</strong> <span class=\"action-glyph\">1</span></p><hr /><p><strong>效果</strong> 你对触及范围内的一个自愿盟友进行一次[[/act reposition]]{移位}。若你在此动作中使用第三只手操作轻灵杖，你可以把武器钩绕在对方的武器上，将15尺内一个自愿盟友移位。大失败时目标不能移动你。此动作不计入你的多重攻击减值，且你的多重攻击减值不适用于这次移位尝试。</p>"
     },
     "kUsSEqZkd6FGDM8f": {
       "name": "运动传感器（红外） Motion Sensors (Infrared)",
@@ -4431,8 +4431,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作）</p><hr /><p>这种鲜粉色血清深受军队和佣兵公司的新兵青睐。使用血清后的一小时内，你在意志豁免中获得+2物品加值，对抗恐惧效应的意志豁免则获得+3物品加值。</p>"
     },
     "ltTSxl5YcbKphDeY": {
-      "name": "退化袖珍手枪 Degeneration Derringer",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把近距离手枪发射会爆裂为腐蚀气体的小罐，常用来摧毁危险物品。</p>"
+      "name": "衰变袖珍手枪 Degeneration Derringer",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把近距离手枪发射小型罐体，罐体爆开成腐蚀性气体，常用来摧毁危险物品。</p>"
     },
     "n4qzzK93cbWscfwf": {
       "name": "战术型凝血剂 Coagulant (Tactical)",
@@ -4468,7 +4468,7 @@
     },
     "niPHIp5Mt0lbXcYd": {
       "name": "磁导战斗手套 Magnet-Directed Battleglove",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只战斗手套的背面有一个圆形电磁铁。你可以将一件轻负载的单手近战武器@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]到战斗手套中，如同装设一件强化模块。</p>\n<p><strong>启动—发射武器</strong> <span class=\"action-glyph\">1</span> （攻击）</p>\n<p><strong>需求</strong> 你在战斗手套中安装了一件已受训的武器</p>\n<p><strong>费用</strong> 5充能</p><hr /><p><strong>效果</strong> 对目标进行一次远程打击，视为该武器具有投掷（20尺）武器特征。此武器不再处于已安装状态。打击结束后，武器飞回戴着战斗手套的手中；若它返回时该手已被占用，武器便掉在你所在空间的地上。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这只战斗手套的背面装有一块圆形电磁铁。你可以把一把负载为L的单手近战武器@UUID[Compendium.sf2e-anachronism.actions.Item.d4vJxq49lUb7fGXq]{内嵌}进这只战斗手套，视同该武器是作为强化模块装上的。</p>\n<p><strong>启动—发射武器</strong> <span class=\"action-glyph\">1</span>（攻击）</p>\n<p><strong>需求</strong> 你已将一把自己受训的武器内嵌在战斗手套中</p>\n<p><strong>开销</strong> 5充能</p><hr /><p><strong>效果</strong> 视同该武器具有投掷（20尺）武器特征，对一个目标尝试一次远程打击。该武器不再处于内嵌状态。打击完成后，武器飞回戴着这只手套的手。若武器返回时那只手已满，它便掉落至你所在空间的地面。</p>"
     },
     "noNRKd9LA7z9hQqp": {
       "name": "几丁质甲片 Chitinous Plates",
@@ -4550,8 +4550,8 @@
       "description": "<p>这套先进型驾驶仪表直接集成到你的护甲中，包括一组可直接连接所驾驶载具的脊柱接口。你在驾驶检定中获得+1物品加值，并且可以 @UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]{接管} ，作为每回合一次的自由动作，除非它通常是一个多动作活动。</p>"
     },
     "qEF2PGXzFXng44A0": {
-      "name": "注射器穿刺刃 Syringe Skewer",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这是一支末端装有注射针的长矛，常用于农事或狩猎，以便注入麻醉毒素。</p>"
+      "name": "注射矛 Syringe Skewer",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>矛尖装有注射器的长矛，常用于农作或狩猎，以便注入麻醉毒素。</p>"
     },
     "qUfn0ujbLHB5jb9a": {
       "name": "终极型腐蚀手雷 Corrosive Grenade (Ultimate)",
@@ -4562,8 +4562,8 @@
       "description": "<p>这种魔法网织物将残余魔力提炼为弹药。</p><hr /><p><strong>启动—传导弹药</strong> <span class=\"action-glyph\">f</span> （操作）</p>\n<p><strong>触发</strong> 你本回合上一个非戏法法术具有强酸、寒冷、电击、火焰、毒素或音波特征</p>\n<p><strong>效果</strong> 所安装武器的电池恢复4充能。若这会超出其弹匣的充能上限，该武器改为额外造成 @Damage[4[untyped]] 伤害，类型与触发伤害相同，持续至你下个回合结束。</p>"
     },
     "qgi07zaTU3NP7eD9": {
-      "name": "灵能手枪 Psyche Pistol",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>此手枪使用迅速溶解的神经毒性化合物，折磨目标的神经系统，使其失去行动能力。</p>"
+      "name": "心智手枪 Psyche Pistol",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把小手枪使用迅速溶解的神经毒素化合物，摧残目标的神经系统使其失能。</p>"
     },
     "qgtW8C2cWwUviNdm": {
       "name": "战术型音响系统 Sound System (Tactical)",
@@ -4571,7 +4571,7 @@
     },
     "qgylDRRkdUIsaLl8": {
       "name": "注射霰弹枪 Injection Shotgun",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些武器用来向多个敌人同时发射毒镖。如果你对此武器具有受训熟练度，且拥有@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]职业特性，它就会获得远程注射特征，但只会向你的主目标注射物质。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这些武器用于同时向多名敌人发射毒镖。若你对此武器受训并拥有@UUID[Compendium.sf2e-anachronism.class-features.Item.oFwbBK5c2yk1FD0c]{主目标}职业特性，它获得远程注射特征，但只会向你的主目标注入物质。</p>"
     },
     "qjMYejjqd2HWq83a": {
       "name": "商用型机器主宰法术服务器 Spell Server of the Robot Master (Commercial)",
@@ -4595,7 +4595,7 @@
     },
     "sCicm4McRdENaCs3": {
       "name": "抓钩镐 Grapnel Pick",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件多用途徒步与攀爬工具也能充当模块化武器。它内置一根可收缩的碳纤维缆线，可以支撑至多14负载。如果你对此武器具有受训熟练度，且它具有擒拿特征，你就可以用它来 [[/act grapple]] 一名至多20尺远的中型或更小生物。只要目标仍在20尺内，且你仍持握抓钩镐，你就能继续擒拿以维持对目标的抓持。该 @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒} 生物进行@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]时获得+2环境加值，且你使用抓钩镐尝试的擒拿检定承受–2减值，除非你与目标相邻。</p>"
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这件多用途的徒步攀登工具兼作一把模块化武器。它有一根可伸缩的碳纤维缆绳，最多可承受14负载。若你对此武器受训，且它具有[[/act grapple]]{擒拿}特征，你可以用它擒拿一个至多20尺内的中型或更小生物。只要目标仍在20尺内、且你仍持握着抓钩镐，你就可以继续擒拿以保持控制。@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}生物在@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}检定上获得+2环境加值，而且除非你与目标相邻，以抓钩镐尝试的擒拿检定承受–2减值。</p>"
     },
     "sEbnELlwNxgCWil5": {
       "name": "基因备份 Genetic Backup",
@@ -4686,8 +4686,8 @@
       "description": "<p>生物识别锁用独特的身体特征作为通行钥匙。如果尝试绕过锁的生物有作为钥匙的特征样本或仿制品，需要进行的贼活检定次数可以减少；剩下的贼活检定代表正确使用这些伪造样本所需的技巧。</p>\n<p>绕过它需要五次成功的 @Check[computers|dc:30] 或 @Check[thievery|dc:35] 检定；面部扫描仿制品使所需的贼活检定次数减少3。</p>"
     },
     "vCHD2KZLWWiT8orW": {
-      "name": "升华器（Subliminator）",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种基于升华原理的远程武器，以气体在飞行途中形成大型冰刺。如果你在此武器上受训，它造成可变类型的伤害，并获得模块化（寒冷，附带区域［10尺爆发］、延迟和笨重；或穿刺）特征，@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]消耗8充能。</p>"
+      "name": "升华枪 Subliminator",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这把基于升华原理的远程武器利用气体，在飞行途中造出巨大的冰刺。若你对此武器受训，它造成模块化伤害，并获得模块化（C、区域（10尺爆发）、延迟与粗笨，或P）特征，且进行@UUID[Compendium.sf2e-anachronism.actions.Item.oc0ZKnk5zD0GXqZi]{区域射击}时消耗8充能。</p>"
     },
     "vHiHC1NM7sXyw0Yl": {
       "name": "商用型抗毒剂 Antitoxin (Commercial)",
@@ -4706,8 +4706,8 @@
       "description": "<p><strong>启动</strong> <span class=\"action-glyph\">1</span> （操作）</p><hr /><p>抗生素的配方有助于身体抵抗疾病。你在对抗疾病的强韧豁免中获得+3物品加值，持续24小时；此加值也适用于每天对抗疾病进展的豁免。</p>"
     },
     "vdflezUaoJL2CvXX": {
-      "name": "磁锁脊柱 Maglock Spine",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根短棍以鳍状甲片变为巨镐，借助拆解特征花费一个动作便能重新组装自身。</p>\n<p><strong>启动—引力子牵引</strong> <span class=\"action-glyph\">1</span> （攻击、电击）</p>\n<p><strong>需求</strong> 你在磁锁脊柱上受训</p>\n<p><strong>费用</strong> 5以上充能（每个武器骰最多5）</p><hr /><p><strong>效果</strong> 对一个生物的反射DC进行一次近战打击，范围为本次启动每消耗5充能可达5尺。成功时，每消耗5充能启动此能力，便将目标向你拉近5尺。大成功时，目标还会 @UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF] ，持续1轮。此次攻击不造成伤害。</p>"
+      "name": "磁锁脊刺 Maglock Spine",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这根长杆借助鳍状片板变为大镐，凭可拆装特征用1个动作重新组装自身。</p>\n<p><strong>启动—引力拖拽</strong> <span class=\"action-glyph\">1</span>（攻击，电击）</p>\n<p><strong>需求</strong> 你受训于磁锁脊刺</p>\n<p><strong>开销</strong> 5+充能（每颗武器伤害骰至多5点）</p><hr /><p><strong>效果</strong> 对5尺内的一个生物尝试一次近战打击，以对抗其反射DC（每为此能力耗费5充能，此距离上限增加5尺）。成功时，该生物每为此能力耗费的5充能便被向你拉近5尺。大成功时，它还会被@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]{压制}1轮。此攻击不造成伤害。</p>"
     },
     "w2wFfR9v0QJXzn15": {
       "name": "漂流脉冲弹药 Drift Pulse Ammunition",
@@ -4726,8 +4726,8 @@
       "description": "<p>螺旋桨、水下喷射器和其他水动力推进系统，增强你的水下机动性。</p>\n<p>你在水下进行造成钝击或挥砍伤害的打击时，不承受通常的减值。</p>\n<p><strong>启动—推进</strong> <span class=\"action-glyph\">1</span></p><hr /><p><strong>效果</strong> 你启动推进系统，获得40尺游泳速度。此效果持续1分钟，或直到你将其解消。</p>"
     },
     "x5Y3a4ZScVHpsIyO": {
-      "name": "气动重锤 Pneumatic Basher",
-      "description": "<p><strong>强化：</strong> 1</p><hr /><p>这种气动圆筒撞上血肉或表面时，自动活塞与侧面排气口会释放压缩空气。</p>\n<p><strong>启动—气动冲撞</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>触发</strong> 你用此武器成功打击一个生物</p>\n<p><strong>费用</strong> 10电池充能</p><hr /><p><strong>效果</strong> 气动重锤释放压缩空气，让你能够@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]目标，采用与触发打击相同的多重攻击减值（若有）。</p>"
+      "name": "气动重击器 Pneumatic Basher",
+      "description": "<p><strong>强化：</strong> 1</p><hr /><p>当这根气动圆柱撞上血肉或表面时，自动活塞与侧排气管会喷出压缩空气。</p>\n<p><strong>启动—气动推撞</strong> <span class=\"action-glyph\">f</span></p>\n<p><strong>触发</strong> 你以该武器成功打击一个生物</p>\n<p><strong>开销</strong> 10电池充能</p><hr /><p><strong>效果</strong> 气动重击器喷出压缩空气，使你能够@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{推撞}目标，并使用与触发打击相同的多重攻击减值（若有）。</p>"
     },
     "xKo4T2RLhB8do3p5": {
       "name": "先进型肾上腺素自动注射器 Adrenal Autoinjectors (Advanced)",

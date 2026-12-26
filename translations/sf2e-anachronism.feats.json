@@ -12618,7 +12618,7 @@
     },
     "5BJ93lzzrlzE9bMX": {
       "name": "共情导体 Empathic Conduit",
-      "description": "<p>你能从远处感知他人的基本情绪状态。当你@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{虚招}时，若使用@UUID[Compendium.sf2e-anachronism.feats.Item.LyIiPEmiTCejLvQa]，范围可以达到60尺，而非仅限近战触及范围。如果成功，对手面对你的近战及远程攻击时均处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>",
+      "description": "<p>你能从远处感知他人的基本情绪状态。使用@UUID[Compendium.sf2e-anachronism.feats.Item.LyIiPEmiTCejLvQa]{绝对共情}@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{虚招}时，你可以对最远60尺内的目标使用，而不再限于近战触及范围。若成功，对手对你的近战与远程攻击均@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14282,12 +14282,12 @@
     },
     "dPszYiqwUW3UyYrZ": {
       "name": "伊扎尔兰领袖的巧思 Izalraan Leader's Ingenuity",
-      "description": "<p>你受托守护所属社会的先进科技秘密。你可以用1小时活动改装一件具有科技特征的物品。改装后，生物必须使用@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{搜索}动作，对抗你的手艺DC尝试一次@Check[crafting|against:crafting|rollerRole:target|options:action:seek]或@Check[perception|against:crafting|rollerRole:target|options:action:seek]检定，才能认出物品具有科技特征。否则，即使看到它被使用，也会认为它具有非电子特征。伪装后物品必须看似同一大类，例如将@UUID[Compendium.sf2e-anachronism.equipment.Item.7BZM2I0fasujPIEa]伪装成巨剑，或将@UUID[Compendium.sf2e-anachronism.equipment.Item.ckRc9E6AmJRalfV4]{皮下注射剂}伪装成草药疗方。有些物品过于高科技，无法伪装为非电子物品，可以改为伪装成魔法物品；但这样做会允许其他生物使用@Check[arcana|against:crafting|rollerRole:target|options:action:seek]、@Check[nature|against:crafting|rollerRole:target|options:action:seek]、@Check[occultism|against:crafting|rollerRole:target|options:action:seek]或@Check[religion|against:crafting|rollerRole:target|options:action:seek]，尝试判断物品的真实本质。</p>",
+      "description": "<p>你受托保守社会先进科技的秘密。你可以进行1小时的活动，改造一件具有科技特征的物品。改造完成后，其他生物必须使用@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{搜索}动作，以你的手艺DC为DC进行@Check[crafting|against:crafting|rollerRole:target|options:action:seek]{手艺}或@Check[perception|against:crafting|rollerRole:target|options:action:seek]{察觉}检定，才能认出该物品具有科技特征。否则，即使看到它被使用，也会以为它是具有非电子特征的物品。伪装后的物品必须看起来仍属于同一大类，例如将@UUID[Compendium.sf2e-anachronism.equipment.Item.7BZM2I0fasujPIEa]{链锯剑}伪装成巨剑，或将@UUID[Compendium.sf2e-anachronism.equipment.Item.ckRc9E6AmJRalfV4]{皮下注射剂}伪装成草药制剂。有些物品可能科技程度太高，无法伪装成非电子物品，可以改为伪装成魔法物品；但如此做会让其他生物能够使用@Check[arcana|against:crafting|rollerRole:target|options:action:seek]{奥法}、@Check[nature|against:crafting|rollerRole:target|options:action:seek]{自然}、@Check[occultism|against:crafting|rollerRole:target|options:action:seek]{神秘}或@Check[religion|against:crafting|rollerRole:target|options:action:seek]{宗教}，尝试辨识其真实性质。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Izalraan Izalguun heritage",
-          "text": "伊扎古恩的伊扎尔兰传承"
+          "text": "伊扎尔兰伊扎古恩传承"
         }
       ]
     },
@@ -14504,12 +14504,12 @@
     },
     "iDokrsmjTue1ucCf": {
       "name": "远方残影 Distant Blur",
-      "description": "<p>你全力疾行时，身形化为一道模糊残影。当你处于@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}，且该状态来自@UUID[Compendium.sf2e-anachronism.feats.Item.ydQ7gfZubVug7xLK]时，每当你行走，你都会获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}，持续至你的下一回合开始。与其他具有明显视觉表现的隐蔽效果一样，你无法用此隐蔽来@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{躲藏}或@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{潜行}。</p>",
+      "description": "<p>全力加速时，你化为一道模糊的残影。在因@UUID[Compendium.sf2e-anachronism.feats.Item.ydQ7gfZubVug7xLK]{极速渴望}而处于@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态时，每当你行走，便获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}，持续至你下一回合开始。如同通常具有明显视觉表现的隐蔽效果一样，你不能借此@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{躲藏}或@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{潜行}。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Need for Speed",
-          "text": "渴求速度"
+          "text": "极速渴望"
         }
       ]
     },
@@ -14906,12 +14906,12 @@
     },
     "qTVOJcpxkrjHEMqC": {
       "name": "跃动专精 Leaping Expertise",
-      "description": "<p>在空中飞跃时控制身体，对你已如本能。你可以花费额外动作，在水平方向上@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}更远的距离。如此做时，每花费一个额外动作，你的跳跃距离上限就提高5尺。此外，你可以朝与刚才行走不同的方向[[/act long-jump]]。</p><hr /><p><strong>特殊</strong> 当你@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}，使用@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]{喷射背包}或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]且双脚着地时，你可以向上弹起，在该移动动作期间使飞行速度提高10尺。</p>",
+      "description": "<p>在空中控制身体已经成为你的本能。你可以花费额外动作，使@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}的水平距离更远。每额外花费1个动作，跳跃距离上限增加5英尺。此外，你[[/act long-jump]]{跳远}的方向可以不同于之前行走的方向。</p><hr /><p><strong>特殊</strong>当你双脚着地，并使用@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]{喷射背包}或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]{弹跳喷射器}@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}时，可以向上弹起，使此次移动动作期间的飞行速度增加10英尺。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "expert in Athletics",
-          "text": "运动技能专家"
+          "text": "运动专家。"
         }
       ]
     },

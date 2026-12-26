@@ -16,7 +16,7 @@
 启动修复模式	Activate Repair Mode
 适应性视觉受体	Adaptive Visual Receptors
 额外肢体	Additional Limbs
-黏合剂发射器	Adhesive Dispenser
+黏合剂喷射器	Adhesive Dispenser
 黏附擒握	Adhesive Grip
 急救	Administer First Aid
 可爱面容	Adorable Face
@@ -81,10 +81,10 @@
 生物识别锁（声纹识别）	Biometric Lock (Voice Recognition)
 生物识别窃取器	Biometric Thief
 生物科技系统升级	Biotech Os Upgrade
-生机均衡器	Biotic Equalizer
+生物均衡炮	Biotic Equalizer
 比兰·斯穆克斯	Biran Smux
 奇异钥匙圈	Bizarre Keyring
-爆破刀	Blast Knife
+爆裂短刀	Blast Knife
 刺目表情	Blinding Emoji
 耀眼闪光	Blinding Light
 血中诞生	Blood Born
@@ -99,7 +99,7 @@ EBS之花	Bloom EBS
 表情轰炸	Bombarding Emojis
 联结协同虚招	Bonded Tandem Feint
 轰鸣涟漪	Boom Ripple
-轰鸣射击	Boom Shot
+轰鸣霰弹枪	Boom Shot
 过充能后冲	Booster Rip
 无限重启	Boot Loop
 弹跳滚珠	Bouncy Ball
@@ -175,7 +175,7 @@ EBS之花	Bloom EBS
 猩红爪	Crimson Claw
 精准护理	Critical Care
 哭哭表情	Crymoji
-低温卡宾枪	Cryo-Carbine
+冻寒卡宾枪	Cryo-Carbine
 冷冻枪	Cryolizer
 孵生萨瑟蝶人	Crèche-Raised Sarcesian
 邪教逃亡者	Cult Escapee
@@ -199,7 +199,7 @@ EBS之花	Bloom EBS
 不屈胜者	Defiant Victor
 偏折力场	Deflect Force
 抗拒过往	Defy the Past
-退化袖珍手枪	Degeneration Derringer
+衰变袖珍手枪	Degeneration Derringer
 延时破坏	Delayed Disable
 滋养弱者的愉悦苦痛	Delightful Agony in Nourishing the Meek
 拆除	Demolish
@@ -250,7 +250,7 @@ EBS之花	Bloom EBS
 教育者活体全息	Educator Living Hologram
 效果：人肉炮弹	Effect: Cannonball
 星辉埃格维里克	Egveric Brilliance of Stars
-电击链枷	Electroflail
+电击连枷	Electroflail
 电磁操纵	Electromagnetic Manipulation
 电磁脉冲	Electromagnetic Pulse
 元素眷顾	Elemental Favor
@@ -316,8 +316,8 @@ EVA模块	EVA Module
 分形钩	Fractal Hook
 轻巧分形	Fractal-Lite
 惊惧	Frightened
-霜喉	Frostmaw
-灼技步枪	Frytech Rifle
+霜噬	Frostmaw
+电灼步枪	Frytech Rifle
 全光谱传感器套件	Full-Spectrum Sensor Suite
 银河旅人	Galactic Traveler
 侠义轻灵兽	Gallant Skittermander
@@ -405,7 +405,7 @@ GG-OS框架	GG-OS Frame
 协作本能	Instinctive Collaborator
 心灵感应本能	Instinctive Telepath
 内部运动殖装系统（IMAS）	Internal Mobility Augmentation System (IMAS)
-电离熔渣抛射器	Ionized Slag Lobber
+电离熔渣抛射炮	Ionized Slag Lobber
 铁王座号	Ironthrone
 伊瑟夫	Iseph
 它有口袋！	It Has Pockets!
@@ -442,12 +442,12 @@ GG-OS框架	GG-OS Frame
 基维特	Kivett
 孕者	klsha
 了解观众	Know Your Audience
-指节弹炮	Knuckle Sheller
+指虎炮	Knuckle Sheller
 库里亚库	Kuriaku
 克瓦什	kvash
 迷宫心智	Labyrinthine Mind
 激光网	Laser Grid
-激光圆盘	Laserdisc
+激光碟	Laserdisc
 死咬	Latch On
 起身腾跃	Launching Jump
 任凭好运	Let it Ride
@@ -461,7 +461,7 @@ LFAN改装师	LFAN Modder
 光束跃进	Light Hop
 光移	Light Shift
 链接视野	Linked Sight
-清算者	Liquidator
+液化枪	Liquidator
 莉萨拉屏障	Lissalan Barrier
 倾听	Listen
 活体导弹	Living Missile
@@ -475,7 +475,7 @@ LFAN改装师	LFAN Modder
 魔法解放	Magic Unleashed
 魔法混音带	Magical Mixtape
 魔法科技武器调校	Magitech Weapon Adjustment
-磁锁脊柱	Maglock Spine
+磁锁脊刺	Maglock Spine
 磁导战斗手套	Magnet-Directed Battleglove
 磁力刃	Magnetic Edge
 班特里德人的磁性滚珠传承	Magnetic Orb Bantrid heritage
@@ -486,7 +486,7 @@ LFAN改装师	LFAN Modder
 马拉塔健将	Maratan Athlete
 马拉松主播	Marathon Streamer
 蒙面者	Masked
-质量分配锤	Mass-Distributed Hammer
+分布式重锤	Mass-Distributed Hammer
 狩猎大师	Master Hunter
 机械韧性	Mechanical Resilience
 医疗阻断器	Mediblocker
@@ -507,7 +507,7 @@ LFAN改装师	LFAN Modder
 水分采集器	Moisture Harvester
 熔融刃	Molten Edge
 熔融护臂	Molten Vambrace
-单分子鞭	Monowhip
+单丝鞭	Monowhip
 月滴温泉	Moondrop Springs
 母语	Mother Tongue
 运动传感器（断层成像）	Motion Sensors (Tomographic)
@@ -570,7 +570,7 @@ LFAN改装师	LFAN Modder
 相位连斩	Phasic Flurry
 信息素联结	Pheromone Connection
 哲学天谴	Philosophical Damnation
-恐惧冲锋枪	Phoboverge
+惧源冲锋枪	Phoboverge
 光簇体	Phosimplexe
 光量子	Photon
 光量子水晶	Photon Crystal
@@ -581,10 +581,10 @@ LFAN改装师	LFAN Modder
 驾驶仪器	Piloting Instruments
 行进维修	Pit Stop
 位面碎片主宰	Planashar Dominion
-等离子长枪	Plasma Pike
+等离子长矛	Plasma Pike
 胆汁充盈	Plentiful Bile
 联网	Plugged In
-气动重锤	Pneumatic Basher
+气动重击器	Pneumatic Basher
 正电子头盔	Positronic Helmet
 实用神学家	Practical Theologian
 老练领袖	Practiced Leader
@@ -604,7 +604,7 @@ LFAN改装师	LFAN Modder
 实弹弹药	Projectile Ammo
 潜力新药	Promising Pharmaceutical
 防护网格	Protection Grid
-灵能手枪	Psyche Pistol
+心智手枪	Psyche Pistol
 心能混响	Psychic Reverb
 灵能屏蔽	Psychic Shielding
 膨胀	Puff Up
@@ -649,7 +649,7 @@ LFAN改装师	LFAN Modder
 躁动不安	Restless
 疗愈闲谈	Restorative Chatter
 复古科技	Retrotech
-回响刀	Reverb Knife
+混响短刀	Reverb Knife
 复生协议	Revival Protocol
 重接血肉	Rewire Flesh
 雷拉格	Reylag
@@ -715,7 +715,7 @@ LFAN改装师	LFAN Modder
 攀车滑行	Skitching
 轻灵偶像变身	Skitter Idol Transformation
 轻灵狂欢球	skitterspree
-疾爬杖	Skitterstaff
+轻灵杖	Skitterstaff
 斯克里奇里	Skreechree
 天火伏特发射器	Skyfire Volt Caster
 滑溜黏液	Slick Mucus
@@ -739,7 +739,7 @@ LFAN改装师	LFAN Modder
 法术重构矩阵	Spell Refactoring Matrix
 机器主宰法术服务器	Spell Server of the Robot Master
 主播法术服务器	Spell Server of the Streamer
-刻法刃	Spellcarver
+刻法长枪	Spellcarver
 喷吐酸胆汁	Spew Acidic Bile
 球动飞行器	Spheridyne
 球派	Spherites
@@ -762,7 +762,7 @@ LFAN改装师	LFAN Modder
 游泳健将	Strong Swimmer
 顽强耐力	Stubborn Endurance
 特技驾驶	Stunt
-升华器	Subliminator
+升华枪	Subliminator
 变电站养护者	Substation Custodian
 隐约体色	Subtle Coloration
 隐蔽改造人	Subtle Cyborg
@@ -771,7 +771,7 @@ LFAN改装师	LFAN Modder
 召唤漂流域先知	Summon Drift Prophet
 召唤巨型机器人	Summon Giant Robot
 超级灵魂！	Super Soul!
-超充动力扇	Supercharged Dynafan
+超充能动能扇	Supercharged Dynafan
 超级英雄式落地	Superhero Landing
 压制矩阵	Suppression Matrix
 精准追踪	Sure Tracking
@@ -785,7 +785,7 @@ LFAN改装师	LFAN Modder
 壮臂飞螅	Swoltrid
 共感联结	Sympathetic Bond
 同步行动	Synchronized Action
-注射器穿刺刃	Syringe Skewer
+注射矛	Syringe Skewer
 系统过载	System Overload
 战术生物扫描仪	Tactical Bioscanner
 泰德	Tade
@@ -877,7 +877,7 @@ LFAN改装师	LFAN Modder
 沃尔扎·奔月	Vorza Moonshot
 线圈电墙	Wall of Coiling Lightning
 废品墙	Wall of Junk
-黄蜂切割者	Waspslicer
+黄蜂切割枪	Waspslicer
 警戒钟表	Watchful Timepiece
 微群载具	Wealcol
 广谱火力排斥装置	Wide-Spectrum Artillery Repulsion Device
