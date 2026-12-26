@@ -506,7 +506,7 @@
     },
     "xqAkHXzSTBSXvUmK": {
       "name": "机体天敌 Robot Adversary",
-      "description": "<p>你从寻星者协会在永恒城发现的数据库中认出了令人胆寒的\"辉耀狼蛛（illumantula）\"，并深知它以及创造它的先驱者文明对协约世界构成的威胁。尽管你自知无法独自击败如此可怕的造物（也但愿永远不必尝试！），但你已受训专精对抗机器人及其他已知由先驱者创造的科技生物。</p>\n<p>选择两项属性提升。一项必须是<strong>力量</strong>或<strong>敏捷</strong>，另一项为自选属性提升。</p>\n<p>你选择计算机或手艺技能之一，以及机器人学识（Robot Lore）技能受训。如果你选择计算机，则获得@UUID[Compendium.sf2e-anachronism.feats.Item.ifQiKhl0Gt2CM7i9]（Phreaker）技能专长。如果你选择手艺，则获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]（Quick Repair）技能专长。</p>"
+      "description": "<p>你从寻星者协会在永恒城发现的数据库中认出了令人胆寒的\"辉耀狼蛛（illumantula）\"，并深知它以及创造它的先驱者文明对协约世界构成的威胁。尽管你自知无法独自击败如此可怕的造物（也但愿永远不必尝试！），但你已受训专精对抗机体及其他著名的先驱者的科技生物。</p>\n<p>选择两项属性提升。一项必须是<strong>力量</strong>或<strong>敏捷</strong>，另一项为自选属性提升。</p>\n<p>你选择计算机或手艺技能之一，以及机器人学识（Robot Lore）技能受训。如果你选择计算机，则获得@UUID[Compendium.sf2e-anachronism.feats.Item.ifQiKhl0Gt2CM7i9]（Phreaker）技能专长。如果你选择手艺，则获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]（Quick Repair）技能专长。</p>"
     },
     "xrnataVvswQRI0Uw": {
       "name": "闪晶石救星 Shimmerstone Savior",

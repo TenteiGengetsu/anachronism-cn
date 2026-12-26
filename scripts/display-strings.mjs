@@ -750,7 +750,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Effect: Controlled Rage",
-    "效果：受控狂暴 Effect: Controlled Rage"
+    "效果：节制狂暴 Effect: Controlled Rage"
   ],
   [
     "Effect: Manifest Energy Wings",
@@ -1102,11 +1102,11 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Bantrid",
-    "班特里德人 Bantrid"
+    "球行族 Bantrid"
   ],
   [
     "Izalguun",
-    "伊扎尔贡人 Izalguun"
+    "伊扎古恩 Izalguun"
   ],
   [
     "Madrosarai",
@@ -1150,7 +1150,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Moyishuu",
-    "莫伊舒人 Moyishuu"
+    "莫伊舒族 Moyishuu"
   ],
   [
     "Formian",
@@ -1166,7 +1166,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Maraquoi",
-    "马拉魁族 Maraquoi"
+    "马拉猴人 Maraquoi"
   ],
   [
     "Kasatha",
@@ -1226,7 +1226,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Worlanisi",
-    "沃拉尼西人 Worlanisi"
+    "沃兰人 Worlanisi"
   ],
   [
     "Ord",
@@ -1242,7 +1242,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Osharu",
-    "奥沙鲁人 Osharu"
+    "奥沙鲁族 Osharu"
   ],
   [
     "Elebrian",
@@ -1322,7 +1322,7 @@ export const DISPLAY_STRINGS = Object.freeze(Object.fromEntries([
   ],
   [
     "Raxilite",
-    "拉西利特族 Raxilite"
+    "拉希尔人 Raxilite"
   ],
   [
     "Elf",

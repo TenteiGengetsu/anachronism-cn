@@ -49,7 +49,7 @@
     "Halfling": "半身人",
     "Leshy": "莱西",
     "Madrosarai": "马德罗萨莱人",
-    "Maraquoi": "马拉魁族",
+    "Maraquoi": "马拉猴人",
     "Novian": "新星族",
     "Orocoran": "奥罗科兰人",
     "Pahtra": "趴爪族",
@@ -432,8 +432,8 @@
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p><strong>效果</strong>你敞开心灵，接纳幽影界的幽暗秘密。针对任意主题@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}，以[[/act recall-knowledge skill=occultism]]{神秘}代替通常所用的技能。若检定成功，则改为大成功；若检定失败，则改为大失败。</p>"
     },
     "4yr6PSebbNdw9ofY": {
-      "name": "强撑精神 Game Face",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你获得毁灭、濒死或受伤以外的一种状态</p><hr /><p><strong>效果</strong>你摆脱困扰自身的不利影响。触发的状态结束。</p>"
+      "name": "临战面孔 Game Face",
+      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你获得一个并非毁灭、濒死或受伤的状态</p><hr /><p><strong>效果</strong>你摆脱纠缠自身的不良影响。触发此能力的状态结束。</p>"
     },
     "5q9ueI3PtkhSJBRz": {
       "name": "全速前进！ Punch It!",
@@ -461,7 +461,7 @@
     },
     "A2T7BjMzvTg8KMMd": {
       "name": "撤销，撤销！ Undo, Undo!",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你用于@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]的计算机检定失败或大失败</p><hr /><p><strong>效果</strong>你在最后一刻意识到自己犯下的错误，并在不良后果发生前迅速将其撤销。重掷触发的检定，你必须采用第二次结果。</p>"
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你进行@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]的计算机检定失败或大失败</p><hr /><p><strong>效果</strong>你在最后一刻意识到错误，赶在出事前迅速撤销操作。重骰触发检定。你必须使用第二次结果。</p>"
     },
     "CPO4LgkZPHIHQEB4": {
       "name": "预言者祷言 Doomsayer's Litany",
@@ -469,7 +469,7 @@
     },
     "DQSW4YEotxrLJIEl": {
       "name": "黏液喷涌 Mucous Spurt",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>一个生物以颚部打击或其他啮咬攻击命中你</p><hr /><p><strong>效果</strong>你将积蓄的黏液喷入攻击者的喉咙，迫使其进行@Check[fortitude|against:class-spell|options:inflicts:sickened]豁免，对抗你的职业DC或法术DC（取较高者）。失败时，目标陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 1}（大失败时为@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心 2}）。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次。</p>\n<p><strong>触发</strong>一个生物以颚打击或其他啃咬攻击命中你。</p><hr /><p><strong>效果</strong>你将积聚的黏液喷进攻击者的喉咙，迫使其对你的职业DC与法术DC中较高者进行@Check[fortitude|against:class-spell|options:inflicts:sickened]豁免。失败时，目标@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}（大失败时@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}）。</p>"
     },
     "HnuFb8wzkKD0dRPN": {
       "name": "搜索信息圈 Search Infosphere",
@@ -500,16 +500,16 @@
       "description": "<p>你从一个邻接且自愿的盟友体内吸出部分毒素。该盟友可以尝试@Check[flat|dc:10]，以结束其正在受到的持续毒素伤害。大失败时，你受到等量的持续毒素伤害。</p>"
     },
     "L2k363LraGLUZIgM": {
-      "name": "改变姿势 Change Posture",
-      "description": "<p>你从双足姿势变为四足姿势，或从四足姿势变为双足姿势，并选择一组当前使用的手。不同姿势赋予你不同的身体特性。</p><ul><li><strong>双足：</strong>你的陆地速度为20尺。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.jrFqZfBOKUmT5P3v]族裔专长，即使你不满足先决条件。</li><li><p><strong>四足：</strong>你的陆地速度为30尺。你中间的一对肢体无法持握任何东西，也不能被指定为当前使用的手。</p></li></ul>"
+      "name": "改变姿态 Change Posture",
+      "description": "<p>你从双足姿态变为四足姿态，或从四足姿态变为双足姿态。选择一对当前使用的双手。不同的姿态赋予你不同的身体特性。</p><ul><li><strong>双足：</strong>你的陆地速度为20尺。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.jrFqZfBOKUmT5P3v]族裔专长，即使不满足其先决条件。</li><li><p><strong>四足：</strong>你的陆地速度为30尺。你中间的一对肢体不能拿着任何东西，也不能被指定为当前使用的双手。</p></li></ul>"
     },
     "Mfih4GjatO1sw2Ug": {
-      "name": "可控狂暴 Controlled Rage",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>需求</strong>你未陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}，且不处于狂暴状态</p><hr /><p><strong>效果</strong>你获得等于你等级的临时生命值，且近战打击伤害获得+1状态加值。此狂暴持续至你的下个回合结束、你陷入@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}或遭遇结束，以最先发生者为准。你无法主动结束狂暴。狂暴结束时，你失去此次狂暴赋予的所有临时生命值。</p><hr /><p><strong>特殊</strong>如果你具有狂暴职业能力（见《开拓者玩家核心2》），你因狂暴获得的临时生命值增加2。</p>"
+      "name": "节制狂暴 Controlled Rage",
+      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>需求</strong>你没有@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]，也未处于狂暴</p><hr /><p><strong>效果</strong>你获得等于自身等级的临时生命值。你还获得近战打击伤害的+1状态加值。此次狂暴持续至你下一回合结束、你陷入@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]或遭遇结束，以最先发生者为准。你不能主动停止狂暴。狂暴结束时，你失去此次狂暴赋予的所有临时生命值。</p><hr /><p><strong>特殊</strong>如果你拥有狂暴职业特性（《开拓者玩家核心2》第72页），你从狂暴获得的临时生命值增加2。</p>"
     },
     "NAqdTW3tC0eqGiIq": {
       "name": "马德罗萨莱坚韧 Madrosarai Tenacity",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你的生命值将降至0，但你不会立即死亡</p><hr /><p><strong>效果</strong>你避免被击倒，生命值保持为1，且你的受伤状态值增加1。</p>"
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你的生命值将降至0，但不会立即死亡</p><hr /><p><strong>效果</strong>你避免被击倒，生命值保持为1，并使受伤状态值增加1。</p>"
     },
     "NEYVJWYtgl0rRSwg": {
       "name": "显化能量翼 Manifest Energy Wings",
@@ -657,7 +657,7 @@
     },
     "vOQ6BYpQpHd4IycO": {
       "name": "汲取源泉 Tap Wellspring",
-      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p><strong>效果</strong>你汲取祖先共同积累的智慧。进行宗教检定，对任意主题[[/act recall-knowledge skill=religion]]。</p>"
+      "description": "<p><strong>频率</strong>每小时一次。</p><hr /><p><strong>效果</strong>你汲取祖先汇聚而成的集体智慧。进行一次宗教检定，对任意主题[[/act recall-knowledge skill=religion]]。</p>"
     },
     "xVWuEj4nSfZ5vAOi": {
       "name": "奇迹启动 Miraculous Activation",

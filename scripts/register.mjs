@@ -145,13 +145,13 @@ export function translateHolyCommercial({value, translation, source, contextComp
     if (translation === undefined || translation === null) return undefined;
     if (field !== "cnHolyModuleCorrection" || path !== "system") return undefined;
     const module = game.modules.get("sf2e-anachronism");
-    if (!module?.active || !["2.4.0", "2.5.1"].includes(module.version)) return undefined;
+    if (!module?.active || !["2.4.0", "2.5.1", "2.5.2"].includes(module.version)) return undefined;
     if (source?._id !== HOLY_COMMERCIAL_ID || source.type !== "equipment" || source.system?.slug !== "holy-module-commercial") return undefined;
     const pack = contextCompendium?.metadata?.id;
     if (pack !== "sf2e-anachronism.equipment") return undefined;
     // Compendium indexes may contain the slug without the full description or rules.
     if (value?.description?.value === undefined || value?.rules === undefined) return undefined;
-    if (module.version === "2.5.1") {
+    if (module.version === "2.5.1" || module.version === "2.5.2") {
         if (value.description.value !== translation.expectedDescription || typeof translation.text251 !== "string" || !translation.text251.trim()) return undefined;
         const result = structuredClone(value);
         result.description.value = translation.text251;
@@ -240,7 +240,7 @@ Hooks.once("setup", () => {
 Hooks.once("ready", () => {
     if (!game.user?.isGM || !isChineseLanguage(game.i18n?.lang)) return;
     if (registrationResult?.reason === "source") {
-        ui.notifications.warn("SF2e 中文汉化未加载：请启用 Anachronism 2.4.0 或更新版本；当前版本：" + (registrationResult.sourceVersion ?? "未安装"));
+        ui.notifications.warn("SF2e 中文汉化未加载：请启用 Anachronism 2.5.2 或更新版本；当前版本：" + (registrationResult.sourceVersion ?? "未安装"));
     } else if (registrationResult?.reason === "error") {
         ui.notifications.warn("SF2e 中文汉化注册失败：" + registrationResult.message);
     } else if (!registrationResult) {

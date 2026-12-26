@@ -1,671 +1,298 @@
 {
-  "version": "0.3.8",
-  "sourceSha256": "a0930bc5b32fbf533630128b11bd893b4bd0aedd18709e975302efd543fd5e1a",
-  "glossarySha256": "868394c0ec129f215af1525d86814aaa78ae07fb95298f215b055e67c5bc680f",
+  "version": "0.3.14",
+  "sourceVersion": "2.5.2",
+  "sourceSha256": "db7d0f219cbf1a825d4752f60be9c298191543981aa6e2dc392ae7f7cf46e4ff",
   "wiki": {
     "site": "https://sf2.huijiwiki.com",
-    "accessed": "2026-10-23",
-    "dataPages": 3702,
-    "mainPages": 5017
+    "accessed": "2026-12-26",
+    "mainPages": 6048,
+    "dataPages": 4603,
+    "requests": 237,
+    "citedPages": 228
   },
-  "translationFiles": 29,
+  "translationFiles": 30,
   "totals": {
-    "objects": 5616,
-    "changedObjects": 5616,
-    "translatedNames": 5607,
-    "objectsWithDescriptions": 4900,
-    "changedDescriptions": 4898,
+    "objects": 5637,
+    "translatedNames": 5625,
+    "objectsWithDescriptions": 4921,
+    "changedDescriptions": 4917,
+    "changedObjects": 5633,
     "changedPublicNotes": 292,
-    "embeddedNames": 6718,
-    "embeddedDescriptions": 4956,
-    "subitemNames": 85,
-    "subitemDescriptions": 54,
-    "pageNames": 157,
-    "changedPageContents": 148
+    "embeddedNames": 6719,
+    "embeddedDescriptions": 5072,
+    "subitemNames": 13,
+    "subitemDescriptions": 13,
+    "pageNames": 158,
+    "changedPageContents": 151
   },
   "packs": {
-    "sf2e-anachronism._packs-folders.json": {},
     "sf2e-anachronism.actions.json": {
-      "objects": 151,
-      "changedObjects": 151,
-      "translatedNames": 151,
-      "objectsWithDescriptions": 151,
-      "changedDescriptions": 151
+      "objects": 155,
+      "translatedNames": 155,
+      "objectsWithDescriptions": 155,
+      "changedDescriptions": 155,
+      "changedObjects": 155
     },
     "sf2e-anachronism.alien-core-bestiary.json": {
       "objects": 247,
-      "changedObjects": 247,
       "translatedNames": 247,
       "changedPublicNotes": 234,
       "embeddedNames": 2995,
-      "embeddedDescriptions": 2124,
-      "subitemNames": 6,
-      "subitemDescriptions": 6
+      "embeddedDescriptions": 2217,
+      "changedObjects": 247
     },
     "sf2e-anachronism.ancestries.json": {
       "objects": 50,
-      "changedObjects": 50,
       "translatedNames": 50,
       "objectsWithDescriptions": 50,
-      "changedDescriptions": 50
+      "changedDescriptions": 50,
+      "changedObjects": 50
     },
     "sf2e-anachronism.ancestry-features.json": {
       "objects": 62,
-      "changedObjects": 62,
-      "translatedNames": 61,
+      "translatedNames": 62,
       "objectsWithDescriptions": 62,
-      "changedDescriptions": 62
+      "changedDescriptions": 62,
+      "changedObjects": 62
     },
     "sf2e-anachronism.backgrounds.json": {
       "objects": 164,
-      "changedObjects": 164,
       "translatedNames": 164,
       "objectsWithDescriptions": 164,
-      "changedDescriptions": 164
+      "changedDescriptions": 164,
+      "changedObjects": 164
     },
     "sf2e-anachronism.bestiary-ability-glossary-srd.json": {
       "objects": 41,
-      "changedObjects": 41,
       "translatedNames": 41,
+      "changedObjects": 41,
       "objectsWithDescriptions": 39,
-      "changedDescriptions": 37
+      "changedDescriptions": 39
     },
     "sf2e-anachronism.bestiary-effects.json": {
       "objects": 46,
-      "changedObjects": 46,
       "translatedNames": 46,
       "objectsWithDescriptions": 46,
-      "changedDescriptions": 46
+      "changedDescriptions": 46,
+      "changedObjects": 46
     },
     "sf2e-anachronism.class-features.json": {
       "objects": 153,
-      "changedObjects": 153,
       "translatedNames": 149,
       "objectsWithDescriptions": 153,
-      "changedDescriptions": 153
+      "changedDescriptions": 153,
+      "changedObjects": 153
     },
     "sf2e-anachronism.classes.json": {
       "objects": 8,
-      "changedObjects": 8,
       "translatedNames": 8,
       "objectsWithDescriptions": 8,
-      "changedDescriptions": 8
+      "changedDescriptions": 8,
+      "changedObjects": 8
     },
     "sf2e-anachronism.conditions.json": {
       "objects": 3,
-      "changedObjects": 3,
       "translatedNames": 3,
       "objectsWithDescriptions": 3,
-      "changedDescriptions": 3
+      "changedDescriptions": 3,
+      "changedObjects": 3
     },
     "sf2e-anachronism.deities.json": {
       "objects": 18,
-      "changedObjects": 18,
       "translatedNames": 18,
       "objectsWithDescriptions": 18,
-      "changedDescriptions": 18
+      "changedDescriptions": 18,
+      "changedObjects": 18
     },
     "sf2e-anachronism.equipment-effects.json": {
       "objects": 16,
-      "changedObjects": 16,
       "translatedNames": 16,
       "objectsWithDescriptions": 16,
-      "changedDescriptions": 16
+      "changedDescriptions": 16,
+      "changedObjects": 16
     },
     "sf2e-anachronism.equipment.json": {
-      "objects": 1161,
-      "changedObjects": 1161,
-      "translatedNames": 1161,
-      "objectsWithDescriptions": 1149,
-      "changedDescriptions": 1149,
+      "objects": 1163,
+      "translatedNames": 1160,
+      "objectsWithDescriptions": 1151,
+      "changedDescriptions": 1148,
+      "changedObjects": 1160,
       "subitemNames": 13,
       "subitemDescriptions": 13
     },
     "sf2e-anachronism.feat-effects.json": {
-      "objects": 204,
-      "changedObjects": 204,
-      "translatedNames": 204,
-      "objectsWithDescriptions": 204,
-      "changedDescriptions": 204
+      "objects": 216,
+      "translatedNames": 215,
+      "objectsWithDescriptions": 216,
+      "changedDescriptions": 215,
+      "changedObjects": 215
     },
     "sf2e-anachronism.feats.json": {
       "objects": 2199,
-      "changedObjects": 2199,
       "translatedNames": 2199,
       "objectsWithDescriptions": 2199,
-      "changedDescriptions": 2199
+      "changedDescriptions": 2199,
+      "changedObjects": 2199
     },
     "sf2e-anachronism.guilt-of-the-grave-world-bestiary.json": {
       "objects": 39,
-      "changedObjects": 39,
       "translatedNames": 39,
       "embeddedNames": 258,
-      "embeddedDescriptions": 161,
-      "changedPublicNotes": 6,
-      "subitemNames": 3,
-      "subitemDescriptions": 3
+      "embeddedDescriptions": 184,
+      "changedObjects": 39,
+      "changedPublicNotes": 6
     },
     "sf2e-anachronism.heritages.json": {
       "objects": 338,
-      "changedObjects": 338,
       "translatedNames": 338,
       "objectsWithDescriptions": 338,
-      "changedDescriptions": 338
+      "changedDescriptions": 338,
+      "changedObjects": 338
     },
     "sf2e-anachronism.iconics.json": {
       "objects": 24,
-      "changedObjects": 24,
       "translatedNames": 24,
       "embeddedNames": 924,
       "embeddedDescriptions": 855,
-      "subitemNames": 36,
-      "subitemDescriptions": 9
+      "changedObjects": 24
     },
     "sf2e-anachronism.journals.json": {
       "objects": 4,
+      "pageNames": 158,
+      "changedPageContents": 151,
       "changedObjects": 4,
-      "translatedNames": 1,
-      "pageNames": 157,
-      "changedPageContents": 148
+      "translatedNames": 1
     },
     "sf2e-anachronism.paizo-pregens.json": {
       "objects": 11,
-      "changedObjects": 11,
       "translatedNames": 10,
-      "embeddedNames": 360,
+      "embeddedNames": 361,
       "embeddedDescriptions": 331,
-      "subitemNames": 6,
-      "subitemDescriptions": 2
+      "changedObjects": 11
     },
     "sf2e-anachronism.rulebook-bestiaries.json": {
       "objects": 128,
-      "changedObjects": 128,
       "translatedNames": 128,
       "embeddedNames": 488,
       "embeddedDescriptions": 389,
-      "changedPublicNotes": 21,
-      "subitemNames": 3,
-      "subitemDescriptions": 3
+      "changedObjects": 128,
+      "changedPublicNotes": 21
     },
     "sf2e-anachronism.secrets-of-the-swarm-bestiary.json": {
       "objects": 36,
-      "changedObjects": 36,
       "translatedNames": 36,
       "embeddedNames": 303,
       "embeddedDescriptions": 207,
+      "changedObjects": 36,
       "changedPublicNotes": 16
     },
     "sf2e-anachronism.spell-effects.json": {
-      "objects": 54,
-      "changedObjects": 54,
-      "translatedNames": 54,
-      "objectsWithDescriptions": 54,
-      "changedDescriptions": 54
+      "objects": 55,
+      "translatedNames": 55,
+      "objectsWithDescriptions": 55,
+      "changedDescriptions": 55,
+      "changedObjects": 55
     },
     "sf2e-anachronism.spells.json": {
-      "objects": 231,
-      "changedObjects": 231,
-      "translatedNames": 231,
-      "objectsWithDescriptions": 231,
-      "changedDescriptions": 231
+      "objects": 232,
+      "translatedNames": 232,
+      "objectsWithDescriptions": 232,
+      "changedDescriptions": 232,
+      "changedObjects": 232
     },
     "sf2e-anachronism.standalone-adventure-bestiary.json": {
       "objects": 25,
-      "changedObjects": 25,
       "translatedNames": 25,
       "embeddedNames": 188,
       "embeddedDescriptions": 123,
-      "changedPublicNotes": 11,
-      "subitemNames": 4,
-      "subitemDescriptions": 4
+      "changedObjects": 25,
+      "changedPublicNotes": 11
     },
     "sf2e-anachronism.starfinder-society-bestiary.json": {
       "objects": 93,
-      "changedObjects": 93,
       "translatedNames": 93,
       "embeddedNames": 643,
       "embeddedDescriptions": 384,
-      "changedPublicNotes": 4,
-      "subitemNames": 3,
-      "subitemDescriptions": 3
+      "changedObjects": 93,
+      "changedPublicNotes": 4
     },
     "sf2e-anachronism.starfinder-society-boons.json": {
       "objects": 15,
-      "changedObjects": 15,
       "translatedNames": 15,
       "objectsWithDescriptions": 15,
-      "changedDescriptions": 15
+      "changedDescriptions": 15,
+      "changedObjects": 15
     },
     "sf2e-anachronism.tales-from-the-vast-bestiary.json": {
       "objects": 95,
-      "changedObjects": 95,
       "translatedNames": 95,
       "embeddedNames": 559,
       "embeddedDescriptions": 382,
-      "subitemNames": 11,
-      "subitemDescriptions": 11
+      "changedObjects": 95
+    },
+    "sf2e-anachronism.familiar-abilities.json": {
+      "objects": 1,
+      "translatedNames": 1,
+      "objectsWithDescriptions": 1,
+      "changedDescriptions": 1,
+      "changedObjects": 1
     }
   },
-  "changedStringFields": 15536,
-  "retainedExistingTranslationFields": 2651,
+  "changedStringFields": 663,
   "liveFoundryTested": false,
-  "status": "主要四包完整汉化；按用户授权将商用型圣洁模组对邪秽目标的说明与伤害骰改2d4，其余规则保留。",
   "incrementalUpdate": {
-    "baseCommit": "22f8afeee58d861092cfd96445329bbc8dbb089d",
-    "baseVersion": "0.2.4 (local working baseline)",
-    "scope": [
-      "class-features",
-      "feats",
-      "spells",
-      "equipment"
-    ],
-    "scopeObjects": 3744,
-    "packs": {
-      "class-features": {
-        "objects": 153,
-        "translatedNames": 149,
-        "descriptionFields": 153,
-        "changedObjectsThisBatch": 12,
-        "changedTextFieldsThisBatch": 12,
-        "retainedOriginalIdentifiers": 4,
-        "resolvedNames": 153
-      },
-      "feats": {
-        "objects": 2199,
-        "translatedNames": 2199,
-        "descriptionFields": 2199,
-        "changedObjectsThisBatch": 1040,
-        "changedTextFieldsThisBatch": 1749,
-        "resolvedNames": 2199
-      },
-      "spells": {
-        "objects": 231,
-        "translatedNames": 231,
-        "descriptionFields": 231,
-        "changedObjectsThisBatch": 127,
-        "changedTextFieldsThisBatch": 209,
-        "resolvedNames": 231
-      },
-      "equipment": {
-        "objects": 1161,
-        "translatedNames": 1161,
-        "descriptionFields": 1149,
-        "changedObjectsThisBatch": 1076,
-        "changedTextFieldsThisBatch": 1481,
-        "resolvedNames": 1161
-      }
+    "baseCommit": "0007e74e7dd03026c3f067e726c6a1be94ab9f2d",
+    "sourceBaseline": "2.5.1",
+    "objectsWithChanges": 368,
+    "changedByPack": {
+      "actions": 7,
+      "alien-core-bestiary": 3,
+      "ancestries": 10,
+      "ancestry-features": 12,
+      "backgrounds": 1,
+      "equipment": 29,
+      "feat-effects": 16,
+      "feats": 228,
+      "heritages": 54,
+      "iconics": 1,
+      "journals": 1,
+      "paizo-pregens": 1,
+      "secrets-of-the-swarm-bestiary": 1,
+      "starfinder-society-bestiary": 3,
+      "familiar-abilities": 1
     },
-    "changedObjectsThisBatch": 2255,
-    "changedTextFieldsThisBatch": 3451,
-    "changedFolderLabelsThisBatch": 53,
-    "otherTranslationFilesByteIdentical": 25,
-    "registerScriptByteIdentical": true,
-    "reviewStages": [
-      "English faithfulness comparison",
-      "second English comparison",
-      "independent Chinese reading"
-    ],
-    "reviewScopeNote": "本轮新增与改译文本完成三轮；保留的既有中文不冒充本轮从零重新翻译。",
-    "liveFoundryTested": false,
-    "nameResolutionNote": "中文字符数量不等于名称完成度；4个语言标识原名算已审定。",
-    "scopeNote": "全量差异为相对本地0.2.4的累计文本差异；本次0.3.1单独修订24个字段。"
+    "displayFieldsChecked": 26476,
+    "wikiDisplayChanges": 622,
+    "retainedTextWithUpdatedMarkup": 41,
+    "unchangedEnglishAdditions": 4,
+    "caseGuardsUpdated": 7
   },
   "validation": {
-    "version": "0.3.2",
     "babeleVersion": "2.9.1",
-    "babeleSourceCommit": "49c42edc3f2939934ed1d7105600914b3c8d58a2",
-    "babeleSource": "https://gitlab.com/riccisi/foundryvtt-babele/-/tree/2.9.1",
-    "objectsChecked": 5616,
-    "matchedTranslations": 4980,
-    "nativeMappedFields": 10421,
-    "embeddedArraysChecked": 474,
-    "nativeEntryMatching": true,
-    "nativeFieldMapping": true,
-    "inputUnchanged": true,
-    "completeTargetComparison": true,
-    "staleTextGuards": true,
-    "reorderedEmbeddedItems": true,
-    "registrationGuards": true,
-    "earlyUnregisteredCoreSettingReproduced": true,
-    "coreLanguageSettingReads": 0,
-    "unresolvedLanguageAtInit": true,
-    "lateLanguageRegisteredAtSetup": true,
-    "languagesChecked": [
-      "cn",
-      "cn.foundry_chn",
-      "zh",
-      "zh-CN",
-      "zh-cn",
-      "zh-Hans",
-      "zh-hans",
-      "zh-Hans.custom",
-      "en"
-    ],
-    "versionMismatchNotification": true,
-    "registrationFailureNotification": true,
-    "translationFilesDiscovered": 29,
-    "orderedHtmlTagsUnchanged": true,
-    "orderedMacroBodiesUnchanged": true,
-    "ruleDataUnchanged": false,
-    "ruleDataUnchangedExceptAuthorizedCorrection": true,
-    "authorizedMechanicalCorrection": {
-      "pack": "sf2e-anachronism.equipment",
-      "id": "he1AD9ck10fLSvWn",
-      "path": "system.rules.1.value",
-      "from": 3,
-      "to": 2
+    "offlineMapping": {
+      "packs": 29,
+      "objects": 5637,
+      "matched": 5637,
+      "descriptions": 4916,
+      "items": 6719,
+      "subitems": 13,
+      "pages": 158,
+      "pre": 942,
+      "extras": 1597,
+      "search": 5634,
+      "holy": 1,
+      "publicNotes": 292,
+      "simulatedDefaultToken": 645
     },
-    "mechanicalExceptions": 1,
-    "liveFoundryTested": false,
-    "sourceModuleVersion": "2.4.0",
-    "sourceAuthorityPolicy": {
-      "moduleOriginal": "用户上传的Anachronism 2.4.0模组数据；73条历史记录已直接回读module.zip并与Babele导出逐字段核对。",
-      "officialRules": "官方出版物／勘误；与模组数据分别记录，不以模组数据自动证明官方规则。",
-      "wiki": "所引Wiki页面及修订号；与模组不同不自动判为错译。",
-      "holyCommercial": "官方2d4由用户核对并授权采用；本次未独立阅读其官方书页。",
-      "otherDifferences": "未取得官方证据的差异统一记模组原文与Wiki文本差异（官方待核）。"
-    },
-    "sourceFieldsComparedDirectlyToModuleZip": 73,
-    "authorizedMechanicalCorrections": [
-      {
-        "pack": "sf2e-anachronism.equipment",
-        "id": "he1AD9ck10fLSvWn",
-        "name": "Holy Module (Commercial)",
-        "sourceDescriptionDamage": "3d4",
-        "sourceRuleValue": 3,
-        "correctedDescriptionDamage": "2d4",
-        "correctedRuleValue": 2,
-        "authority": "用户核对官方2d4并明确授权",
-        "scope": "仅对邪秽目标；基础1d4、商用型DC28和战术型3d4/DC35保留。",
-        "implementation": "Babele原生自定义system转换器；说明与规则整体守卫、克隆后同时返回。",
-        "worldDocumentsUpdated": false,
-        "failureBehavior": "身份、包、源说明或完整规则数组不匹配时整项跳过并提示GM，保留源说明与规则。"
-      }
-    ],
-    "translationOutputHashes": {
-      "sf2e-anachronism.actions.json": "4329c8b72b0fda60f5971f6173089a6840083b01b28d83bf526d4e600f4e2bb1",
-      "sf2e-anachronism.alien-core-bestiary.json": "f6219aa3391c87b3e8b5856f774b64dee8ee991c9bfc775c8d7011783a9589ab",
-      "sf2e-anachronism.ancestries.json": "3ff0a55de667d8300e12110a5a633a9a69aeaa1bc7311550f4c1c5d85c164721",
-      "sf2e-anachronism.ancestry-features.json": "b38a4b6120222de01c7c53ba8e19b2be5ff8a2456b2667b8f5c39b8322c4dad7",
-      "sf2e-anachronism.backgrounds.json": "4904fe133ec337f38fcdeee3712b5999abd97f22ce5051969a96871d5b962e8a",
-      "sf2e-anachronism.bestiary-ability-glossary-srd.json": "b98195a882bc63453d9f0b83dfac420a60871529f6d50002f7960830e6a270a6",
-      "sf2e-anachronism.bestiary-effects.json": "5cd7a0e95894c06d44f2da14f09bb4610b294eafc5fd0181ecfccfdc8490e914",
-      "sf2e-anachronism.class-features.json": "d0fe5dd0d25934f1a18d85f1be9069d13ab1ecb5857e089d51ed748466479d45",
-      "sf2e-anachronism.classes.json": "a6a9d051eb412c9cbb7eb58ab8b852d422d631f7007153bb110841a44268493a",
-      "sf2e-anachronism.conditions.json": "7ac9da7a711b6e8a2270831f98d1c41bf4feecb147026eee706ba34413d675a0",
-      "sf2e-anachronism.deities.json": "21f9ee57e6a0900f7795240a76d3bd51eabff33c0f85d1308e20b6da97b34a28",
-      "sf2e-anachronism.equipment-effects.json": "9a1f0a70c9d3e3300f2f72cd2fef09678d48e90293b2c649e2f75b6eea74d2d1",
-      "sf2e-anachronism.equipment.json": "8059f7ea3d271c830f3fa27f86bd062861544ff861d878f5d7d74f17dc2f1b26",
-      "sf2e-anachronism.feat-effects.json": "a5f2cbdf6bec00643a8676805ba34407b432c38b00f5bd50174b7a28f3cd389d",
-      "sf2e-anachronism.feats.json": "3bc9c4983b542e24cdf00a27d28c67ec106e4001965f3b7f123f21f23b028c9b",
-      "sf2e-anachronism.guilt-of-the-grave-world-bestiary.json": "a35db071b868d77c7edebbc34961a74c7367cdb72ddc31bfec407e414fff229d",
-      "sf2e-anachronism.heritages.json": "c0106052d5652a644af39912599a2e4a11715b4db4bdea21965dcf1ff7f6aca7",
-      "sf2e-anachronism.iconics.json": "6cb1b01466f8c88be7764814b0ba25f8c551bf243ca152fd7956cc1b1cbc8c9e",
-      "sf2e-anachronism.journals.json": "9a78dd4ac194f5c3e328e82148f7e562d2f5d925da62955234426d7f4c56dde0",
-      "sf2e-anachronism.paizo-pregens.json": "a516e870281b8b928dc29c30b3f91fa208fd556300ab1ece4bd866d9f36fc09b",
-      "sf2e-anachronism.rulebook-bestiaries.json": "b544a6286f9cb7f814869b8fc9f5a046b44b5abc60260cdecaa27e3e4f78f55d",
-      "sf2e-anachronism.secrets-of-the-swarm-bestiary.json": "36736250627a2e75f804d9647fd62ba8c6c3aeb37fc175be645a37391446b32c",
-      "sf2e-anachronism.spell-effects.json": "99f13f4c1b0bce891cc1deabbfbc3a579762d7972770fe78194bd24c7a0285cc",
-      "sf2e-anachronism.spells.json": "1f7ffeb1a06765a29987aa5724563543fe10e5581fb9752735c4265a855ee904",
-      "sf2e-anachronism.standalone-adventure-bestiary.json": "bbb5882df0e7f8960e015f34848c014035ea2a95f991ad47bc67d92bb6f3d7fe",
-      "sf2e-anachronism.starfinder-society-bestiary.json": "9508b6fc7edf30e5d8a2b3e91a912c251edaf469f5234aa90124050452ed8ad6",
-      "sf2e-anachronism.starfinder-society-boons.json": "f4b72083026c2ed6d64ae456ece8f9473e4f3a4a7643adafbdd53a5b82a86ec3",
-      "sf2e-anachronism.tales-from-the-vast-bestiary.json": "2c943afb0ea1d529b4f7e10b5ad809dfc80e6759573a9fc818d9812b4d90e703",
-      "sf2e-anachronism._packs-folders.json": "cf965dc4d1e569ca9dd1e8b435369a63f7994d8deecfb2345b824353894aaed3"
-    },
-    "runtimeScriptSha256": "92cbc1f2e238a832309d30fc0d27c895e5d64b56c0876e05d93e5f7b78196271",
-    "otherTranslationFilesByteIdenticalTo031": 28,
-    "sourceOriginalFilesUnchanged": true,
-    "existingWorldDocumentsUpdated": false,
-    "holyCommercialRegressionTests": {
-      "nativeMapping": true,
-      "atomicTextAndRules": true,
-      "sourceUnchanged": true,
-      "idempotent": true,
-      "guards": true,
-      "deduplicatedWarning": true,
-      "tacticalUnchanged": true,
-      "nativeMappingBlock": true,
-      "sparseIndexSilent": true,
-      "laterSourceConflictStillWarns": true
-    },
-    "liveDamageRollTested": false,
-    "independentCorrectionReview": {
-      "decision": "通过；此前稀疏索引误报警及消耗去重标志的问题已修复并由独立实验复验。",
-      "formalFilesModified": false,
-      "reviewedFiles": [
-        "work/anachronism-cn/scripts/register.mjs",
-        "work/anachronism-cn/translations/sf2e-anachronism.equipment.json",
-        "work/032-feedback/holy-converter-tests.mjs"
-      ],
-      "passed": [
-        "commercial静态description键已经删除，正文与rules从单一system payload同时返回。",
-        "任意源rules/原说明守卫失败均返回undefined，整个system不进入映射；不会只写2d4说明而保留源3规则。",
-        "严格要求metadata.id=sf2e-anachronism.equipment，缺失和其它包都拒绝；没有用sourceKey冒充ID。",
-        "source._id、equipment类型、holy-module-commercial slug、模块active及2.4.0均有守卫。",
-        "完整三条规则数组深比较，基础DamageDice、predicate、selector、Note以及数组顺序的改变均会拒绝。",
-        "幂等承认的是完整correctedRules加完全相同目标text；没有仅凭value2或Babele标志放行。",
-        "使用structuredClone，深冻结输入也能成功，原始source没有原位修改。",
-        "独立逐字段diff只发现system.description.value和system.rules.1.value；基础1d4保持，升级总骰数改为2。",
-        "没有增加扫描/更新已有世界物品或修改磁盘源模组的代码。"
-      ],
-      "findings": [
-        {
-          "id": "sparse-index-consumes-warning",
-          "priority": "P2",
-          "file": "work/anachronism-cn/scripts/register.mjs",
-          "function": "translateHolyCommercial",
-          "problem": "目标的稀疏索引若包含_id/type/system.slug但没有完整rules或description，现有代码把它当作源版本冲突，向GM报警并将holyCorrectionWarningShown设为true。之后真正完整物品发生规则冲突时，就没有新的GM告警。",
-          "reproduction": {
-            "source": "{_id:'he1AD9ck10fLSvWn',type:'equipment',system:{slug:'holy-module-commercial'}}",
-            "context": "合法field/path/pack和commercial translation marker",
-            "observed": "第一次稀疏索引产生1次GM提示；随后rules.value=4的完整条目产生0次新提示。两次都没有修改system，故不影响回退与掷骰安全。"
-          },
-          "recommendation": "在把缺少完整source数据归类为规则不匹配之前，明确识别稀疏输入并静默返回undefined，且不消耗诊断去重状态。补一个实际FieldMapping或MappingBlock的带system.slug稀疏索引用例，再证明随后完整冲突仍能触发提示。",
-          "confidence": "high",
-          "status": "resolved",
-          "resolution": "translateHolyCommercial在完整数据守卫之前检查value.description.value和value.rules是否为undefined，稀疏索引静默跳过；不消耗holyCorrectionWarningShown。",
-          "retest": {
-            "script": "work/032-feedback/holy-final-independent-tests.mjs",
-            "sparseIndexWarnings": 0,
-            "realMismatchWarningsAfterSparse": 1,
-            "sparseIndexUnmodified": true
-          }
-        }
-      ],
-      "nonBlockingRecommendations": [
-        {
-          "id": "notification-readiness",
-          "recommendation": "目前告警标志在ui提示前设置；ui未就绪或game.user尚未确认为GM时，提示不会在ready补发。可分别管理console去重和待GM通知队列，并通过globalThis.ui访问避免未声明ui的ReferenceError。",
-          "status": "未在真实Foundry生命周期复现；属于防御性建议。"
-        },
-        {
-          "id": "translation-payload-trust",
-          "recommendation": "规则基线固化在JS，但expectedDescription/text仍信任受版本控制的翻译JSON。当前JSON内容正确；若要严格拒绝未来错误翻译元数据，可将已核对英文基线及目标中文摘要同样固化或验证，不能将其描述成防任意外部元数据篡改的守卫。",
-          "status": "当前已审文件没有发现正文数值问题，不影响本次核心通过。"
-        }
-      ],
-      "testReview": {
-        "existingTestsAdequateFor": [
-          "成功与输入不变",
-          "商业/战术ID隔离",
-          "严格包匹配",
-          "field/path隔离",
-          "规则/选择器/额外规则/说明冲突拒绝",
-          "幂等",
-          "版本及active门槛",
-          "FieldMapping调用",
-          "正常/邪秽总骰数语义"
-        ],
-        "missingAtReviewTime": [
-          "ready前后通知可达性（非阻塞防御性建议，未在真实Foundry生命周期复现）"
-        ],
-        "newIndependentScript": "work/032-feedback/holy-final-independent-tests.mjs",
-        "newIndependentResults": {
-          "frozenSourceWorks": true,
-          "changedPaths": [
-            "system.description.value",
-            "system.rules.1.value"
-          ],
-          "additionalRuleMutationGuardsPassed": 4,
-          "sparseIndexWasUnmodified": true,
-          "sparseIndexWarnings": 0,
-          "realMismatchWarningsAfterSparse": 1
-        },
-        "nativeWholePackageTest": "root报告5616条通过；本次未重复运行已通过的全包测试，仅读其实现并补新边界实验。",
-        "liveFoundryRollTested": false,
-        "addedProductionTests": "已检查holy-converter-tests.mjs新增3类稀疏索引输入，先断言零提示，再断言完整冲突仅提示一次。"
-      },
-      "openBlockingFindings": [],
-      "finalRecheck": "独立重跑当前正式代码：深冻结源对象成功，仅description.value/rules.1.value变更，4种额外规则改动拒绝，稀疏索引零提示，后续真实冲突正常提示一次。"
-    }
+    "scope": "Foundry globals and missing default token names simulated. No live world session."
   },
-  "qualityRecheck": {
-    "version": "0.3.1",
-    "scope": {
-      "historicalDifferenceRecords": 73,
-      "termRecordsIndividuallyReviewedByAgents": 726,
-      "spellAndClassFeatureNamesReviewed": 384,
-      "auxiliaryManualLinkLabelsReviewed": 33,
-      "sourceNoteRecordsReviewedByAgents": 61
-    },
-    "historySummary": {
-      "限定差异": 5,
-      "引用未展开": 2,
-      "确认文本差异": 47,
-      "误报": 12,
-      "字段迁移": 1,
-      "引用名称差异": 1,
-      "真假混合，撤回部分判断": 1,
-      "含义未定": 4
-    },
-    "rootCauses": [
-      "未把先前已确认保留的代码名变成可传递的名称策略，后续以含中文字符作为完成条件，推翻了原决定。",
-      "未完整展开宏显示标签、Wiki动作模板、型号数据、重定向／引用和同名能力，局部提取或对齐失败被误当成规则不存在。",
-      "标题匹配未充分处理撇号、感叹号、全角括号和零宽字符；完整装备名未命中被误当组成词也无词表译名。",
-      "报告按整条目套用局部疑点，且部分名称、字段解释未随终稿同步；先前人工复核也没有发现这些语义与编号问题。"
-    ],
-    "limits": [
-      "此次为专名与既有差异记录的定向复核，不冒充全部3744条重新逐句翻译。",
-      "Razor Scrap的bleed隐含持续语义尚未取得精确PF2e8.6.1源码证据，已撤回确定版本差异断言，未改宏。",
-      "未进行Foundry实机测试；未修改Wiki。"
-    ],
-    "retainedIdentifiers": [
-      {
-        "id": "7yxVnWzTynBvFVjr",
-        "name": "FORTRUN",
-        "reason": "编程语言代码名；用户确认并经Wiki编程语言页复核。"
-      },
-      {
-        "id": "KVc89RjerouF0wo1",
-        "name": "Servoshell",
-        "reason": "编程语言代码名；用户确认并经Wiki编程语言页复核。"
-      },
-      {
-        "id": "KWVSfZLZIW4zCW7K",
-        "name": "Viper",
-        "reason": "编程语言代码名；用户确认并经Wiki编程语言页复核。"
-      },
-      {
-        "id": "msU9FRYDZwkYvLNH",
-        "name": "DPS++",
-        "reason": "编程语言代码名；用户确认并经Wiki编程语言页复核。"
-      }
-    ],
-    "sourceAuthoritySummary": {
-      "history": {
-        "模组-Wiki差异（官方未核）": 52,
-        "结构误报": 15,
-        "措辞或来源疑点": 5,
-        "用户确认官方差异": 1
-      },
-      "sourceIssues": {
-        "措辞或来源疑点": 43,
-        "模组-Wiki差异（官方未核）": 11,
-        "结构误报": 8
-      },
-      "userConfirmedOfficialHistoricalRecords": 1,
-      "independentlyVerifiedOfficialPDFRecords": 0,
-      "sourceOriginalFieldsMislabelled": 5
-    },
-    "sourceAuthorityPolicy": {
-      "moduleOriginal": "用户上传的Anachronism 2.4.0模组数据；73条历史记录已直接回读module.zip并与Babele导出逐字段核对。",
-      "officialRules": "官方出版物／勘误；与模组数据分别记录，不以模组数据自动证明官方规则。",
-      "wiki": "所引Wiki页面及修订号；与模组不同不自动判为错译。",
-      "holyCommercial": "官方2d4由用户核对并授权采用；本次未独立阅读其官方书页。",
-      "otherDifferences": "未取得官方证据的差异统一记模组原文与Wiki文本差异（官方待核）。"
-    }
-  },
-  "unitConvention": {
-    "source": "用户于2026-10-23明确的本项目中文约定",
-    "feet": {
-      "preferred": "尺",
-      "accepted": [
-        "尺",
-        "英尺"
-      ],
-      "convertNumbers": false
-    },
-    "miles": {
-      "preferred": "里",
-      "accepted": [
-        "里",
-        "英里"
-      ],
-      "convertNumbers": false
-    },
-    "reviewRule": "同数值下feet/尺、miles/里视为等价写法；仅凭省略英字不得判规则、单位或版本差异。数值、范围、目标等实际变化仍单独核对。"
-  },
-  "sourceAuthorityPolicy": {
-    "moduleOriginal": "用户上传的Anachronism 2.4.0模组数据；73条历史记录已直接回读module.zip并与Babele导出逐字段核对。",
-    "officialRules": "官方出版物／勘误；与模组数据分别记录，不以模组数据自动证明官方规则。",
-    "wiki": "所引Wiki页面及修订号；与模组不同不自动判为错译。",
-    "holyCommercial": "官方2d4由用户核对并授权采用；本次未独立阅读其官方书页。",
-    "otherDifferences": "未取得官方证据的差异统一记模组原文与Wiki文本差异（官方待核）。"
-  },
-  "authorizedMechanicalCorrections": [
-    {
-      "pack": "sf2e-anachronism.equipment",
-      "id": "he1AD9ck10fLSvWn",
-      "name": "Holy Module (Commercial)",
-      "sourceDescriptionDamage": "3d4",
-      "sourceRuleValue": 3,
-      "correctedDescriptionDamage": "2d4",
-      "correctedRuleValue": 2,
-      "authority": "用户核对官方2d4并明确授权",
-      "scope": "仅对邪秽目标；基础1d4、商用型DC28和战术型3d4/DC35保留。",
-      "implementation": "Babele原生自定义system转换器；说明与规则整体守卫、克隆后同时返回。",
-      "worldDocumentsUpdated": false,
-      "failureBehavior": "身份、包、源说明或完整规则数组不匹配时整项跳过并提示GM，保留源说明与规则。"
-    }
-  ],
-  "compatibilityUpdate": {
-    "foundryVerified": "14",
-    "verificationSource": "user-reported live verification",
-    "exactFoundryBuildNotProvided": true,
-    "sourceMinimum": "2.4.0",
-    "sourceMaximum": null,
-    "registrationVersionLockRemoved": true,
-    "holyCorrectionSourceVersion": "2.4.0",
-    "futureSourceContentVerified": false
-  },
-  "stage": "full-field-audit",
-  "measurementNote": "本轮三个角色包的映射正文完成；字段变化数量不等于逐字译文质量。解析字段保留英文数据，由显示层补中文，边界详见进度报告。",
   "searchIndexes": {
     "files": [
       "titles.json",
       "labels.json"
     ],
-    "packs": 28,
-    "entries": 5613,
-    "chineseAndEnglishSearch": true
-  },
-  "auditReport": "reports/audit-0.3.7.json",
-  "display": {
-    "strings": 494,
-    "grantedReferenceUuids": 254,
-    "originalSubitemIds": 85,
-    "asyncExpansion": true
+    "packs": 29,
+    "entries": 5634
   },
   "terminologyFile": "reports/terms.tsv"
 }

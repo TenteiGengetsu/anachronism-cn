@@ -36,7 +36,7 @@
     "Copaxi": "珊瑚人",
     "Dwarf": "矮人",
     "Android": "仿生人",
-    "Raxilite": "拉西利特族",
+    "Raxilite": "拉希尔人",
     "Ryphorian": "雷弗瑞亚人",
     "Barathu": "飞螅族",
     "Kasatha": "卡萨斯人",
@@ -44,7 +44,7 @@
     "Elebrian": "灵脑人",
     "Leshy": "莱西",
     "Madrosarai": "马德罗萨莱人",
-    "Maraquoi": "马拉魁族"
+    "Maraquoi": "马拉猴人"
   },
   "entries": {
     "1UDBixyOSXzgK5AJ": {
@@ -60,7 +60,7 @@
       "description": "<p>你的大脑拥有一个能感知魔法能量的特殊器官。你能够以奥术内在法术的形式随意施放@UUID[Compendium.pf2e.spells-srd.Item.gpzpAAAJ1Lza2JVl]戏法。戏法升阶至等同于你等级一半的环级，向上取整。</p>"
     },
     "6P6aYbBM60Utfpvb": {
-      "name": "直截了当 Direct Approach",
+      "name": "直接了当 Direct Approach",
       "description": "<p>高效的沟通没有时间用华丽的辞藻去绕弯子。你在欺骗和交涉检定中具有-1环境减值。</p>"
     },
     "6o7O13zkqKE1kvgQ": {
@@ -116,8 +116,8 @@
       "description": "<p>你与引力的天生联系帮助你穿越危险环境。在以下情况下，你无视@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙}和@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}减值：于零重力中处于@UUID[Compendium.sf2e-anachronism.conditions.Item.z1ucw4CLwLqHoAp3]时。</p>"
     },
     "Ivsy7iTMPjhDMTYs": {
-      "name": "盘卷尾巴 Prehensile Tail",
-      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.ZwOmHJgVSPbLvC5u]（尾巴）标准族裔专长，即使你不满足其先决条件。</p>"
+      "name": "抓握尾 Prehensile Tail",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.ZwOmHJgVSPbLvC5u]（尾巴）标准族裔专长，即使不满足其先决条件。</p>"
     },
     "KRRhNw25Ys5PO9Zf": {
       "name": "适应寒冷 Cold-Adapted",
@@ -209,15 +209,15 @@
     },
     "28lx1QfVJpDl3JXX": {
       "name": "无嗅觉 Anosmatic",
-      "description": "<p>你没有嗅觉，对嗅觉效果免疫。若你获得灵敏嗅觉，就失去此免疫。</p>"
+      "description": "<p>你没有嗅觉，免疫嗅觉效果。如果你获得嗅觉感官，便失去此免疫。</p>"
     },
     "47SUzVIpL72TPLTs": {
       "name": "实光痊愈 Hardlight Healing",
       "description": "<p>作为活体全息，你既是构装体，也是活物。你不具有构装体通常的免疫能力，会受到以活物为目标的效果影响，能通过休息自然治疗，也能通过命能正常恢复生命值。你可以通过@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}和修理恢复生命值。生命值降至0时，你不会被摧毁，而是陷入@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}并开始濒死。</p>"
     },
     "5KNuFBPzyGiicXWt": {
-      "name": "心能混响 Psychic Reverb",
-      "description": "<p>你的锥角会放大传入与传出的心能效果。你对抗心灵效果的豁免承受－1环境减值，并具有等于你等级四分之一的心灵伤害弱点（最低1）。</p>"
+      "name": "心灵回响 Psychic Reverb",
+      "description": "<p>你的锥角会放大传入和传出的心灵效果。你对心灵效果的豁免承受–1环境减值，并具有等于自身等级四分之一（至少1）的心灵伤害弱点。</p>"
     },
     "6S8la9YRD0bjLHdM": {
       "name": "机体 Frame",
@@ -232,24 +232,24 @@
       "description": "<p>你的耳朵呈羽状，带有缺刻，能精细辨别声音和气压变化，常使自以为隐藏了行踪或阴谋的人大吃一惊。你的下列察觉检定获得＋2环境加值：用于[[/act seek]]的检定；对抗处于@UUID[Compendium.pf2e.conditionitems.Item.iU0fEDdBp3rXpTMC]{藏匿}或@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{无踪}状态的生物时的先攻掷骰；以及用于[[/act sense-motive]]、判断生物是否正在用言语说谎的检定。若你无法听见，或相关生物无法发声（例如受到@UUID[Compendium.pf2e.spells-srd.Item.gIdDLrbswTV3OBJy]{沉默术}法术影响），则不获得此益处。</p>"
     },
     "DOjj7rN4qGB5OVTR": {
-      "name": "LFAN",
-      "description": "<p>你的脑干连接着拉西利特族专用的生物工程殖装，名为抬举花簇激活网络，简称LFAN。它由一簇半机械、半生物的人造藤蔓组成。尽管你是超小型生物，LFAN仍赋予你5尺触及。与你的双手配合使用时，LFAN让你能够如同拥有两只手的中型生物一样持握物品、持用武器和与物体交互。这件殖装不计入你的植入物总上限。</p>"
+      "name": "举花激活网络 LFAN",
+      "description": "<p>你的脑干连接着一套拉希尔人专用的生物工程殖装，称为举花激活网络（Lifting Floret Activation Network，简称LFAN）。它由一簇半机械、半生物的人工藤蔓组成。尽管你是超小型生物，LFAN仍使你的触及达到5尺。LFAN与你的双手配合时，使你能够如同拥有双手的中型生物一般持握物品、挥用武器并与物体交互。此殖装不计入你的植入物总数上限。</p>"
     },
     "F7aBUHwgBVRdyZJe": {
       "name": "黏液喷射 Slime Squirt",
-      "description": "<p><strong>频率</strong>每分钟一次</p><hr /><p><strong>效果</strong> 你分泌滑溜的黏液，阻碍他人行动。5尺内一个邻接方格对奥沙鲁人以外的生物成为困难地形，持续1分钟。</p>"
+      "description": "<p><strong>频率</strong>每分钟一次。</p><hr /><p><strong>效果</strong> 你可以分泌滑溜的黏液，阻碍他人移动。5尺内一个相邻方格对非奥沙鲁族生物成为困难地形，持续1分钟。</p>"
     },
     "GTu6cVQbHXvIsRRl": {
       "name": "魂感 Soulfeel",
-      "description": "<p>莫伊舒人与主导自身的情绪联系极深，因此能够投射那种情绪最原始的感受。在每日准备期间，从愤怒、喜悦、悲伤和惊奇中选择一种。你对这种情绪变得更加敏锐，能够以情绪感知探测60尺内正感受这种情绪的生物。你可以辨别被情绪感知探测到的生物何时正感受这种情绪，对正感受此情绪的生物进行[[/act sense-motive]]的察觉检定获得＋2环境加值。</p>"
+      "description": "<p>莫伊舒族与自身主导情绪的联系极为深刻，使他们能够投射出该情绪的纯粹感受。在每日准备时，从愤怒、喜悦、悲伤和惊奇中选择一种。你会更敏锐地与该情绪共鸣，能够用情绪感知察觉最远60尺外正体验该情绪的生物。你能分辨情绪感知探测到的生物是否正在体验该情绪；对这些生物[[/act sense-motive]]时，你的察觉检定获得+2环境加值。</p>"
     },
     "ILoviAz7qaWDLhBL": {
       "name": "皮肤听觉 Dermal Hearing",
-      "description": "<p>你通过皮肤上敏感的感受器，而非耳朵，来感知声音。你的听觉是范围30尺的模糊感官，使你察觉区域内生物的存在，却无法确定其精确位置。</p>"
+      "description": "<p>你通过皮肤上的敏感感受器，而非耳朵来感知声音。你的听觉是一种范围30尺的不精确感官，可以使你察觉范围内生物的存在，却无法确定其精确位置。</p>"
     },
     "InbIJ9uNN8FCZf5q": {
       "name": "躁动不安 Restless",
-      "description": "<p>你的生理结构迫使你移动。长时间停留在同一处会令你极度恐惧，甚至呼吸过度。除非身处移动的载具内，只要你处于@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}，就会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧 1}，且回合结束时不会降低惊惧状态。一旦不再禁足，你的惊惧状态降低1。</p>"
+      "description": "<p>你的生理构造迫使你不停移动。在同一地点停留太久会令你感到强烈恐惧，甚至呼吸过度。除非你处于移动中的载具内，否则只要你处于@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]状态，就会陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}，且不会在你的回合结束时降低惊惧状态值。不再禁足时，你的惊惧状态值降低1。</p>"
     },
     "MdTRXNko3s5zKgEp": {
       "name": "肌肤艺术 Skin Artistry",
@@ -257,15 +257,15 @@
     },
     "NGInnZ5bj0dF1fo7": {
       "name": "情绪内敛 Contained Emotions",
-      "description": "<p>你将情绪藏在心底。生物对你进行[[/act sense-motive]]检定时承受－2环境减值。你对抗情绪效果的豁免获得＋1环境加值。若你在对抗情绪效果的豁免中掷出成功，则改为获得大成功。</p>"
+      "description": "<p>你将情绪藏在心底。其他生物对你[[/act sense-motive]]时，检定承受–2环境减值。你对抗情绪效果的豁免获得+1环境加值。你对抗情绪效果的豁免成功时，改为大成功。</p>"
     },
     "Nu6sFTIwgm6aFNKv": {
       "name": "姿态 Posture",
-      "description": "<p>你可以选择以双足姿态站立或移动，两条肢体着地、四条肢体作为手臂；也可以采用四足姿态，四条肢体着地、两条作为手臂。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]动作。</p>"
+      "description": "<p>你站立或移动时可以选择双足姿态，以两肢着地、四肢作手臂；也可以选择四足姿态，以四肢着地、两肢作手臂。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]动作。</p>"
     },
     "TqFZu441oj9dqTuv": {
       "name": "情绪感知 Emotionsense",
-      "description": "<p>你获得情绪感知，作为范围20尺的模糊感官。你能感知不具有无心智特征的生物的情绪。</p>"
+      "description": "<p>你获得范围20尺的情绪感知，这是一种不精确感官。你可以感知不具有无心智特征的生物的情绪。</p>"
     },
     "WE5XZOI2GDJjtLIH": {
       "name": "虚拟存储器 Virtual Storage",

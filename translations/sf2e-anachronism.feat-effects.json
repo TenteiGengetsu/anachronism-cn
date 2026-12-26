@@ -518,7 +518,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.iIESt0oV0vobl41N]赋予</p>\n<p>如果选择鳍足，你获得20尺游泳速度。如果选择带钩伪足，你获得20尺攀爬速度。此次变形持续10分钟。</p>"
     },
     "2xon6Q6ukZK5BXnX": {
-      "name": "效果：背靠背联结 Effect: Back to Back Bond",
+      "name": "效果：背靠背羁绊 Effect: Back to Back Bond",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.H01khd3YKhjq4Oju]赋予</p>\n<p>等级等于或低于你的生物无法夹击你。</p>"
     },
     "4CVM1CKudi7K92yN": {
@@ -598,7 +598,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.bovfLCEE0ZzoSQwZ]赋予</p>\n<p>你的战斗形态是一只异怪，具有30尺速度和30尺攀爬速度、酸蚀和毒素伤害抗力10、黑暗视觉、60尺精确嗅觉，以及一种触手无武装打击（长触及15尺），造成2d10钝击伤害外加2d6酸蚀伤害。你用触手命中一个生物后，可以花费一个动作攫抓目标。处于此战斗形态时，你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.Wt3PzHoo3BauvifP]能力。</p>"
     },
     "GsiH3fTqaDRkR52l": {
-      "name": "效果：吸收情绪 Effect: Absorb Vibe",
+      "name": "效果：吸纳氛围 Effect: Absorb Vibe",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.B7kPbNFc2xKzfuwa]赋予</p>\n<p>你获得等于来源生物等级的临时生命值。</p>"
     },
     "HEdKj6rBmmvxRWRo": {
@@ -606,7 +606,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.lTxbKyZoxEJWqHjX]赋予</p>\n<p>你获得等于来源生物等级的临时生命值。</p>"
     },
     "HK97RHpmtXVCpRKr": {
-      "name": "效果：可控狂暴 Effect: Controlled Rage",
+      "name": "效果：节制狂暴 Effect: Controlled Rage",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.Mfih4GjatO1sw2Ug]赋予</p>\n<p>你获得等于自身等级的临时生命值。你的近战打击伤害还获得+1状态加值。</p>"
     },
     "INAjtUZaCtApbpfe": {
@@ -618,7 +618,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.QYQmAFvXirWpHeC3]赋予</p>\n<p>你的察觉和意志豁免承受–1状态减值。</p>"
     },
     "IhxBLx9JmeZxiTe5": {
-      "name": "效果：协作本能 Effect: Instinctive Collaborator",
+      "name": "效果：天生合作者 Effect: Instinctive Collaborator",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.2ZPvgNZ9CfrsPWtY]赋予</p>\n<p>你援助来源生物的检定获得+2环境加值。</p>"
     },
     "JDvBWzG4ivMPPYfI": {
@@ -626,7 +626,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.1V710YUwzCDNcGfM]赋予</p>\n<p>任何触碰你、对你造成穿刺或挥砍伤害，或以近战无武装攻击命中你的生物，都会受到3d6火焰伤害。</p>"
     },
     "JNIAimpO48hgxhfN": {
-      "name": "效果：炫耀成性 Effect: Show-Off",
+      "name": "效果：爱现 Effect: Show-Off",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.TY7Jtspbyg5ALLgS]赋予</p>\n<p>你的表演检定获得+2环境加值。</p>"
     },
     "JYc2d8FHhg3t3gea": {
@@ -666,7 +666,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.pO1wkgklxp9j1taY]赋予</p>\n<p>你获得对挥砍和穿刺伤害的抗力，数值等于自身等级的一半。</p>"
     },
     "UaDoTYe6CamzrAKh": {
-      "name": "效果：不懈滚行 Effect: Relentless Roller",
+      "name": "效果：不息滚动 Effect: Relentless Roller",
       "description": "<p>你的所有速度获得+20尺状态加值，持续1轮。</p>"
     },
     "VVoZLSzfIMN0fj06": {
@@ -674,15 +674,15 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.mKKbDTcRiCzazHis]赋予</p>\n<p>你可以进行鞭挞肢体打击，造成3d6钝击伤害，属于拳斗武器组，具有擒拿和无武装特征，触及为15尺。你还可以使用拥抱世界活动。</p>"
     },
     "VhJBxcduyXuNED74": {
-      "name": "效果：轻巧分形 Effect: Fractal-Lite",
+      "name": "效果：分形小体 Effect: Fractal-Lite",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.CSAHq7DUJIKqUH3B]赋予</p>\n<p>你失去所有AC物品加值，以及护甲提供的其他一切效果和加值，并使用无甲防御的熟练等级。你获得物理伤害抗力8，且免疫精准伤害。如果你尚无飞行速度，则获得10尺飞行速度。</p>"
     },
     "W2flbcSZF5o0oPV3": {
-      "name": "效果：不恕之怒 Effect: Unforgiving Fury",
+      "name": "效果：不饶之怒 Effect: Unforgiving Fury",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.vCDJybbGPmPErHQV]赋予</p>\n<p>你获得等于自身魅力调整值的临时生命值。</p>"
     },
     "WV7zGeEKrGlL7XlH": {
-      "name": "效果：维系链接 Effect: Hold the Link",
+      "name": "效果：维系连接 Effect: Hold the Link",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.YS5Kia3d15gzwIpi]赋予</p>\n<p>你对抗心灵效果的豁免承受-1状态减值，并获得对心灵效果的弱点。</p>"
     },
     "WloLZGDERsq9JDP7": {
@@ -690,7 +690,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.pNhvzqasjOsMyxcW]赋予</p>\n<p>如果你是无心智的不死生物，你失去对心灵效果的免疫。</p>"
     },
     "XgiT7DKIXpi4L05j": {
-      "name": "效果：为倒下者奋战 Effect: Fight for the Fallen",
+      "name": "效果：为倒下者而战 Effect: Fight for the Fallen",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.xiETkup8Lwj4LWAM]赋予</p>\n<p>进行一次打击，攻击检定掷骰两次并取较好结果。</p>"
     },
     "YI60jVAgutn1YrI7": {
@@ -726,7 +726,7 @@
       "description": "<p>你失去所有AC物品加值，以及护甲提供的其他一切效果和加值，并使用无甲防御的熟练等级。你获得物理伤害抗力8，且免疫精准伤害。你无法施放法术、启动物品，或使用具有攻击或操作特征的动作。你获得等于正常飞行速度的飞行速度，且可以穿过细小裂缝。此形态持续5分钟，或直到你解消它。</p>"
     },
     "eFimVmrn9gJ9ugoH": {
-      "name": "效果：原能活力 Effect: Primal Vitality",
+      "name": "效果：原能生机 Effect: Primal Vitality",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.bRZsZmonloMTwjcE]赋予</p>\n<p>你在移动结束时获得等于自身等级的临时生命值，持续1分钟。</p>"
     },
     "ey2zSEnprAGgvrij": {
@@ -742,7 +742,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.86YwN8XwJdk2kTgQ]赋予</p>\n<p>你为武器攻击，以及会造成伤害且不具有死亡或虚能特征的法术添加非致命特征。</p>\n<p><strong>以身作则</strong> 如果来源生物的首次打击成功，其伤害获得等于你的魅力调整值的状态加值。</p>"
     },
     "g2m4vNyluDrkuZYt": {
-      "name": "效果：黏附擒握 Effect: Adhesive Grip",
+      "name": "效果：黏着抓握 Effect: Adhesive Grip",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.0z6N6876SD83JfgY]赋予</p>\n<p>当被你擒获的生物在逃脱检定中取得失败时，改为获得大失败；如果取得大成功，则改为获得成功。</p>"
     },
     "gABm4VTVRcfbv5sG": {
@@ -770,7 +770,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.z3cF7KHZKCl3LNu1]赋予</p>\n<p>你的保持平衡检定承受–2环境减值。</p>"
     },
     "lBNPZGhjrJy38W4P": {
-      "name": "效果：宽广视野 Effect: Wide Field of View",
+      "name": "效果：宽阔视野 Effect: Wide Field of View",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.JpSwlkJJtj9uo8UH]赋予</p>\n<p>你获得全域视野。</p>"
     },
     "lx8R8RLgmxIEkT04": {
@@ -810,7 +810,7 @@
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.EgclcqDiOi0CvNse]赋予</p>\n<p>每当一个生物在擒拿、推撞或摔绊你的检定中取得失败时，改为获得大失败。</p>"
     },
     "ue31mD8kFdI3AlYM": {
-      "name": "效果：汇聚烧蚀 Effect: Convergent Ablation",
+      "name": "效果：汇聚消融 Effect: Convergent Ablation",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.vcacDqeCGBqpBp4u]赋予</p>\n<p>你对触发伤害的能量类型获得等于自身等级的抗力。</p>"
     },
     "xoUfhVC7gCK716ut": {
@@ -822,7 +822,7 @@
       "description": "<p>集群变为虚体，直到其下个回合开始。它还获得对所有伤害的抗力10（力场、幽冥或精魂除外；对非魔法伤害的抗力翻倍）。处于虚体状态时，集群对未通过集群噬咬豁免的生物额外造成1d10精准伤害。</p>"
     },
     "yNCAi4KGVSur8i26": {
-      "name": "效果：老练领袖 Effect: Practiced Leader",
+      "name": "效果：老练领队 Effect: Practiced Leader",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.feats.Item.jLcgJnDgWMkD2HF3]赋予</p>\n<p>你从@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{跟随专家}获得的环境加值增加1。</p>"
     },
     "71OPOpHcFFl7pTt4": {
@@ -868,6 +868,9 @@
     "w8GL7J6aZ60bHIsh": {
       "name": "效果: 超频武器 Effect: Overclock Weapon",
       "description": "<p>由@UUID[Compendium.sf2e-anachronism.actions.Item.TgBnkipg673oarl5]赋予</p>\n<p>你在攻击掷骰上获得+1状态加值，以及在伤害在获得等于你等级一半的状态加值，向上取整。</p>"
+    },
+    "IlVz4LajxYcjwBIV": {
+      "name": "Effect: That's Not What I Heard"
     }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "label": "魔宠能力 Familiar Abilities",
+  "mapping": {
+    "name": "name",
+    "description": "system.description.value"
+  },
+  "entries": {
+    "AoZMs910sBhmdFsM": {
+      "name": "命能纽带 Vital Bond",
+      "description": "<p>你的位于你秘术纽带中的魔宠可以每分钟一次使用@UUID[Compendium.sf2e-anachronism.actions.Item.UeMHbnnaXDa3sGfG]来治疗自己或一个建立纽带的生物。</p>"
+    }
+  }
+}

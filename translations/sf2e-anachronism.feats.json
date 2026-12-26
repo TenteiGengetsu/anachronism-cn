@@ -62,11 +62,11 @@
     "Halfling": "半身人",
     "Leshy": "莱西",
     "Madrosarai": "马德罗萨莱人",
-    "Maraquoi": "马拉魁族",
+    "Maraquoi": "马拉猴人",
     "Novian": "新星族",
     "Orc": "兽人",
     "Orocoran": "奥罗科兰人",
-    "Raxilite": "拉西利特族",
+    "Raxilite": "拉希尔人",
     "Ryphorian": "雷弗瑞亚人",
     "Talphi": "鼹鼠人",
     "Trox": "卓克斯虫人",
@@ -124,13 +124,13 @@
     "Shield Ace": "盾牌王牌",
     "Vehicle Pilot": "载具驾驶员",
     "Ysoki": "鼠人",
-    "Bantrid": "班特里德人",
+    "Bantrid": "球行族",
     "Gap-Touched": "失落触碰",
     "Ijtikri": "石面鱿族",
-    "Izalguun": "伊扎尔贡人",
-    "Moyishuu": "莫伊舒人",
-    "Osharu": "奥沙鲁人",
-    "Worlanisi": "沃拉尼西人",
+    "Izalguun": "伊扎古恩",
+    "Moyishuu": "莫伊舒族",
+    "Osharu": "奥沙鲁族",
+    "Worlanisi": "沃兰人",
     "Xenometric Android": "异度仿生人",
     "Nuar": "牛尔人",
     "Cyborg": "半机械人",
@@ -1412,7 +1412,7 @@
     },
     "65j34j0yT6VaGfYT": {
       "name": "即兴表演达人 Improv Workshop",
-      "description": "<p>你的舞台经验教会了你如何在任何情况下即兴发挥，并且懂得如何将你的见解分享给他人。你获得@UUID[Compendium.pf2e.feats-srd.Item.9jGaBxLUtevZYcZO]通用专长。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.QQSO7DzeNKCWf9XW]动作。</p>"
+      "description": "<p>你的舞台经验教会了你如何在任何情况下@UUID[Compendium.pf2e.feats-srd.Item.9jGaBxLUtevZYcZO]，并且懂得如何将你的见解分享给他人。你获得即兴发挥通用专长。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.QQSO7DzeNKCWf9XW]动作。</p>"
     },
     "66KODG45fMt7N7Xu": {
       "name": "恶臭气味 Foul Fragrance",
@@ -5545,7 +5545,7 @@
     },
     "QfMqsY8ZEHPBRAAQ": {
       "name": "绍贝德人学识 Shobhad Lore",
-      "description": "<p>你对本民族的传说了如指掌。你的自然和生存成为受训。如果你在这些技能之一上自动受训（例如，来自你的背景或职业），则你改为任选一项技能受训。\n你还会获得专精绍贝德人学识（shobhad Lore）的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]通用专长。</p><hr /><p><strong>特殊</strong>如果你拥有城市绍贝德人传承，你还会获得专精鼠族学识（Ysoki Lore）的额外学识通用专长。</p>"
+      "description": "<p>你对本民族的传说了如指掌。你的自然和生存成为受训。如果你在这些技能之一上自动受训（例如，来自你的背景或职业），则你改为任选一项技能受训。你还会获得专精绍贝德人学识（shobhad Lore）的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]通用专长。</p><hr /><p><strong>特殊</strong>如果你拥有城市绍贝德人传承，你还会获得专精鼠人学识（Ysoki Lore）的额外学识通用专长。</p>"
     },
     "QicdNj8KJd0WrPzv": {
       "name": "平稳降落 Steady Descent",
@@ -6705,7 +6705,7 @@
     },
     "W5WkZTNWAh0cvxrz": {
       "name": "先祖学识 Ancestral Knowledge",
-      "description": "<p>选择一个族裔或传承。你学会该族裔或传承可选的一门新语言。你在社群技能上受训。如果你已经在社群技能上受训，则改为在另一项自选技能上受训。你同时在与该族裔或传承相关的学识技能上受训，例如仿生人学识或鼠族学识。</p><hr /><p><strong>特殊</strong>你可多次选取此专长，每次选择不同族裔或传承。</p>"
+      "description": "<p>选择一个族裔或传承。你学会该族裔或传承可选的一门新语言。你在社群技能上受训。如果你已经在社群技能上受训，则改为在另一项自选技能上受训。你同时在与该族裔或传承相关的学识技能上受训，例如学识或学识。</p><hr /><p><strong>特殊</strong>你可多次选取此专长，每次选择不同族裔或传承。</p>"
     },
     "W5wOmOJ5Y242UFNT": {
       "name": "撕裂洋流 Rip Current",
@@ -12358,8 +12358,8 @@
       "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人的打击命中你，或你尝试进行反射豁免。</p><hr /><p>危险来临时，你本能地将臂甲挡在身前。你丢下所有持握的物品；如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.I32QIsNQhioRMmjt]，则改为选择一条手臂，丢下该手臂持握的所有物品。你立即[[/act take-cover]]，并对触发此次反应的攻击获得高等掩蔽的效果。</p>"
     },
     "0HIYjYkeq3FcMyBh": {
-      "name": "再试运气 Press Your Luck",
-      "description": "<p>如今，你已经能以超凡力量掌控自身的运气，也学会了与盟友分享好运。当你能看见的一个盟友掷出你的幸运数字时，你可以将好运传递给它，将其掷骰结果改为20。这视为你使用了当日的幸运数字。</p>",
+      "name": "好运加注 Press Your Luck",
+      "description": "<p>如今，你对自身运气拥有超凡掌控，也学会了与盟友分享幸运。当一名你能看见的盟友掷出你的幸运数字时，你可以把好运传给对方，将该次结果改为20。如此做视为使用了当天的幸运数字。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12369,49 +12369,49 @@
       ]
     },
     "0IZcIdwkVArBV1G9": {
-      "name": "极宽视野（伊扎尔贡人） Widest Field of View (Izalguun)",
-      "description": "<p>你能处理足够多的视觉信息，同时观察所有方向。你永久获得全方位视觉，因此不会被夹击。此外，你可以同时向两个方向[[/act seek]]。</p>",
+      "name": "极广视野 Widest Field of View (Izalguun)",
+      "description": "<p>你能够处理足够多的视觉信息，同时看清所有方向。你永久获得全域视野，意味着你无法被夹击。此外，你可以同时向两个方向[[/act seek]]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Wide Field of View",
-          "text": "宽广视野"
+          "text": "宽阔视野"
         }
       ]
     },
     "0JrCGJWNoSKhgJAL": {
       "name": "灵魂之火 Soulfire",
-      "description": "<p>你对自身情绪与灵魂的理解大幅加深。根据当前的魂感（soulfeel）调谐，你获得额外益处。</p>\n<p><strong>愤怒：</strong>你的运动检定获得+2环境加值。</p>\n<p><strong>喜悦：</strong>你获得20尺飞行速度。</p>\n<p><strong>悲伤：</strong>你获得10尺掘穴速度。</p>\n<p><strong>惊奇：</strong>你的察觉检定获得+2环境加值。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.yKvCJEbGwZ3PaZh0]，召唤出的仆从会获得与你相同的灵魂之火益处。</p>"
+      "description": "<p>你对自身情绪与灵魂的理解显著加深。根据当前魂感调谐，你获得额外益处。</p>\n<p><strong>愤怒：</strong>你的运动检定获得+2环境加值。</p>\n<p><strong>喜悦：</strong>你获得20尺飞行速度。</p>\n<p><strong>悲伤：</strong>你获得10尺掘地速度。</p>\n<p><strong>惊奇：</strong>你的察觉检定获得+2环境加值。</p><hr /><p><strong>特殊</strong>若你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.yKvCJEbGwZ3PaZh0]，召唤的仆从会获得与你相同的灵魂之火益处。</p>"
     },
     "0NYtCN1pHUVry3tw": {
-      "name": "游泳健将 Strong Swimmer",
-      "description": "<p>无论是贾沃姆（Jhavom）的运河水道、扎斯特（Zhast）沿岸的海域，还是泥沼（Mire）浑浊的深处，你都不陌生；长期游泳也让你强健有力。你的游泳速度提高至30尺。</p>",
+      "name": "强健泳者 Strong Swimmer",
+      "description": "<p>无论是贾沃姆的运河通道、扎斯特沿岸的海洋，还是泥沼浑浊的深水，你都不陌生；长时间游泳使你强健有力。你的游泳速度增加至30尺。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a swim Speed.",
-          "text": "你具有游泳速度。"
+          "text": "你拥有游泳速度"
         }
       ]
     },
     "0P3iENvddT3MwxxJ": {
       "name": "牢固持握 Tenacious Grip",
-      "description": "<p>你的双手能牢牢握住所持的任何物品。抵抗对你进行[[/act disarm]]的检定时，你的反射DC获得+2环境加值。生物对你进行卸武检定成功时，它在后续对你的卸武尝试中只获得+1环境加值，而你用所持物品进行攻击时只承受–1环境减值。</p>"
+      "description": "<p>你的双手牢牢握住任何拿着的东西。防御[[/act disarm]]检定时，你的反射DC获得+2环境加值。生物对你卸武成功后，后续对你卸武尝试仅获得+1环境加值，而你使用所持物品的攻击也仅承受–1环境减值。</p>"
     },
     "0POzibw3YsB8kH4w": {
       "name": "伊扎尔兰猎手射击 Izalraan Hunter's Shot",
-      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>你用武器射击帮助盟友追猎。对一个向你的一名或多名盟友处于@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]{无踪}状态、但并未向你处于无踪状态的生物进行打击。如果命中目标，你便向盟友指出该生物的位置（@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{指出位置}）。</p>",
+      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>你用武器射击帮助盟友追猎猎物。选择一个对你至少一名盟友处于@UUID[Compendium.pf2e.conditionitems.Item.VRSef5y1LmL2Hkjf]状态、但对你并非无踪的生物，对其进行打击。若命中目标，你便向盟友@UUID[Compendium.pf2e.actionspf2e.Item.sn2hIy1iIJX9Vpgj]{指出}该生物。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Izalraan Izalguun heritage",
-          "text": "伊扎尔贡人的伊扎尔兰传承"
+          "text": "伊扎尔兰伊扎古恩传承"
         }
       ]
     },
     "0fYdIB6Uzd2vFgSv": {
       "name": "母语 Mother Tongue",
-      "description": "<p>你与第一世界的联系十分紧密。在社交情境中遇到精类生物时，你可以立即对其尝试进行交涉检定来[[/act make-an-impression]]，无需先交谈1分钟。此次检定承受–4环境减值。如果失败，你可以与其交谈1分钟，并在交谈结束时重新检定，而不必接受失败或大失败的结果。此外，你对抗精类的察觉检定和豁免检定均获得+2环境加值。</p>"
+      "description": "<p>你与第一世界的联系十分牢固。每当你在社交场合遇到精类生物时，都可以立刻尝试交涉检定，对该生物[[/act make-an-impression]]，而无需交谈1分钟。该检定承受–4环境减值。如果失败，你可以交谈1分钟，并在结束时重新检定，无需接受原本的失败或大失败结果。此外，你对抗精类的察觉检定与豁免都获得+2环境加值。</p>"
     },
     "0iPdHYk4m62am4Pf": {
       "name": "折光实光 Hardlight Refraction",
@@ -12422,16 +12422,16 @@
       "description": "<p>你对多元宇宙根本性质的理解，让你能够质疑其他存在的存在本身。你可以每天一次以8环神术内在法术的形式施放@UUID[Compendium.sf2e-anachronism.spells.Item.zdzeVZlKHkMAt2Rf]。</p>"
     },
     "0z6N6876SD83JfgY": {
-      "name": "黏附擒握 Adhesive Grip",
-      "description": "<p>你的黏液让你能顽强地抓牢敌人。当你对一个目标进行[[/act grapple]]检定并取得大失败时，改为获得失败结果。此外，因你而@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}的生物进行逃脱检定时，若失败则改为大失败，若大成功则改为成功。</p>"
+      "name": "黏着抓握 Adhesive Grip",
+      "description": "<p>黏性分泌物让你牢牢抓住敌人，顽强得令对方痛苦。你[[/act grapple]]目标的检定掷出大失败时，改为失败。此外，被你@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{抓住}的生物逃脱检定掷出失败时，改为大失败；掷出大成功时，改为成功。</p>"
     },
     "15v6nXEIi10i0CNI": {
       "name": "干得好！ Got 'Em",
       "description": "<p><strong>频率</strong>每轮一次</p>\n<p><strong>触发</strong>一个盟友的打击命中你“干掉他们！”的目标。</p><hr /><p>你迅速跟进正在执行的指令，在盟友成功命中你指定的目标时给予鼓励。该盟友的伤害获得等于你魅力调整值的状态加值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.73I9yj9XlxcBLXfa]{效果：干得好！}</p>"
     },
     "1GFNbkTH1oJTz8mQ": {
-      "name": "壮臂飞螅 Swoltrid",
-      "description": "<p>受协约世界其他物种的身体构造启发，你用电控机械或生物工程为自己加装了类人手臂，其强健程度甚至令世界级健美运动员汗颜。</p>\n<p>你获得第二对手臂。任何时候，你都要将其中一双手指定为当前使用的双手。你可以使用@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]动作，切换当前使用的双手。将@UUID[Compendium.sf2e-anachronism.feats.Item.EPeo604ByeeAx3AL]与@UUID[Compendium.sf2e-anachronism.feats.Item.61txGmMLr22B93cU]族裔专长加入你的标准族裔专长列表。</p>"
+      "name": "壮硕球行族 Swoltrid",
+      "description": "<p>受到协约世界其他物种身体构造的启发，你为自己加装了类人手臂。无论这些手臂采用电控机械还是生物工程，就连世界级健美运动员都会自愧不如。</p>\n<p>你获得第二对手臂。任何时刻，其中一双手被指定为当前使用的双手。你可以通过@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]动作更换当前使用的双手。将@UUID[Compendium.sf2e-anachronism.feats.Item.EPeo604ByeeAx3AL]（第10页）和@UUID[Compendium.sf2e-anachronism.feats.Item.61txGmMLr22B93cU]（第9页）加入你的标准族裔专长列表。</p>"
     },
     "1JeF84j0rJydHlLv": {
       "name": "强化嗅觉系统 Enhanced Olfactory System",
@@ -12439,15 +12439,15 @@
     },
     "1V710YUwzCDNcGfM": {
       "name": "灼热命血 Scorching Lifeblood",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你加速血液流动，为其中潜藏的魔法能量充能。在1分钟内，任何与你邻接的生物，只要接触你、对你造成穿刺或挥砍伤害，或以近战无武装攻击命中你，便受到@Damage[3d6[fire]]伤害。</p>"
+      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你加速血液流动，为其中潜藏的魔法能量充能。持续1分钟，任何与你相邻的生物，只要触碰你、对你造成穿刺或挥砍伤害，或以近战无武装攻击命中你，就会受到@Damage[3d6[fire]]伤害。</p>"
     },
     "1cXEcZndyYCzKIr8": {
       "name": "隐藏身份 Hidden Identity",
       "description": "<p>与其他拥有歌声力量者不同，你喜欢在有需要时保持低调，并因此建立了第二个身份。你的欺骗技能变为受训。如果你已在欺骗技能上受训，则改为使你选择的另一项技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.XeL6uygxW4u2vMkF]技能专长与@UUID[Compendium.sf2e-anachronism.actions.Item.9moYuimhiXJTkkkc]{轻灵偶像变身}活动。</p>"
     },
     "1gqUuNJYTrihbqzM": {
-      "name": "诡奇身法 Uncanny Wonder",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人对你的近战打击取得大失败。</p><hr /><p>你以诡异动作避开来袭的打击，令袭击者困惑分心。在你的下个回合开始前，触发此反应的生物面对任何盟友对它进行的下一次打击时，处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐于惊奇，诡奇身法的频率便为每分钟一次。</p>"
+      "name": "奇异惊奇 Uncanny Wonder",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人对你的近战打击大失败。</p><hr /><p>你为躲避来袭打击而作出的奇异动作，让攻击者困惑并分心。在你的下个回合开始之前，任意盟友下一次对触发生物进行打击时，该生物@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐为惊奇，奇异惊奇的频率就是每分钟一次。</p>"
     },
     "1tBVxuuKKyrwndTk": {
       "name": "收割者KO-1框架 Thresher KO-1 Frame",
@@ -12469,24 +12469,24 @@
       "description": "<p>你穿过战场，伏身躲到掩体后，再向敌人倾泻火力。你行走并[[/act take-cover]]。随后，你可以@UUID[Compendium.sf2e-anachronism.actions.Item.x1XORr76jCEEDJJV]、让炮塔进行一次远程打击，或让无人机进行一次打击，三者选择其一。</p>"
     },
     "2GWJstPGhxorpmPy": {
-      "name": "盗贼之尾 Thief's Tale",
-      "description": "<p>你训练尾巴进行极其精细的动作，不断练习一组见不得光的技巧，直到它们变成本能。当你尝试[[/act disable-device options=thiefs-tale]]或[[/act pick-a-lock options=thiefs-tale]]时，如果你持握的物品只有帮助解除装置或开锁的工具，你可以额外花费一个动作，用尾巴协助此次尝试。此次解除装置或开锁检定获得+2环境加值。成功或大成功时，如果该装置或锁需要不止一次成功，你获得一次额外成功。</p>",
+      "name": "贼尾传奇 Thief's Tale",
+      "description": "<p>你将尾巴训练得极其精准，反复练习一套见不得光的技巧，直至成为本能。尝试[[/act disable-device options=thiefs-tale]]或[[/act pick-a-lock options=thiefs-tale]]时，如果你持握的物品只有帮助解除装置或开锁的工具，就可以额外花费1个动作，用尾巴协助此次尝试。你在该解除装置或开锁检定上获得+2环境加值。若结果成功或大成功，而且该装置或锁需要多次成功才能处理，你额外取得一次成功。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "expert in Thievery",
-          "text": "贼活技能专家"
+          "text": "贼活专家。"
         }
       ]
     },
     "2NHwGMTOxUnt22qo": {
       "name": "元素眷顾 Elemental Favor",
-      "description": "<p>虽然你的血脉并不完全偏向夏生或冬生，你仍觉得能够将其稍稍引向其中一方，以保护自己。你获得等于你等级一半的寒冷抗力和火焰抗力。</p>",
+      "description": "<p>虽然血脉的呼唤并不完全偏向夏生或冬生，你仍能将它稍稍引向某一方来保护自己。你获得等于自身等级一半的寒冷与火焰抗力。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "liminal ryphorian heritage",
-          "text": "交季雷弗瑞亚人传承"
+          "text": "交季雷弗瑞亚人传承。"
         }
       ]
     },
@@ -12506,16 +12506,16 @@
       ]
     },
     "2ZPvgNZ9CfrsPWtY": {
-      "name": "协作本能 Instinctive Collaborator",
-      "description": "<p>合作是拉西尔（Raxil）的核心价值观，而你从小便被教导，要时刻寻找与他人协力的机会。你的协助检定获得+2环境加值，盟友协助你的检定也获得+2环境加值。</p>"
+      "name": "天生合作者 Instinctive Collaborator",
+      "description": "<p>合作是拉西尔的核心价值，你从小就被教导寻找与他人协作的机会。你的协助检定获得+2环境加值，盟友协助你的检定也获得+2环境加值。</p>"
     },
     "2m71CrdUNkOC3M4R": {
-      "name": "恪尽职守 Dutiful Adherence",
-      "description": "<p>你确保自己对任务的知识毫无疏漏。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}专长，以及所选学识的@UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{驾轻就熟}专长。当你以相关学识的驾轻就熟放弃掷骰进行技能检定时，结果为11加上熟练加值，而非10加上熟练加值。</p>"
+      "name": "尽职笃行 Dutiful Adherence",
+      "description": "<p>你确保自己对一项工作的知识万无一失。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]专长，以及所选学识的@UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]专长。使用对应学识的驾轻就熟，放弃掷骰进行技能检定时，你获得的结果为11＋熟练加值，而非10＋熟练加值。</p>"
     },
     "2tmXbHzETfp571d5": {
-      "name": "你有新邮件 You've Got Mail",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p>你拥有信息传递改造整合型LFAN（MAIL，Messaging Augmentation Integrated LFAN），能将信息转化为适合传入他人神经系统的形式，从而高效沟通。你使用LFAN向一个邻接且自愿的生物的神经系统传递信息，瞬间传达通常需要10分钟才能交流完的信息量。</p><hr /><p><strong>特殊</strong>只要你拥有MAIL，你就获得一种特殊的有限心灵感应，可以与30尺内任何与你拥有共同语言的拉西利特族进行心灵交流。</p>"
+      "name": "你有新消息 You've Got Mail",
+      "description": "<p><strong>频率</strong>每10分钟一次。</p>\n<p>你拥有消息殖装集成LFAN（Messaging Augmentation Integrated LFAN，简称MAIL），能够把信息转换成适合高效传递至神经系统的形式，迅速与他人交流。你通过LFAN把信息传入一名相邻且自愿的生物的神经系统，瞬间向目标传达通常需要10分钟才能说完的信息。</p><hr /><p><strong>特殊</strong>只要拥有MAIL，你就获得一种特殊的有限心灵感应，能够与30尺内和你共享一种语言的任意拉希尔人进行心灵交流。</p>"
     },
     "2veDSsZhDdP5qmFQ": {
       "name": "快捷键 Hotkey",
@@ -12529,12 +12529,12 @@
       ]
     },
     "2x6Ps3b4nssn2EFp": {
-      "name": "超级灵魂！ Super Soul!",
-      "description": "<p>你学会了向周围人的心灵波长敞开心扉，而不只是感受其情绪。你获得@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.N9EDgQPjWcSS6rSb]。你可以与30尺内和你拥有共同语言的生物进行心灵交流，对方也能以心灵回应。这不能让你读取它们的思想，传递的信息也不会多于正常交谈。</p>"
+      "name": "超级心灵！ Super Soul!",
+      "description": "<p>你学会了向周围人的心灵波长敞开心扉，而不只是感知他们的情绪。你获得@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.N9EDgQPjWcSS6rSb]。你可以与30尺内和你共享一种语言的生物进行心灵交流，他们也可以在心中回应。这不会让你读取他们的思想，传递的信息也不超过普通言语。</p>"
     },
     "3NPeOefin0NVSwR0": {
       "name": "足下奔袭！ Underfoot Stampede!",
-      "description": "<p>你在敌人的双腿间穿梭急转，横穿战场时将他们绊倒。行走两次，每次均须沿直线移动。你可以穿过体型至少比你大一级的生物的空间，并对你进入其空间的每个生物尝试[[/act trip]]。所有攻击都计入你的多重攻击减值，但直到完成全部攻击后，减值才会增加。在一次足下奔袭中，你只能对同一生物尝试摔绊一次。</p>"
+      "description": "<p>你在敌人的双腿之间穿行变向，疾驰过战场时将他们绊倒。行走两次，每次都沿直线移动。你可以穿过体型至少比你大一级的生物的空间，并对你进入其空间的每个生物尝试[[/act trip]]。所有攻击都计入你的多次攻击减值，但该减值直到全部攻击完成后才增加。在一次足下奔袭中，你只能对同一个生物尝试摔绊一次。</p>"
     },
     "3RZpzA9vZWiUlLYD": {
       "name": "见光识人 See Light Through You",
@@ -12571,23 +12571,23 @@
       ]
     },
     "49bv2h8APFxz1rO7": {
-      "name": "祖源之泉满溢 The Ancestral Wellspring Overflows",
-      "description": "<p>通过学习和冥想，你与祖先为你准备的丰厚馈赠建立了强大联系。凭借与祖源之泉的联结，你得以汲取数千代人的共同智慧。他们从繁星之间指引你的行动，告诉你那些仅靠自己永远无法得知的世间知识。你永久处于@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，但只能用该额外动作来@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}。</p>",
+      "name": "祖先源泉奔涌 The Ancestral Wellspring Overflows",
+      "description": "<p>通过学习与冥想，你与祖先为你准备的丰厚馈赠建立了强大联系。借助与祖先源泉的联系，你可以调用成千上万代先人的共同智慧。他们从群星之间指引你的行动，将周围世界中那些你绝无法独自得知的事告诉你。你永久处于@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态，额外动作只能用于@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Roavisha Maraquoi heritage",
-          "text": "罗阿维沙马拉魁族传承"
+          "text": "罗阿维沙马拉猴人传承。"
         }
       ]
     },
     "4GtayrDouYet2JQR": {
       "name": "完美协同 Perfect Synergy",
-      "description": "<p><strong>频率</strong>每轮一次</p>\n<p>你精通协作之道，能够将自身精力与认知能力借予他人。30尺内一个盟友获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，持续1轮。它只能用该额外动作来行走或打击。此后，该盟友对完美协同暂时免疫10分钟。</p>"
+      "description": "<p><strong>频率</strong>每轮一次。</p>\n<p>你掌握了协作的艺术，找到把自身精力与认知能力借给他人的方法。30尺内一名盟友获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]，持续1轮。该额外动作只能用于行走或打击。该盟友随后对完美协同暂时免疫10分钟。</p>"
     },
     "4eMIwgSEbmRMcSnA": {
-      "name": "泥沼跋涉者 Muck Trawler",
-      "description": "<p>只要懂得其中的诀窍，就能在深沼（Deepmarsh）浓稠浑浊的水中穿行。你忽略由沼泽和下水道造成的困难地形与不平地面。在水中战斗时，你不会因没有游泳速度而陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。如果你具有游泳速度，在水下游泳时可以忽略非魔法的困难地形，但不能忽略极难地形。</p>"
+      "name": "污水跋涉者 Muck Trawler",
+      "description": "<p>懂得诀窍的人，便能穿行深沼浓稠浑浊的水域。你忽略沼泽与下水道造成的困难地形和不稳地面。在水下战斗中，你不会因没有游泳速度而陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。如果你拥有游泳速度，则在水下游泳时忽略非魔法困难地形，但不忽略高等困难地形。</p>"
     },
     "4f8Hkqza525loIO0": {
       "name": "温度调节器 Temp-Regulators",
@@ -12599,14 +12599,14 @@
     },
     "521ZCzaxHy5836Ta": {
       "name": "沉静典范 Epitome of Calm",
-      "description": "<p>你完全掌控自己的情绪，始终保持镇定。你能化解影响自身的情绪相关效果，从而免疫情绪效果。</p>"
+      "description": "<p>你对情绪施加绝对控制，永远保持镇定。你化解所有影响自己的情绪相关效果，因而免疫情绪效果。</p>"
     },
     "58Uw1D55VWqUbHuj": {
-      "name": "压路滚行 Road Roller",
-      "description": "<p>希布（Hibb）的坡道和道路维护得极好，而你也掌握了班特里德人彼此清理道路的方法。你行走，清除经过的非魔法困难地形方格，但不能清除极难地形。该地形的成因必须能够被压碎，例如茂密灌木，或被扫开，例如杂物或碎石。</p>"
+      "name": "压路滚球 Road Roller",
+      "description": "<p>希布的坡道和道路维护得极佳，而你掌握了球行族相互清理道路的方法。你行走。对于你经过的所有非魔法困难地形方格（不包括高等困难地形），只要造成困难地形的东西可以被碾碎（如茂密灌木）或被扫开（如碎屑或瓦砾），你就将其清除。</p>"
     },
     "5BJ93lzzrlzE9bMX": {
-      "name": "共情导引 Empathic Conduit",
+      "name": "共情导体 Empathic Conduit",
       "description": "<p>你能从远处感知他人的基本情绪状态。当你@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{虚招}时，若使用@UUID[Compendium.sf2e-anachronism.feats.Item.LyIiPEmiTCejLvQa]，范围可以达到60尺，而非仅限近战触及范围。如果成功，对手面对你的近战及远程攻击时均处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>",
       "cnPrerequisites": [
         {
@@ -12621,16 +12621,16 @@
       "description": "<p>你经过训练，能够与任何人进行心灵交流。你的有限心灵感应范围增加至100尺。你可以通过有限心灵感应与没有共同语言的生物交流，并永久获得@UUID[Compendium.pf2e.spells-srd.Item.SwUiVavHKMWG7t5K]{实言术}的效果。</p>"
     },
     "5XdmUPsvbaCrg2Up": {
-      "name": "随兴之歌 Song of Whimsy",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>无论是否发声，你的表演都能引动与第一世界相同的狂放原能力量，随灵魂的情绪变化扭曲现实。掷[[/r 1d20 #Song of Whimsy]]，并查阅下表确定结果。如果结果的情绪与你当前的魂感不同，将魂感调谐至该情绪。如果效果要求豁免检定，使用你的职业DC或法术DC中较高者。</p><table border=\"1\" class=\"pf2e lost-omens\"><thead><tr style=\"text-align:center\"><th>d20</th><th>情绪</th><th>效果</th></tr></thead><tbody><tr><td>1–3</td><td>愤怒</td><td>@Template[emanation|distance:30]{30尺}内的所有敌人必须尝试进行@Check[will|against:class-spell|options:area-effect,inflicts:confused]豁免。如果失败，它们陷入@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]{困惑}，持续3轮，大失败则持续1分钟；其潜藏的怒火使它们对盟友进行的所有打击额外造成3d4持续流血伤害。</td></tr><tr><td>4–6</td><td>喜悦</td><td>你和@Template[emanation|distance:30]{30尺}内所有盟友的@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}状态值降低1，结束任何持续心灵伤害，并获得25临时生命值，持续至你的下个回合结束。</td></tr><tr><td>7–9</td><td>悲伤</td><td>@Template[emanation|distance:30]{30尺}内的所有敌人陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]状态，持续至你的下个回合结束，并且必须尝试进行@Check[will|against:class-spell|options:area-effect,inflicts:slowed]豁免。如果失败，它们陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}，持续3轮，大失败则持续1分钟。</td></tr><tr><td>10–12</td><td>惊奇</td><td>@Template[emanation|distance:30]{30尺}内的所有敌人陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}状态，持续至你的下个回合结束，并且必须尝试进行@Check[will|against:class-spell|options:area-effect,inflicts:stupefied]豁免。失败时，它们陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞2}，持续3轮，大失败则持续1分钟。</td></tr><tr><td>13+</td><td>当前魂感</td><td>选择与你当前魂感调谐对应的效果。</td></tr></tbody></table>"
+      "name": "奇想之歌 Song of Whimsy",
+      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>无论是歌唱还是其他形式的表演，你都能借此调用与第一世界相同的狂放原能，让现实随着灵魂情绪光谱中的奇想发生扭曲。掷[[/r 1d20 #Song of Whimsy]]，查阅下表确定结果。如果结果对应的情绪与你当前魂感不同，就将魂感调谐为该情绪。如果效果需要豁免，使用你的职业DC与法术DC中较高者。</p><table border=\"1\" class=\"pf2e lost-omens\"><thead><tr style=\"text-align:center\"><th>d20</th><th>情绪</th><th>效果</th></tr></thead><tbody><tr><td>1–3</td><td>愤怒</td><td>@Template[emanation|distance:30]{30尺}内所有敌人必须进行@Check[will|against:class-spell|options:area-effect,inflicts:confused]豁免。失败时，陷入@UUID[Compendium.pf2e.conditionitems.Item.yblD8fOR1J8rDwEQ]3轮（大失败时为1分钟），而其潜藏怒火使他们对盟友进行的所有打击额外造成3d4持续流血伤害。</td></tr><tr><td>4–6</td><td>喜悦</td><td>你与@Template[emanation|distance:30]{30尺}内所有盟友的@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]值降低1，终止任何持续心灵伤害，并获得25点临时生命值，持续至你的下个回合结束。</td></tr><tr><td>7–9</td><td>悲伤</td><td>@Template[emanation|distance:30]{30尺}内所有敌人陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]，持续至你的下个回合结束，并且必须进行@Check[will|against:class-spell|options:area-effect,inflicts:slowed]豁免。失败时，陷入@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢1}，持续3轮（大失败时为1分钟）。</td></tr><tr><td>10–12</td><td>惊奇</td><td>@Template[emanation|distance:30]{30尺}内所有敌人陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]，持续至你的下个回合结束，并且必须进行@Check[will|against:class-spell|options:area-effect,inflicts:stupefied]豁免。失败时，陷入@UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{呆滞2}，持续3轮（大失败时为1分钟）。</td></tr><tr><td>13+</td><td>当前魂感</td><td>选择与你当前魂感调谐相对应的效果。</td></tr></tbody></table>"
     },
     "5YRxQP7YkurtpxWs": {
-      "name": "定制滚珠 Designer Orb",
-      "description": "<p>通过调整饮食或使用殖装，你让自己的足部滚珠具备了特殊性质，同时保留原本身体的完整性和功能。你获得班特里德人的@UUID[Compendium.sf2e-anachronism.heritages.Item.4cTQ0ri7zisd80s7]{弹力滚珠}、@UUID[Compendium.sf2e-anachronism.heritages.Item.1rbl8mXRTo7Qci3j]{宝石滚珠}、@UUID[Compendium.sf2e-anachronism.heritages.Item.gKSpj4ErXFb9P95v]{磁性滚珠}或@UUID[Compendium.sf2e-anachronism.heritages.Item.TqR6MAdihjkfJdTu]{中空滚珠}传承的规则益处。这不能让你选择要求特定班特里德传承的专长，也不能让你获得要求该传承的任何益处。</p>"
+      "name": "定制球足 Designer Orb",
+      "description": "<p>无论通过调整饮食还是采用殖装，你都使球足获得了特殊性质，同时保留原本身体的完整性与功能。你获得@UUID[Compendium.sf2e-anachronism.heritages.Item.4cTQ0ri7zisd80s7]、@UUID[Compendium.sf2e-anachronism.heritages.Item.1rbl8mXRTo7Qci3j]、@UUID[Compendium.sf2e-anachronism.heritages.Item.gKSpj4ErXFb9P95v]或@UUID[Compendium.sf2e-anachronism.heritages.Item.TqR6MAdihjkfJdTu]传承的规则效果。这不会使你得以选取要求特定球行族传承的专长，也不会赋予你要求特定传承的任何收益。</p>"
     },
     "5kzu4KwtTbtaZbb1": {
-      "name": "企业斗士 Corporate Warrior",
-      "description": "<p>在当代的飞龙栖地，对抗龙族势力的战斗发生在有律师出席的董事会会议室中，而非堆满宝藏的古老巢穴里。你精通这种新式企业战争，并且至少曾与一家崔阿克斯企业交锋。你的企业学识、劳工学识和法律学识变为受训。你还获得这三项技能之一的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}技能专长。</p>"
+      "name": "企业战士 Corporate Warrior",
+      "description": "<p>在现代飞龙栖地，与巨龙势力的交锋发生在有律师参与的董事会议室，而非堆满宝藏的古老巢穴。你熟悉这种新型企业战争，曾至少与一家崔阿克斯企业交手。你的企业学识、劳工学识与法律学识变为受训，并获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]（Additional Lore）技能专长，应用于这三项技能之一。</p>"
     },
     "61t9vizmGbuISXxo": {
       "name": "亡命徒 Daredevil",
@@ -12638,11 +12638,11 @@
     },
     "64rwZGS8fKt8P5Ae": {
       "name": "黏液喷洒 Slime Spray",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你可以多费些力气，将黏液喷成@Template[type:cone|distance:15]，使该区域对非奥沙鲁人生物成为困难地形，持续1分钟。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>再多费些力气，你便能将黏液喷成@Template[type:cone|distance:15]，使该区域对非奥沙鲁生物成为困难地形，持续1分钟。</p>"
     },
     "6ijYGQdQHCdFaDmL": {
       "name": "开源研究 Open-Source Research",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>需求</strong>你拥有通讯单元，并能访问信息圈。</p><hr /><p>信息圈档案管理员奉行信息应当自由流通的信条，而你知道该去哪里查找。你@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]。大失败时，除了通常的效果外，你的通讯单元还会陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障5}状态。</p>",
+      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>需求</strong>你拥有@UUID[Compendium.sf2e-anachronism.equipment.Item.fClhrG92Zi4k14Hq]，并能访问信息圈。</p><hr /><p>信息圈档案管理员奉行信息应当自由流通的信条，而你知道该去哪里查找。你@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]。大失败时，除了通常的效果外，你的通讯单元还会陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]{故障5}状态。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12652,45 +12652,45 @@
       ]
     },
     "6kbbIw9mwZQcvXEl": {
-      "name": "血脉源泉 Sanguine Wellspring",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你将一部分血脉力量导入施法能力，为其提供支持。你恢复1聚能点，但不能超过通常的上限。</p>",
+      "name": "血能源泉 Sanguine Wellspring",
+      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你将一部分血液力量引入施法能力，为其提供支持。你恢复1点聚能点，但不能超过通常上限。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a focus pool and a spellcasting class feature that grants arcane spells.",
-          "text": "你具有聚能池，以及提供奥术法术的施法职业能力。"
+          "text": "你拥有聚能池，以及赋予奥术法术的施法职业特性。"
         }
       ]
     },
     "6tRpxC2R9SMPPVVe": {
       "name": "庇护黏液 Sheltering Mucous",
-      "description": "<p>你用厚厚的黏液填满护甲的缝隙，使自己感觉更加舒适。穿着护甲睡觉不会使你陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}状态。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.DQSW4YEotxrLJIEl]{黏液喷涌}反应。</p>"
+      "description": "<p>你以浓稠黏液填满护甲的各处缝隙，使穿着更加舒适。你穿着护甲睡眠不会@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.DQSW4YEotxrLJIEl]反应。</p>"
     },
     "6wp71q9ugeKF6Lmm": {
       "name": "泥沼追踪者 Mire Tracker",
-      "description": "<p>如果你能在泥沼（Mire）恶臭且不断变化的沼泽中追踪目标，便足以跻身银河最优秀的追踪者之列。你获得用于沼泽和下水道的@UUID[Compendium.pf2e.feats-srd.Item.4tTkRyOQ0VuRBac3]{地形专家}专长，并且在沼泽或下水道中时，可以全速移动并[[/act track]]。</p>",
+      "description": "<p>若你能在泥沼地区恶臭而不断变化的沼泽中追踪目标，就足以跻身星系最优秀的追踪者之列。你获得适用于沼泽与下水道的@UUID[Compendium.pf2e.feats-srd.Item.4tTkRyOQ0VuRBac3]（Terrain Expertise）专长，而且在沼泽或下水道中，可以一边以全速移动，一边[[/act track]]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Survival",
-          "text": "生存技能受训"
+          "text": "生存受训"
         }
       ]
     },
     "7KTmO5ZTMfrGDfms": {
       "name": "滑翔 Glide",
-      "description": "<p>你展开强健的翼膜，以精确控制的节奏拍动有力的手臂，制造足够的升力，使自己腾空。你获得20尺飞行速度。</p>",
+      "description": "<p>你展开强韧的翼膜，以精确控制的节奏拍动有力的双臂，产生足以托起身体的升力。你获得20英尺飞行速度。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Patagi Maraquoi heritage",
-          "text": "帕塔吉马拉魁族传承"
+          "text": "帕塔吉马拉猴人传承。"
         }
       ]
     },
     "7X1B7kyAjuDUj4VT": {
-      "name": "俯冲突袭 Dive Bomb",
-      "description": "<p>训练有素的马拉魁猎手可以从任何栖身处向任何方向扑向猎物。你[[/act high-jump]]、[[/act long-jump]]或通过[[/act maneuver-in-flight]]，以你的飞行速度@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}。如果你至少移动了10尺，并在与目标邻接的方格中结束移动，进行一次近战打击，或尝试[[/act shove]]该目标。如果你的跳高运动检定大成功，或飞行机动特技检定成功，目标面对此次攻击时处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
+      "name": "俯冲轰击 Dive Bomb",
+      "description": "<p>训练有素的马拉猴人猎手可以从任何栖身处向任意方向扑向猎物。你[[/act high-jump]]、[[/act long-jump]]，或以[[/act maneuver-in-flight]]按你的@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]速度飞行。如果你移动了至少10英尺，并在目标相邻方格结束移动，则进行一次近战打击，或尝试[[/act shove]]该目标。如果你的跳高运动检定掷出大成功，或飞行机动的特技检定掷出成功，目标对这次攻击@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>"
     },
     "7cMAY8OsAyNUrOha": {
       "name": "电磁脉冲 Electromagnetic Pulse",
@@ -12698,23 +12698,23 @@
     },
     "7fr2AHZ8Su2hHRnC": {
       "name": "短跑健将 Sprinter",
-      "description": "<p>多年来，你在仙人掌般的植物间穿行、攀上夸什树（kvash）扭曲盘结的树干、跃过巨大裂谷，如今这些经历终于有了回报。你的速度增加5尺。</p>"
+      "description": "<p>多年穿梭于仙人掌状植物之间、攀爬克瓦什树扭曲多节的树干、跃过巨大裂谷的经历有了回报。你的速度增加5英尺。</p>"
     },
     "7jY7TAUB69Nc3cav": {
-      "name": "耐用型IMAS Durable IMAS",
-      "description": "<p>你调整了IMAS，使其更能承受压力。对抗会使你陷入@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}状态或使你速度承受减值的效果时，你的豁免检定获得+1环境加值，包括会使你被压制的效果。</p>"
+      "name": "耐用IMAS Durable IMAS",
+      "description": "<p>你调整了IMAS，使其更能承受压力。对抗使你@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]或给予速度减值的效果时，豁免获得+1环境加值，包括使你被压制的效果。</p>"
     },
     "7nVDeDMKRPxRdiei": {
       "name": "改造同步 Modification Synchronization",
       "description": "<p><span class=\"action-glyph\">F</span>至<span class=\"action-glyph\">1</span></p>\n<p><strong>频率</strong>每10分钟一次</p><hr /><p>你与殖装几乎完美地融合，能够以超乎寻常的速度和精确度作出反应。启动一个当前植入你体内的殖装。如果该殖装通常需要1个动作来启动，改造同步便是一个自由动作。如果通常需要2个动作来启动，改造同步便是1个动作。例如，启动@UUID[Compendium.sf2e-anachronism.equipment.Item.ejsPnjUVXf2TJgeD]{商用型龙喉腺体}来吐息是自由动作，启动@UUID[Compendium.sf2e-anachronism.equipment.Item.aXZPaqzYOrY9fVjh]{商用型异心魔眼}来凝视则需要1个动作。</p>"
     },
     "7qTp8NEn3WGbwzzo": {
-      "name": "熟练的专业人士 Practiced Professional",
-      "description": "<p>你对细节的关注使你在领域内脱颖而出，即使在最危急的时刻，也能自然而然地完成工作。获得你选择的一项技能的@UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{驾轻就熟}专长。使用具有专业特征的武器攻击时，如果该专业特征对应的技能也是你具有驾轻就熟的技能，你的攻击检定获得+1环境加值。</p>"
+      "name": "老练专家 Practiced Professional",
+      "description": "<p>你对细节的关注使你在自己的领域中出类拔萃，即便在最危急的时刻，工作本领也能自然而然地发挥出来。你为一项自选技能获得@UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]专长。若一件武器的专业特征对应的技能，是你拥有驾轻就熟的技能，你用该武器攻击时，攻击检定获得+1环境加值。</p>"
     },
     "7tkbkP5gfbiDRlqk": {
       "name": "借过！ Coming Through!",
-      "description": "<p>你全速绕过敌人。</p>\n<p>你的特技技能变为受训。如果你会自动在特技技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。你可以对任意数量的敌人[[/act tumble-through]]，而非只能对一个敌人。只有在穿越敌人空间的翻滚穿越特技检定大失败时，或剩余速度不足以完全穿过其空间时，你的移动才会结束。翻滚穿越失败仍会触发反应。</p>"
+      "description": "<p>你全速绕行于敌人之间。</p>\n<p>你的特技变为受训。如果你会自动变为特技受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你可以[[/act tumble-through]]穿过任意数量敌人的空间，而非仅限一个。只有在翻滚穿过敌人占据的空间时特技检定大失败（或剩余速度不足以完全穿过其空间），你的移动才会结束。翻滚失败仍会触发反应。</p>"
     },
     "86s64k7sH45Sr6Lh": {
       "name": "和平卫士军械 Peacekeeper’s Armory",
@@ -12743,18 +12743,18 @@
       ]
     },
     "8QKaQ9tz7X0p5dDy": {
-      "name": "三连跳 Triple Jump",
-      "description": "<p>你能在敌人间接连跳跃，而不必落地。你不再每回合只能对一个生物[[/act shove]]或[[/act trip]]一次；对于你用作@UUID[Compendium.pf2e.feats-srd.Item.X8iSUF1m0eezmrjs]{弹墙跳}墙面的生物，你每回合可以推撞、打击或摔绊至多三次，但每轮只能对同一生物进行一次。</p>",
+      "name": "三级跳 Triple Jump",
+      "description": "<p>你可以在敌人之间跳跃，完全不必落地。原本每回合只能如此[[/act shove]]或[[/act trip]]一次；现在，每回合你可以对用作@UUID[Compendium.pf2e.feats-srd.Item.X8iSUF1m0eezmrjs]借力墙壁的生物进行总共至多三次推撞、打击或摔绊，但每轮对每个生物只能一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "legendary in Athletics",
-          "text": "运动技能传奇"
+          "text": "运动传奇"
         },
         {
           "index": 1,
           "expected": "Follow the Bouncing Maraquoi",
-          "text": "追随蹦跳的马拉魁人"
+          "text": "追上蹦跳的马拉猴人"
         }
       ]
     },
@@ -12763,8 +12763,8 @@
       "description": "<p><strong>频率</strong> 每轮一次</p>\n<p><strong>需求</strong> 你与具有故障状态的生物、危害或物品相邻</p><hr /><p>你懂得如何操纵高科技程序与复杂机械中的错误，从而放大或减轻由此产生的故障。你能将需求目标的故障状态的数值增加或降低1点。</p><hr /><p><strong>特殊</strong> 若你具有维修型SRO传承，则能对至多30尺远的目标使用操纵故障。</p>"
     },
     "8WhINLRVJsFFetLc": {
-      "name": "保命魔法 Life Preserver",
-      "description": "<p>与生俱来的防护魔法源泉保护你免受突发环境危险。你可以每天一次以3环原能内在法术的形式施放@UUID[Compendium.sf2e-anachronism.spells.Item.ShwUELLERVMtdjwE]。你只能以自身为目标，但持续时间增加至10分钟。</p>"
+      "name": "生命守护 Life Preserver",
+      "description": "<p>与生俱来的防护魔力源泉，保护你免受意外的环境危险。你可以每天施放一次@UUID[Compendium.sf2e-anachronism.spells.Item.ShwUELLERVMtdjwE]，作为3环原能内在法术。你只能以自己为目标，但持续时间增加至10分钟。</p>"
     },
     "8aNP2zwc132PhkWF": {
       "name": "迷宫心智 Labyrinthine Mind",
@@ -12772,7 +12772,7 @@
     },
     "8j6Zv5xqn4ZG105l": {
       "name": "心能解放 Loosed Psychic",
-      "description": "<p>在血脉的推动下，你的心能潜力进一步扩展。选择一个1环异能法术和一个2环异能法术。你可以每天各施放一次，将其作为异能内在法术。</p>",
+      "description": "<p>在血液的推动下，你的心灵潜能不断扩展。选择一道1环异能法术和一道2环异能法术。你可以将它们作为异能内在法术，每道每天各施放一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12783,7 +12783,7 @@
     },
     "8tgfcqoK69RYv9gh": {
       "name": "程序员 Programmer",
-      "description": "<p>你能编写计算机程序。你可以使用计算机@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{赚取收入}，为客户编写应用程序。你也可以制造具有虚拟特征的物品。你可以使用程序员来制造没有虚拟特征的科技物品，但至多只能承担相当于该物品成本四分之一的原材料成本；剩余的制造工作必须由使用手艺技能的人完成。</p>",
+      "description": "<p>你能编写计算机程序。你可以使用计算机@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{赚取收入}，为客户编写应用程序。你也可以@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]具有虚拟特征的物品。你可以使用程序员来制造没有虚拟特征的科技物品，但至多只能承担相当于该物品成本四分之一的原材料成本；剩余的制造工作必须由使用手艺技能的人完成。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12794,7 +12794,7 @@
     },
     "9BIfqhTLrgsMQ2Bx": {
       "name": "延时解除 Delayed Disable",
-      "description": "<p>你的破坏会在适当时机生效。你@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{解除装置}时，可以将装置失效的时间延后至多24小时，或延后至有人尝试使用该装置时。通常情况下，其他生物只有使用[[/act seek]]动作，以察觉检定对抗你的贼活DC，才有机会发现装置已经被破坏。如果你的解除装置贼活检定大成功，其他生物便无法发现装置将会失效，而且你可以安全地启动该装置，而不会触发或结束延时解除的效果。</p>",
+      "description": "<p>你的破坏会在适当时机生效。你@UUID[Compendium.pf2e.actionspf2e.Item.cYdz2grcOcRt4jk6]{解除装置}时，可以将装置失效的时间延后至多24小时，或延后至有人尝试使用该装置时。通常情况下，其他生物只有使用@UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]动作，以@Check[perception|against:thievery|traits:action:seek]检定对抗你的贼活DC，才有机会发现装置已经被破坏。如果你的解除装置贼活检定大成功，其他生物便无法发现装置将会失效，而且你可以安全地启动该装置，而不会触发或结束延时解除的效果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12804,23 +12804,23 @@
       ]
     },
     "9ETgzl8CPIJ5NjAA": {
-      "name": "共振回响 Shared Reverb",
-      "description": "<p><strong>触发</strong>你受到心灵伤害，或对抗一个心灵效果的豁免失败。</p><hr /><p>你的锥角建立的联系是双向的，这使你容易受到心能攻击，但你可以将这种弱点化为武器。触发此次反应的效果来源受到等于你心灵伤害弱点值的心灵伤害。</p>"
+      "name": "共享回响 Shared Reverb",
+      "description": "<p><strong>触发</strong>你受到心灵伤害，或对心灵效果的豁免失败。</p><hr /><p>锥角建立的联系是双向的，虽让你容易受到心灵攻击，你也能把这种弱点化为武器。触发效果的来源受到等于你心灵伤害弱点的心灵伤害。</p>"
     },
     "9Fuu4Kn0ZXpJaqmo": {
       "name": "夏生觉醒 Summerborn Awakening",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你的物种有许多生理特征取决于季节变化，而你可以利用这种原始联系。你加速周围的变化，引动原能力量，让附近草木繁茂。在接下来1分钟内，每当你快步或行走时，你在移动中离开的每个方格都会成为困难地形，持续10分钟。</p>",
+      "description": "<p><strong>频率</strong>每天一次。</p><hr /><p>你的族人生理机能深受季节更替影响；你唤起这种原初联系，加速周遭的季节变化，以原能力量让附近草木繁茂。接下来1分钟内，每次你快步或行走，都会让移动时离开的每一格变成困难地形，持续10分钟。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "summerborn ryphorian heritage",
-          "text": "雷弗瑞亚人的夏生传承"
+          "text": "夏生雷弗瑞亚人传承。"
         }
       ]
     },
     "9lHEjX0zJPEWWIlX": {
       "name": "染血攻击 Blood-Tinged Attack",
-      "description": "<p>你将一部分血液导入武器，强化下一次打击。在你的回合结束前，第一次成功以打击命中一个生物时，该目标便染上你的血液，持续1分钟。你的法术只要以任何染有你血液的生物为目标，射程便加倍。此外，你无需视线便能以法术指定它们为目标，但仍然需要效果线。</p><hr /><p><strong>特殊</strong>如果你正在受到持续流血伤害，染血攻击便是一个自由动作。</p>"
+      "description": "<p>你将一部分血液引入武器，强化下一次打击。在本回合结束前，你第一次成功打击一个生物时，目标会沾染你的血液，持续1分钟。你以任何沾染你血液的生物为目标施放的法术，其射程翻倍。此外，你用法术以其为目标时不需要视线，但仍需要效果线。</p><hr /><p><strong>特殊</strong>如果你正在受到持续流血伤害，染血攻击为自由动作。</p>"
     },
     "9vudQCqUoiIhz30E": {
       "name": "蔑视过往 Defy the Past",
@@ -12864,8 +12864,8 @@
       ]
     },
     "AYVY1hHtokfVvm00": {
-      "name": "强效怒意释放 Greater Unleashed Anger",
-      "description": "<p>你磨炼怒意，使其能够长时间维持，助你在激战中击败敌人。你的@UUID[Compendium.sf2e-anachronism.feats.Item.SAkw1zr6z8PKV3ZF]持续10分钟，无需维持。处于此形态时，你的触及范围增加5尺。</p>",
+      "name": "怒意长燃 Greater Unleashed Anger",
+      "description": "<p>你磨炼怒意，使其长久不散，助你在激战中击败敌人。你的@UUID[Compendium.sf2e-anachronism.feats.Item.SAkw1zr6z8PKV3ZF]持续10分钟，无需维持。处于此形态时，你的触及增加5英尺。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12884,7 +12884,7 @@
     },
     "At6rmMx9pOT3zZeZ": {
       "name": "伸展打击 Stretchy Strike",
-      "description": "<p>你的身体结构具有一定弹性，能够用来攻击原本恰好在触及范围之外的敌人。直到你的下个回合开始，你的无武装攻击及持用的近战武器获得10尺触及范围。对触及范围内的一个生物进行一次近战打击。</p>"
+      "description": "<p>你的身体构造具有一定柔韧性，可以用来攻击原本刚好够不到的敌人。你的无武装攻击与持用的近战武器获得10尺触及，持续至你的下个回合开始。对你触及范围内一个生物进行一次近战打击。</p>"
     },
     "Av2O9p1vv6tfSVek": {
       "name": "牺牲外壳（拾荒蜗族） Sacrificial Shell (Gnarefuroid)",
@@ -12903,8 +12903,8 @@
       "description": "<p>你在巨型都市中长大，习惯了大城市的喧嚣、繁忙与人群。你的特技技能变为受训，并获得@UUID[Compendium.sf2e-anachronism.feats.Item.lqdeHNRyaa2EfXXG]技能专长。</p>"
     },
     "B7kPbNFc2xKzfuwa": {
-      "name": "吸收情绪 Absorb Vibe",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你接触一个朋友并集中精神，将负面影响其情绪的有害效果吸入自身。使用你的察觉调整值尝试进行@Check[perception|options:counteract]{反制}检定，反制环级等于你等级的一半，向上取整。如果成功，目标获得等于你等级的临时生命值，持续等于你魅力调整值的轮数，最少1轮。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.GsiH3fTqaDRkR52l]{效果：吸收情绪}</p><hr /><p><em>SFS注：</em>就本专长而言，“负面影响其情绪的有害效果”指“影响目标的一个情绪效果，或以下状态之一：@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃跑}”。</p>"
+      "name": "吸纳氛围 Absorb Vibe",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>通过触碰朋友并集中精神，你可以吸收正对其情绪造成负面影响的有害效果。进行一次@Check[perception|options:counteract]{反制}检定，使用你的察觉调整值，反制环级等于你等级的一半（向上取整）。如果成功，目标获得等于你等级的临时生命值，持续轮数等于你的魅力调整值（最少1轮）。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.GsiH3fTqaDRkR52l]{效果：吸收情绪}</p><hr /><p><em>SFS注：</em>就本专长而言，“负面影响其情绪的有害效果”指“影响目标的一个情绪效果，或以下状态之一：@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}、@UUID[Compendium.pf2e.conditionitems.Item.sDPxOjQ9kx2RZE8D]{逃跑}”。</p>"
     },
     "BB8y8vhZMeDPxG4h": {
       "name": "额外肢体 Additional Limbs",
@@ -12922,32 +12922,32 @@
       ]
     },
     "BSi9B7rwMqDVSChR": {
-      "name": "俯身疾行 Drop and Move",
-      "description": "<p><strong>需求</strong>你处于双足姿态。</p><hr /><p>你能借助转换姿态的动量，迅速奔入战斗。你@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}，从双足变为四足，并行走至多你的速度。</p>"
+      "name": "伏身疾行 Drop and Move",
+      "description": "<p><strong>需求</strong>你处于双足姿态。</p><hr /><p>你借助变换姿态的动量，迅速奔入战场。你通过@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]从双足变为四足，然后行走至多等于你速度的距离。</p>"
     },
     "BbKZPeqBRo7w4Zer": {
-      "name": "多黏液奥沙鲁人 Slimy Osharu",
-      "description": "<p>你分泌的黏液比大多数奥沙鲁人更多。@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]{黏液喷射}不再有频率限制。此外，你可以以自由动作使用黏液喷射，但以自由动作使用后，1分钟内不能再次使用黏液喷射。</p>"
+      "name": "多黏奥沙鲁 Slimy Osharu",
+      "description": "<p>你比多数奥沙鲁族分泌更多黏液。@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]不再有频率限制。此外，你可以用自由动作黏液喷射，但如此使用后，1分钟内不能再次使用黏液喷射。</p>"
     },
     "BdAAZgzwcNwjNmML": {
       "name": "吸血 Drain Blood",
       "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你触及范围内的一个生物正在受到持续流血伤害，或处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}、@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}、@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}状态，或自愿接受。</p><hr /><p>你将口器刺入符合需求的生物体内，吸食其血液。尝试进行@Check[athletics|against:fortitude]检定，对抗目标的强韧DC。如果目标处于麻痹、失去意识状态，或自愿接受，你自动在此检定中成功，但仍需掷骰以判断是否大成功。成功时，该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失1}，大成功时则为@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失2}；你获得等于目标等级的临时生命值，持续10分钟。</p>"
     },
     "BsvBldgJcViD0YMi": {
-      "name": "重新组装 Put it Back Together",
-      "description": "<p>当外来科技开始涌入马拉塔时，勤勉的马拉魁人并没有照单全收，而是想弄清其运作原理。你喜欢拆开新玩具，看看它们如何运作；但与大多数人不同，你总能把它们重新装好。你的手艺技能变为受训。如果你会自动在手艺技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。你从拥有的物品逆向推导并@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]{制作}配方时，手艺检定获得+2环境加值。</p>"
+      "name": "重新装好 Put it Back Together",
+      "description": "<p>外来科技开始涌入马拉塔时，勤勉的马拉猴人并未只是接受它们，而是想弄懂它们如何运作。你喜欢拆开新玩具，看看里面的机关——但与多数人不同，你总能把它们重新装好。你的手艺技能变为受训。如果你会自动获得手艺受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。当你通过逆向工程，依据自己拥有的物品@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]配方时，手艺检定获得+2环境加值。</p>"
     },
     "CSAHq7DUJIKqUH3B": {
-      "name": "轻巧分形 Fractal-Lite",
-      "description": "<p><strong>频率</strong>每天一次。</p><hr /><p>你重新设计了自己的身体与装备，使其能够分解成更小的部分，如同蒲公英种子，或拉西利特族高恩（Gowan）星舰中那些能够让整艘星舰分离成许多独立小船的精巧连接。</p>\n<p>在此状态下，你变得无定形。你失去所有AC物品加值，以及护甲提供的所有其他效果与加值，并使用无甲防御熟练度。你获得物理伤害抗力8，并免疫精准伤害。你不能施法、启动物品，或使用具有攻击或操作特征的动作。如果你尚无飞行速度，便获得10尺飞行速度；你还可以穿过微小裂缝。你可以用一个单动作重新组装身体与装备。如果5分钟后你仍未重组，安全协议会自动启动，将你复原。</p>"
+      "name": "分形小体 Fractal-Lite",
+      "description": "<p><strong>频率</strong>每天一次。</p><hr /><p>如同蒲公英种子，或让拉希尔人高恩（Gowan）星舰拆分成许多小型独立舰船的精巧连接结构，你对身体与装备进行了设计，使其能够分解成更小的部分。</p>\n<p>在此状态下，你没有固定形体。你失去AC的所有物品加值，以及护甲给予的其他一切效果与加值，改用无甲防御熟练等级。你获得物理伤害抗力8，并免疫精准伤害。你无法施法、激活物品或使用具有攻击或操作特征的动作。若尚无飞行速度，你获得10尺飞行速度。你还能穿过细小缝隙。你可以用一个动作重新组合身体与装备。若5分钟后仍未重组，安全规程会自动启动，将你复原。</p>"
     },
     "CdJra07tcK7H48fC": {
       "name": "攀车滑行 Skitching",
-      "description": "<p><strong>需求</strong>你至少有一只空手。</p><hr /><p>虽然你无法像大多数载具那样迅速加速，但可以抓住它们跟上其速度。尝试进行@Check[acrobatics|against:ac]或@Check[athletics|against:ac]检定，DC等于载具的AC。成功时，你抓住该载具，在其移动时与之保持邻接，并且无需额外检定便能@UUID[Compendium.pf2e.actionspf2e.Item.bG91dbtbgOnw7Ofx]{搭乘}该载具。你随时可以松开载具，无需花费动作；如此做时，你的陆地速度获得等于该载具速度的环境加值，持续至你的下个回合结束。每当你的移动距离超过不计此加值时的陆地速度，你必须成功通过一次强韧豁免，否则便会失控，沿直线移动至多你的陆地速度。</p>"
+      "description": "<p><strong>需求</strong>你至少有一只空闲手。</p><hr /><p>虽然你无法像大多数载具那样迅速加速，但可以抓住载具跟着它前进。进行一次@Check[acrobatics|against:ac]或@Check[athletics|against:ac]检定，DC等于载具的AC。成功时，你抓住载具，在其移动时保持与它相邻，并且可以无需额外检定便@UUID[Compendium.pf2e.actionspf2e.Item.bG91dbtbgOnw7Ofx]载具。你可以随时放手，无需花费动作；若如此做，你的陆地速度获得等于载具速度的环境加值，持续至你下一回合结束。每当你的移动距离超过未计入此加值的陆地速度时，你必须成功通过一次强韧豁免，否则就会失去控制，沿直线移动至多等于陆地速度的距离。</p>"
     },
     "CfMyKGicoWulfyoU": {
-      "name": "就地搭建 Improvised Construction",
-      "description": "<p>即使环境发生了变化，你仍善于将其为己所用：抓起身边的东西，制作自己的工具、庇护所，以及此刻所需的防护。别人还在费力寻找躲避敌方火力的掩体时，你已能用最简陋的材料拼出安全之所。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.9S5mBcJujWOYCE6j]通用专长。如果在自然环境中搭建路障，它会在两回合后散架，而非在你的下个回合结束时散架。</p>"
+      "name": "临机构筑 Improvised Construction",
+      "description": "<p>即使周围环境发生了变化，你仍然擅长让它为己所用：抓起手边的东西，制作工具、搭建庇护所，或像现在这样构筑防护。别人可能苦于找不到掩体躲避敌方火力，你却能用最贫乏的物资拼凑出安全所在。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.9S5mBcJujWOYCE6j]通用专长。若你在自然环境中修筑路障，它会在两个回合后散架，而非在你下个回合结束时。</p>"
     },
     "CwMvDAe4c0BWXGWi": {
       "name": "武器支架 Weapon Mount",
@@ -12958,8 +12958,8 @@
       "description": "<p>为了提高生存几率，你安装了视觉传感器，能提供周围环境的360度视野。你不会由于生物对你进行夹击而陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]状态。</p>"
     },
     "D5JKOzVkwoyXJ0gd": {
-      "name": "抗神意志 Anti-Theist Resistance",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你对抗一个神术法术或效果的豁免失败或大失败。</p><hr /><p>你对卡德瑞卡（Kadrical）神的抵抗，表现为对神圣影响的强大韧性。你重掷触发此次反应的豁免，并使用第二次结果。</p>",
+      "name": "拒神抗力 Anti-Theist Resistance",
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你对抗神术法术或效果的豁免失败或大失败。</p><hr /><p>你对卡德瑞卡的抗拒化为强大的韧性，使你能抵御神力影响。你重骰触发豁免，并使用第二次结果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -12980,24 +12980,24 @@
       ]
     },
     "DEuIMGGhC8p10OpN": {
-      "name": "奔驰持握 Galloping Grip",
-      "description": "<p>你已经掌握以四肢移动、同时用中间的双手握住物品或武器的技巧。处于四足姿态时，中间的每条肢体仍可持握一件轻负载物品或武器。在你用@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}恢复双足姿态前，不能将这些手指定为当前使用的双手。</p>",
+      "name": "奔行持握 Galloping Grip",
+      "description": "<p>你已熟练掌握以四肢移动，同时用中间的双手握住物品或武器的技巧。处于四足姿态时，你中间的每条肢体仍可以拿着一件轻量的物品或武器。在通过@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]回到双足姿态前，你不能将这双手指定为当前使用的双手。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You don't have the Consistently Quadrupedal feat.",
-          "text": "你没有始终四足专长。"
+          "text": "你没有惯于四足专长。"
         }
       ]
     },
     "DIF3A518afXDU2lt": {
-      "name": "惊人毅力 Incredible Tenacity",
-      "description": "<p>随着人生历练增长，你认真肩负起坚毅劳动者的职责，而血脉涌动，为你履行职责提供支持。你使用@UUID[Compendium.sf2e-anachronism.actions.Item.NAqdTW3tC0eqGiIq]{马德罗萨莱坚韧}的频率改为每小时一次，而非每天一次。</p>",
+      "name": "惊人坚韧 Incredible Tenacity",
+      "description": "<p>随着人生历程推进，你将坚守岗位的劳动者这一角色牢记于心，血脉也涌动起来，支持你履行职责。你可以每小时使用一次@UUID[Compendium.sf2e-anachronism.actions.Item.NAqdTW3tC0eqGiIq]，而非每天一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Teal-blooded Madrosarai heritage",
-          "text": "马德罗萨莱人的青血传承"
+          "text": "蓝绿色血马德罗萨莱人传承"
         }
       ]
     },
@@ -13013,20 +13013,20 @@
       ]
     },
     "DVn7pg3awMLiQbc6": {
-      "name": "永远警觉 Ever Vigilant",
-      "description": "<p>额外的一组眼睛让你能不断留意周围。你不会因等级不高于你的生物夹击你，而对其处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
+      "name": "常保警觉 Ever Vigilant",
+      "description": "<p>额外的一对眼睛让你能持续留意周围。面对等级不高于你的夹击生物，你不会因夹击而@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>"
     },
     "DYvrQFWnbTbBv67k": {
-      "name": "职责训练 Dedicated Training",
-      "description": "<p>你确保自己能尽力履行分派的职责，无论是为了维尔图姆（Virtuum）还是自己。你获得一个所属职业的1级职业专长。你必须满足前置条件，但可以在角色创建过程的较晚阶段选择该专长，以确定你满足哪些前置条件。</p>"
+      "name": "专注训练 Dedicated Training",
+      "description": "<p>无论是为卓越国还是为自己，你都确保尽职尽责、全力以赴地完成分派的职责。你获得一个所属职业的1级职业专长。你必须满足先决条件，但可以在创建角色流程中稍后再选择该专长，以确定自己满足哪些先决条件。</p>"
     },
     "DmW9oGoMGKMkvlXO": {
       "name": "机械韧性 Mechanical Resilience",
       "description": "<p>你的机械身躯比其他活物更能抵御疾患。你在对抗疾病、毒素和辐射的豁免检定中获得+1点环境加值。</p>"
     },
     "DxjezFKQ2YlQUy7F": {
-      "name": "锥角精通 Horn-Cone Mastery",
-      "description": "<p>你的锥角变得敏锐得多，终于在某种程度上接近先祖仅凭心能便可狩猎的能力，能够极其精确地追踪有思想生物的位置。你的思想感知变为精确感官。</p>",
+      "name": "锥角大师 Horn-Cone Mastery",
+      "description": "<p>你的锥角变得敏锐得多，终于多少重现祖先仅凭心灵掌控便能狩猎的本领，能极其准确地追踪有思维生物的位置。你的思维感知变为精确感官。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13036,19 +13036,19 @@
       ]
     },
     "DzpEFWD2H6IXIkCf": {
-      "name": "通晓动物语言 Fluent in Critter",
-      "description": "<p>你痴迷于动物以及与它们沟通，通过无数视频、录音与亲身经历的记述，磨炼与动物交谈的能力。当你对动物进行交涉检定来[[/act make-an-impression]]或提出[[/act request]]时，掷骰两次并取较好的结果。</p>",
+      "name": "精通兽语 Fluent in Critter",
+      "description": "<p>你痴迷于动物及与它们沟通，观看、收听和阅读了无数视频、录音与亲历者的叙述，以磨炼同它们交谈的本领。当你通过交涉检定向动物[[/act make-an-impression]]或提出[[/act request]]时，掷骰两次并取较好的结果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Creature Speech (animal)",
-          "text": "生物语言（动物）"
+          "text": "生物交谈（动物）。"
         }
       ]
     },
     "EQ0LOA1TTAv82qsJ": {
       "name": "快速点火 Quick Starter",
-      "description": "<p>你驾驶载具时，仿佛正急着把它偷走。对未受控载具进行掌控所需的动作数减少一。如果动作数因此降为零，你可以以自由动作掌控。此外，你获得@UUID[Compendium.sf2e-anachronism.actions.Item.5q9ueI3PtkhSJBRz]{全速前进！}动作。</p>",
+      "description": "<p>你驾驶载具时，仿佛正急着把它偷走。对未受控载具进行@UUID[Compendium.pf2e.actionspf2e.Item.yh9O9BQjwWrAIiuf]所需的动作数减少一。如果动作数因此降为零，你可以以自由动作掌控。此外，你获得@UUID[Compendium.sf2e-anachronism.actions.Item.5q9ueI3PtkhSJBRz]{全速前进！}动作。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13058,8 +13058,8 @@
       ]
     },
     "EZovoxxZamD2Z8nH": {
-      "name": "不息喜悦 Unrelenting Joy",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧}状态，或正在受到持续心灵伤害。</p><hr /><p>你对人生充满无穷的希望。你的惊惧状态值降低1。如果你正在受到持续心灵伤害，进行一次@Check[flat|dc:15|showDC:all]，判断是否结束该持续心灵伤害。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐于喜悦，不息喜悦的频率便为每分钟一次。</p>"
+      "name": "不息之乐 Unrelenting Joy",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你处于@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]状态，或正在受到持续心灵伤害。</p><hr /><p>你对生活的看法充满无尽希望。你的惊惧值降低1。如果你正在受到持续心灵伤害，进行一次@Check[flat|dc:15|showDC:all]，判断是否从该持续心灵伤害中恢复。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐为喜悦，不息之乐的频率就是每分钟一次。</p>"
     },
     "EfDkXkKyFZZTaLui": {
       "name": "宛如彩排 Just Like Rehearsal",
@@ -13067,61 +13067,61 @@
     },
     "EgclcqDiOi0CvNse": {
       "name": "滑不留手 Smooth Operator",
-      "description": "<p>你皮肤上闪亮的油脂让你难以被制住。每当你进行脱逃检定，或对抗会使你陷入@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}状态的效果进行豁免检定，并取得成功时，改为获得大成功。每当生物对你进行[[/act grapple]]、[[/act shove]]或[[/act trip]]检定并取得失败时，改为获得大失败。</p>",
+      "description": "<p>油亮的皮肤让你难以被制住。你的逃脱检定，或对抗将使你@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]的效果的豁免若成功，改为大成功。生物对你进行[[/act grapple]]、[[/act shove]]或[[/act trip]]的检定若失败，改为大失败。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "summerborn ryphorian heritage",
-          "text": "雷弗瑞亚人的夏生传承"
+          "text": "夏生雷弗瑞亚人传承。"
         }
       ]
     },
     "EgeYqS4DQWkYuumE": {
       "name": "重新开始 Start Again",
-      "description": "<p>战斗即将爆发时，最好保持警觉；你用一瞬间联系自身的运气，抢得先机。除了通常的触发条件，你还可以在掷先攻后触发@UUID[Compendium.sf2e-anachronism.feats.Item.O9vr3SRZJPlotj5t]，重掷先攻，并取两次结果中较高者。这照常视为使用了一次蓝色情绪。</p>",
+      "description": "<p>战斗一触即发时，最好保持警觉；你用一瞬间连接好运，抢占先机。除正常触发条件外，你还可以在自己掷完先攻后触发@UUID[Compendium.sf2e-anachronism.feats.Item.O9vr3SRZJPlotj5t]，重掷先攻并取两个结果中较高者。这照常消耗一次蓝色情调的使用次数。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Blue Mood",
-          "text": "蓝色情绪"
+          "text": "蓝色情调"
         }
       ]
     },
     "EsK5leF3hcXXIHLG": {
-      "name": "金血威权 Aurum Authority",
-      "description": "<p>金色血液赋予你强大的魔法，令你更善于领导和威胁周围的人。你获得@UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf]{命令术}与@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]{恐惧术}作为1环奥术内在法术。你可以每天各施放一次这些奥术内在法术。</p>",
+      "name": "黄金威权 Aurum Authority",
+      "description": "<p>金色血液赋予你强大魔法，使你更善于领导和威慑身边的人。你获得@UUID[Compendium.pf2e.spells-srd.Item.aIHY2DArKFweIrpf]（command）与@UUID[Compendium.pf2e.spells-srd.Item.4koZzrnMXhhosn0D]（fear）作为1环奥术内在法术，每道法术每天各可施放一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Gold-blooded Madrosarai heritage",
-          "text": "马德罗萨莱人的金血传承"
+          "text": "金血马德罗萨莱人传承"
         }
       ]
     },
     "FeQ4jUpeIT6klxrk": {
-      "name": "隐约体色 Subtle Coloration",
-      "description": "<p>你能够改变体色，更好地隐没于环境。只要观察者与你至少相距20尺，你对其进行[[/act hide]]或[[/act sneak]]便无需掩蔽。此效果持续至你移动到地形明显不同的区域。</p>"
+      "name": "微妙变色 Subtle Coloration",
+      "description": "<p>你可以改变身体颜色，更好地融入周围环境。只要观察者与你相距至少20尺，你就不需要相对于该观察者的掩蔽，也能[[/act hide]]或[[/act sneak]]。这持续至你移动到地形显著不同的区域。</p>"
     },
     "FeqvlA1j5tR9pzV6": {
       "name": "和平卫士 Peacekeeper",
       "description": "<p>你是天生的领导者，善于团结众人、平息争端，引导群体实现共同目标。你的交涉技能变为受训。如果你会自动在交涉技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。此外，你获得@UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]{集体印象}技能专长。</p>"
     },
     "FmxsKUGOisxT767a": {
-      "name": "猛烈斥责 Ferocious Berating",
-      "description": "<p>你将对敌人的渊博知识化作棍棒，以敏捷的思维与学识痛斥、批判对方。你对一个目标[[/act demoralize]]，但用一项能对该目标进行@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}的技能代替威吓。如果成功，除了挫败士气的效果外，你还获得有关目标的信息，如同以代替威吓的该项技能对其回忆知识并成功。</p>"
+      "name": "厉声痛斥 Ferocious Berating",
+      "description": "<p>你把自己关于敌人的百科全书般的知识当作棍棒，凭借机智与学识，劈头盖脸地斥责、批评对方。你对一个目标进行[[/act demoralize]]，使用一项可用于回忆该目标相关知识的技能，代替威吓。若成功，除了挫败士气的效果外，你还获得关于目标的信息，如同你使用代替威吓的那项技能，成功对目标进行了一次@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]检定。</p>"
     },
     "Fw6GxdvIJcWPVRag": {
       "name": "吸收魔法 Absorb Magic",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你对抗一个具有奥术特征的区域效果进行豁免检定。</p><hr /><p>你尝试将来袭法术的一部分魔力吸入血液。对触发此次反应的效果尝试进行反制检定；反制环级等于你等级的一半，向上取整，反制检定的调整值使用你的法术攻击调整值或职业DC减10中较高者。如果反制成功，你为区域内所有其他生物结束该效果，但你的身体难以容纳灌入的魔力，使你陷入@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失1}状态，持续10分钟。</p>"
+      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你对一个带有奥术特征的区域效果尝试豁免。</p><hr /><p>你试图将袭来法术的一部分魔法吸收入血液。对触发效果尝试反制检定；你的反制环级等于等级的一半（向上取整），反制检定使用法术攻击调整值与职业DC减10之中的较高者。若成功反制触发效果，你结束该效果对区域内所有其他生物的影响，但身体因难以容纳注入的魔法而陷入@UUID[Compendium.pf2e.conditionitems.Item.4D2KBtexWXa6oUMR]{流失1}，持续10分钟。</p>"
     },
     "FyJxNVGKix3ulj4S": {
-      "name": "永不餍足的疾驰者 Insatiable Speedster",
-      "description": "<p>即使身体天生的限制也无法阻挡你追求速度！你可以每小时一次使用@UUID[Compendium.sf2e-anachronism.feats.Item.ydQ7gfZubVug7xLK]，而非每天一次。</p>",
+      "name": "永不满足的极速客 Insatiable Speedster",
+      "description": "<p>即使身体本身的自然极限，也无法阻挡你对速度的渴求！你可以每小时使用一次@UUID[Compendium.sf2e-anachronism.feats.Item.ydQ7gfZubVug7xLK]，而非每天一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Need for Speed",
-          "text": "渴求速度"
+          "text": "极速渴望"
         }
       ]
     },
@@ -13130,13 +13130,13 @@
       "description": "<p>你沉浸于族人的历史与文化之中。你的手艺与社群技能变为受训。如果你会自动在其中一项技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。你还获得维萨尼学识的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}通用专长。</p>"
     },
     "H01khd3YKhjq4Oju": {
-      "name": "背靠背联结 Back to Back Bond",
-      "description": "<p>你与伙伴默契十足，能在战场上轻松相互穿行。你可以在与联结伙伴共享的空间中结束移动，对方也可以如此，即使你们体型相同。只要处于同一方格，你和联结伙伴便不会被等级不高于你的生物夹击。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.2xon6Q6ukZK5BXnX]{效果：背靠背联结}</p>",
+      "name": "背靠背羁绊 Back to Back Bond",
+      "description": "<p>你与伙伴默契十足，能够在战场上轻松错身而过。你可以结束移动并与羁绊伙伴占据同一空间，伙伴也可以如此，即使你们体型相同。只要处于同一格，你和羁绊伙伴就无法被等级不高于你的生物夹击。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.2xon6Q6ukZK5BXnX]{效果：背靠背联结}</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a bond with the Sympathetic Bond feat or dragonkin partner bond feature.",
-          "text": "你通过共感联结专长或龙人的伙伴联结能力，与他人建立了联结。"
+          "text": "你通过共感羁绊专长或龙人的伙伴羁绊特性拥有羁绊。"
         }
       ]
     },
@@ -13152,17 +13152,17 @@
       ]
     },
     "HCd1MOoyc4rJVnIo": {
-      "name": "齐射系统 Salvo",
-      "description": "<p>你为LFAN安装了与神经系统相连的武器挂架，能够启动它来高效发射电弧。这套半自主LFAN欧米伽版（SALVO，Semi-Autonomous LFAN Version Omega）造成@Damage[((max(7,ceil(@actor.level/2)))d4)[electricity]]伤害，受影响的生物以@Check[reflex|against:class-spell|basic]豁免，对抗你的职业DC或法术DC中较高者。使用SALVO后，你在[[/r 1d4 #Recharge Salvo]]{1d4轮}内不能再次使用。15级及此后每2级，伤害增加1d4。</p>"
+      "name": "齐射 Salvo",
+      "description": "<p>你在LFAN上安装了与神经系统整合的武器架，可以激活它，高效发射电弧。这套半自主LFAN欧米伽型（Semi-Autonomous LFAN Version Omega，简称SALVO）造成@Damage[((max(7,ceil(@actor.level/2)))d4)[electricity]]伤害（@Check[reflex|against:class-spell|basic]豁免，使用你的职业DC或法术DC中的较高者）。使用齐射后，[[/r 1d4 #Recharge Salvo]]{1d4轮}内无法再次使用。15级及之后每2级，伤害提高1d4。</p>"
     },
     "HCfKdpPdCHe6hZ3m": {
-      "name": "出其不意地起身 Surprising Pop-Up",
-      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你熟练地在两种姿态下使用中间的肢体，转换时便能立即发挥它们的作用。你@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}，从四足变为双足姿态，再@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]，将当前使用的双手从上方双手切换为中间双手，并可以使用中间双手的武器或一次无武装攻击进行打击。</p>",
+      "name": "骤然起身 Surprising Pop-Up",
+      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你在两种姿态下都能灵活使用中间肢体，变换姿态时立刻就能派上用场。你通过@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]从四足变为双足，通过@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]将当前使用的双手从上方改为中间的双手，并且可以用中间双手中的武器或无武装攻击进行一次打击。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Galloping Grip",
-          "text": "奔驰持握"
+          "text": "奔行持握"
         }
       ]
     },
@@ -13179,45 +13179,45 @@
       "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>你习惯与他人协作，懂得如何在不拖慢自身进度、不偏离自身目标的同时帮助盟友。你准备协助一个盟友完成任务。这遵循@UUID[Compendium.pf2e.actionspf2e.Item.HCl3pzVefiv9ZKQW]{协助}动作中详述的所有通常规则与步骤，但准备提供帮助是即时援手的一部分，无需花费一个单动作。</p>"
     },
     "HMrxQvSTPSbaUmUd": {
-      "name": "搏斗型LFAN Brawler LFAN",
-      "description": "<p>除了让你持用为大得多的生物制造的武器，LFAN还让你能与远超自己体型的对手角力。你对小型与微型生物进行[[/act disarm]]、[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]的运动检定获得+1环境加值。你可以对体型至多为巨型的生物尝试卸武、擒拿、移位、推撞或摔绊。如果你的运动技能达到传奇，也可以对超巨型生物尝试这些动作。</p>",
+      "name": "格斗LFAN Brawler LFAN",
+      "description": "<p>LFAN不仅能让你挥用为远大于你的生物制造的武器，还让你能与远超自身体量的对手角力。对小型和超小型生物进行[[/act disarm]]、[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]的运动检定获得+1环境加值。你可以尝试对体型至多为超大型的生物卸武、擒拿、移位、推撞或摔绊。若运动达到传奇，你还可以对巨型生物尝试这些动作。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Athletics",
-          "text": "运动技能受训"
+          "text": "运动受训。"
         }
       ]
     },
     "HUoJ6VRcLkY88Tk2": {
       "name": "起身腾跃 Launching Jump",
-      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你借助起身变为双足姿态的动量，推动自己高高跃起。你@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}，从四足变为双足姿态，并@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]{跳高}或@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}，运动检定获得+2环境加值。即使没有在该活动中行走，你也不会自动失败。落地时，你仍处于双足姿态。</p><hr /><p><strong>特殊</strong>如果你具有@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]{迅速跳跃}技能专长，此活动也减少为1个动作。</p>",
+      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你借助抬身站成双足姿态的动量，将自己高高弹起。你通过@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]从四足变为双足，然后@UUID[Compendium.pf2e.actionspf2e.Item.2HJ4yuEFY1Cast4h]或@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]，此次运动检定获得+2环境加值。即使你没有作为该活动的一部分行走，也不会自动失败。落地时，你保持双足姿态。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]技能专长，此活动也减少为1个动作。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "expert in Athletics",
-          "text": "运动技能专家"
+          "text": "运动专家"
         }
       ]
     },
     "HnM11MrcZbiomlKY": {
       "name": "腐蚀生物毒素 Caustic Biotoxins",
-      "description": "<p>受到威胁时，你的身体会在黏液中分泌腐蚀性化学物质。你使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]{黏液喷射}或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]时，区域内的生物受到@Damage[floor(@item.level/3)d4[persistent,acid]]伤害，并进行基础@Check[reflex|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者。12级及此后每三级，持续酸蚀伤害增加1d4。</p>"
+      "description": "<p>受到威胁时，你的身体会在黏液中分泌腐蚀性化学物质。使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]时，区域内的生物受到@Damage[floor(@item.level/3)d4[persistent,acid]]伤害，对你的职业DC与法术DC中较高者进行基础@Check[reflex|against:class-spell]豁免。12级及此后每3级，持续酸蚀伤害增加1d4。</p>"
     },
     "I32QIsNQhioRMmjt": {
-      "name": "厚实臂甲 Bulky Armplates",
-      "description": "<p>你的臂甲比大多数同族的更大，提供出色的防御。举起臂甲时，你可以使用[[/act take-cover]]动作，将AC环境加值提高至+4。这会持续至盾牌不再举起，或触发任何通常会结束寻找掩蔽的条件，以先发生者为准。如果你会为一次攻击提供次等掩蔽，举起臂甲便会改为提供标准掩蔽，其他生物也可以照常借助臂甲提供的掩蔽寻找掩蔽。</p>",
+      "name": "厚重臂甲 Bulky Armplates",
+      "description": "<p>你的臂甲比多数同族更大，提供了更强的防御能力。举起臂甲时，你可以使用[[/act take-cover]]动作，使AC环境加值增加至+4。这持续至盾牌不再举起，或任何通常会终止寻找掩蔽的条件发生，以较早者为准。如果你原本会为某次攻击提供次等掩蔽，举起臂甲会改为提供标准掩蔽（其他生物也可以正常利用臂甲提供的掩蔽来寻找掩蔽）。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "ancestor's armor osharu heritage",
-          "text": "祖甲奥沙鲁人传承"
+          "text": "祖甲奥沙鲁族传承"
         }
       ]
     },
     "I8o2TpsPgH4x83Uv": {
-      "name": "践踏行走 Trampling Stride",
-      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你向前疾驰，将敌人踏在脚下！你行走至多两倍速度，可以穿过体型至少比你小一级的生物的空间，并践踏进入其空间的每个生物。在一次践踏行走中，你只能对同一生物尝试践踏一次。你对这些生物造成等于拳无武装攻击的钝击伤害，这些生物以@Check[reflex|against:class-spell|basic]豁免，对抗你的职业DC或法术DC中较高者。</p>"
+      "name": "践踏行进 Trampling Stride",
+      "description": "<p><strong>需求</strong>你处于四足姿态。</p><hr /><p>你向前奔跑，把敌人踩在脚下！你行走至多等于速度两倍的距离，并可以穿过体型至少比你小一级的生物的空间，践踏你进入其空间的每个生物。在一次践踏行进中，你只能对同一生物尝试践踏一次。你对这些生物造成等于拳头无武装攻击伤害的钝击伤害；目标进行@Check[reflex|against:class-spell|basic]豁免，DC取你的职业DC或法术DC中的较高者。</p>"
     },
     "ICzoR3Mm5diqAq7S": {
       "name": "延长触及（牛尔人） Stretching Reach (Nuar)",
@@ -13242,8 +13242,8 @@
       ]
     },
     "IOmdLDOvG2CgjAYc": {
-      "name": "魔法科技武器调校 Magitech Weapon Adjustment",
-      "description": "<p>你学会施放一些简单的能量操纵法术，使自己和盟友的武器更加灵活多用。你可以每天各一次，将@UUID[Compendium.pf2e.spells-srd.Item.2iQKhCQBijhj5Rf3]{灌注命能}与@UUID[Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa]作为1环奥术内在法术施放。</p>"
+      "name": "魔法科技武器调整 Magitech Weapon Adjustment",
+      "description": "<p>你学会了施放一些简单的能量操纵法术，使你和盟友的武器拥有更多用途。你可以每天各施放一次@UUID[Compendium.pf2e.spells-srd.Item.2iQKhCQBijhj5Rf3]和@UUID[Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa]，作为1环奥术内在法术。</p>"
     },
     "IX7AoGQQwIn9kdKs": {
       "name": "橡胶之躯 Rubbery Body",
@@ -13257,12 +13257,12 @@
       ]
     },
     "IXl04yjeeqBiSZiy": {
-      "name": "共感联结 Sympathetic Bond",
-      "description": "<p>龙人能够与选定伙伴形成永久联结。一些雷弗瑞亚人经过无数年与崔阿克斯的龙族居民密切相处，学会了有限地模仿此能力。你可以通过一个10分钟活动，与一个自愿且有智慧的生物形成临时联结；只有双方关系深厚时才能尝试。一旦形成，联结便持续1天。只要你与该联结生物相距不超过30尺，双方的意志豁免便获得+1环境加值。</p><hr /><p><em>SFS注：</em>就本专长而言，可以选择任何自愿且有智慧的生物。</p>"
+      "name": "共感羁绊 Sympathetic Bond",
+      "description": "<p>龙人能够与选定的伙伴建立永久羁绊。部分雷弗瑞亚人经过无数年与崔阿克斯龙类居民的近距离相处，学会了有限度地模仿这种能力。你可以通过10分钟活动，与一名自愿的智慧生物建立临时羁绊；只有你们彼此情谊深厚时才能尝试。羁绊建立后持续1天。当你位于该生物30尺内时，你们双方的意志豁免获得+1环境加值。</p><hr /><p><em>SFS注：</em>就本专长而言，可以选择任何自愿且有智慧的生物。</p>"
     },
     "IZSzl61zeoKPKVBF": {
       "name": "家人们，帮帮我！ Chat, Help!",
-      "description": "<p>掷先攻时，如果你正在直播，可以向观众求助。你对一个你和直播观众均能看见的生物@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}，以表演检定代替通常的技能。对于此动作，你不能使用任何在回忆知识时触发的特殊能力、反应或自由动作。</p>",
+      "description": "<p>掷先攻时，如果你正在@UUID[Compendium.sf2e-anachronism.actions.Item.n2QwzNZLrpVnM58K]，可以向观众求助。你对一个你和直播观众均能看见的生物[[/act recall-knowledge skill=performance]]，以表演检定代替通常的技能。对于此动作，你不能使用任何在回忆知识时触发的特殊能力、反应或自由动作。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13272,12 +13272,12 @@
       ]
     },
     "Ia1dXDPQqgNlnx7R": {
-      "name": "别样精类 A Different Sort of Fey",
-      "description": "<p>辐射与电流不过是自然现象，这或许解释了你为什么会像精类一样，与别人眼中的科学事物有所联系。你可以每天各一次，将@UUID[Compendium.sf2e-anachronism.spells.Item.rBh2PjtbDGAjbcu6]、@UUID[Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg]与@UUID[Compendium.sf2e-anachronism.spells.Item.MfsxPjshwZJZuNpN]作为3环原能内在法术施放。</p>"
+      "name": "另一种精类 A Different Sort of Fey",
+      "description": "<p>辐射与电流不过是自然现象，这或许能解释，你为何像精类一样，与他人眼中属于科学的事物存在联系。你可以每天各施放一次@UUID[Compendium.sf2e-anachronism.spells.Item.rBh2PjtbDGAjbcu6]、@UUID[Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg]和@UUID[Compendium.sf2e-anachronism.spells.Item.MfsxPjshwZJZuNpN]，作为3环原能内在法术。</p>"
     },
     "IbYJyfz5BYgdDoTJ": {
-      "name": "亚莱纱的触角 Yaraesa's Antennae",
-      "description": "<p>信息安全委员会的外勤人员与知识荣耀博物馆的神职人员，共同开发了以生物魔法培育心灵感应器官的方法。为了更好地侍奉亚莱纱（Yaraesa），你接受了他们的训练与仪式。你获得有限心灵感应，可以与30尺内和你拥有共同语言的生物进行心灵交流，对方也能以心灵回应。这不能让你读取它们的思想，传递的信息也不会多于正常交谈。</p>",
+      "name": "亚莱纱之触角 Yaraesa's Antennae",
+      "description": "<p>信息安全委员会（Informational Safety Board）的外勤人员，与知识荣光博物馆的教士，共同研发了以生物魔法培育心灵感应器官的方法。你接受了他们的训练方案与仪式，以更好地侍奉亚莱纱。你获得有限心灵感应，可以与30尺内和你共享一种语言的生物进行心灵交流，他们也可以在心中回应。这不会让你读取他们的思想，传递的信息也不超过普通言语。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13310,12 +13310,12 @@
     },
     "JaP460CL5m4Bf7NV": {
       "name": "LFAN改装师 LFAN Modder",
-      "description": "<p>你总在改装LFAN，确保它状态良好，并尝试为其增添新功能。你可以在每日准备期间重训所有具有LFAN特征的专长。即使不满足前置条件，你也能使用植入殖装休整活动。如果你的手艺或医疗技能达到专家，每物品等级花费10分钟便能@UUID[Compendium.sf2e-anachronism.actions.Item.Iy3IsWEfMLGiVAPv]。如果手艺或医疗达到大师，植入殖装每物品等级仅需1分钟。</p>",
+      "description": "<p>你总在摆弄LFAN，确保它状态良好，并试验赋予其新功能的方法。你可以在每日准备期间重训所有具有LFAN特征的专长。即使不满足先决条件，你仍可使用@UUID[Compendium.sf2e-anachronism.actions.Item.Iy3IsWEfMLGiVAPv]休整活动。若手艺或医疗达到专家，你植入殖装所需时间为殖装每物品等级10分钟；若达到大师，则为每物品等级1分钟。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Crafting or Medicine",
-          "text": "手艺或医疗技能受训"
+          "text": "手艺或医疗受训。"
         }
       ]
     },
@@ -13324,12 +13324,12 @@
       "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你在一次豁免检定中成功。</p><hr /><p>你知道人生没有任何保证，每当战胜生活带来的挑战，便感到精神振奋。你确信自己又能多活一天。你获得等于你等级的临时生命值，持续1分钟。如果触发此次反应的豁免为大成功，你还会在下个回合获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，但额外动作只能用于行走或打击。</p>"
     },
     "JpSwlkJJtj9uo8UH": {
-      "name": "宽广视野 Wide Field of View",
-      "description": "<p>即使与其他伊扎尔贡人相比，你的双眼也分得格外开；稍加专注，便能掌握周围所有威胁。你获得全方位视觉，持续至你的下个回合开始。这使你能看见所有方向，且不会被夹击。</p>"
+      "name": "宽阔视野 Wide Field of View",
+      "description": "<p>即使与其他伊扎古恩相比，你双眼间距也格外宽，只需集中精神，便能留意周围的所有威胁。你获得全域视野，持续至你下一回合开始。这使你能够看见所有方向，并防止你被夹击。</p>"
     },
     "JtsiGUg84RHEZW3u": {
-      "name": "任凭好运 Let it Ride",
-      "description": "<p>打造完美运气是一生的追求，而你沿着这条闪耀的道路越走越远。你比以往更能掌控天生的好运，也能更精确地操纵幸运数字。你可以自行选择幸运数字，而不必掷骰。</p>",
+      "name": "继续下注 Let it Ride",
+      "description": "<p>培养完美好运是一生的追求，你沿着闪亮的道路越走越远；你对天生运气的掌控更胜从前，能更精确地操纵幸运数字。你可以直接选择幸运数字，而非掷骰决定。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13339,8 +13339,8 @@
       ]
     },
     "KzbIu1Ii94xG2EPb": {
-      "name": "尘旋滚转 Dust Devil Spin",
-      "description": "<p>你调整姿势，原地快速旋转足部滚珠，扬起厚厚的尘土。直到你的下个回合结束，你所在方格中的任何生物，包括你自己，均处于@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}状态，但不能借此[[/act hide]]或[[/act sneak]]，这遵循位置仍然显而易见时隐蔽的通常规则。如果身处地面没有明显泥土或灰尘的无尘环境，你必须改为利用纤毛中储存的碎屑。此后10分钟内，或直到你快步或行走进入一个脏污方格前，你不能再次使用此动作。</p>"
+      "name": "尘旋 Dust Devil Spin",
+      "description": "<p>你调整姿势，在原地让球足高速旋转，扬起浓厚的尘土。直到你下一回合结束，你所在方格内的所有生物（包括你自己）都获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]；但如同其他位置仍然明显的隐蔽效果一样，他们不能借此[[/act hide]]或[[/act sneak]]。如果你处于地面没有明显泥土或灰尘的洁净环境中，就必须改用储存在纤毛中的碎屑。此后10分钟内，你不能再次使用此动作，除非你先快步或行走进入一个脏污的方格。</p>"
     },
     "L3PnS3CDaWxpZlDG": {
       "name": "阿基顿电池骇入 Akiton Battery Hack",
@@ -13359,24 +13359,24 @@
       ]
     },
     "LGa2r6HeBqJmUezy": {
-      "name": "追随蹦跳的马拉魁人 Follow the Bouncing Maraquoi",
-      "description": "<p>多年来，你在夸什树间跳跃、蹬墙跃起，并与同伴在林冠间竞速；这些练习不仅有趣，也能出色地运用于近战。你获得@UUID[Compendium.pf2e.feats-srd.Item.X8iSUF1m0eezmrjs]{弹墙跳}技能专长。你可以用弹墙跳从体型与你相同或更大的生物身上额外跳跃，视其为墙壁。每回合一次，以此方式从一个生物身上额外跳跃时，你还可以以自由动作尝试对其[[/act shove]]或[[/act trip]]。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.qTVOJcpxkrjHEMqC]，在使用@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]{喷射背包}或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]{跳跃喷射器}时，可以蹬墙跃起，使飞行速度增加10尺。</p>",
+      "name": "追上蹦跳的马拉猴人 Follow the Bouncing Maraquoi",
+      "description": "<p>多年在克瓦什树间腾跃、蹬墙借力、与同伴穿梭树冠竞速的经历，不仅仅是快乐的玩耍，也极好地转化成了近战技艺。你获得@UUID[Compendium.pf2e.feats-srd.Item.X8iSUF1m0eezmrjs]技能专长。你可以用弹墙跳将体型与你相同或更大的生物视为墙壁，借其进行额外跳跃。每回合一次，当你以这种方式借某个生物进行额外跳跃时，还可以用自由动作尝试[[/act shove]]或[[/act trip]]该生物。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.qTVOJcpxkrjHEMqC]，使用@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]时，可以蹬墙跃起，使飞行速度增加10。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "master in Athletics",
-          "text": "运动技能大师"
+          "text": "运动大师"
         },
         {
           "index": 1,
           "expected": "Dive Bomb",
-          "text": "俯冲突袭"
+          "text": "俯冲轰击"
         }
       ]
     },
     "LdWDGfQInWeK0IwZ": {
-      "name": "竖起晶丝 Raise Crystalline Strands",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>敌人对你的打击造成重击。</p><hr /><p>你调整强化过的晶体头发，吸收原本可能致命的一击的部分冲击。触发此次反应的攻击仅造成通常命中的伤害量，一般为全额伤害而非双倍伤害。重击引起的其他效果仍会发生。破碎的头发需要一天才能重新长出；在那之前，你与其他莫伊舒人（moyishuu）进行交涉检定时承受–2环境减值。</p>"
+      "name": "竖起晶发 Raise Crystalline Strands",
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>敌人对你的打击重击。</p><hr /><p>你摆好强化的晶体头发，为原本可能致命的一击吸收部分冲击。触发本反应的攻击只造成命中时的伤害（通常为完整伤害，而非双倍伤害）。重击造成的其他效果仍然发生。碎裂的头发需要一天才能重新长好；在此之前，你对其他莫伊舒族进行交涉检定时，承受–2环境减值。</p>"
     },
     "LnY0TKWaKDvm23fy": {
       "name": "诡速冲刺 Uncanny Dash",
@@ -13392,26 +13392,26 @@
     },
     "LyIiPEmiTCejLvQa": {
       "name": "绝对共情 Absolute Empathy",
-      "description": "<p>你探寻敌人的情绪，以便更好地理解对方。你尝试对一个生物@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{虚招}。与通常的虚招不同，你使用交涉（[[/act feint skill=diplomacy dc=will]]）代替欺骗，并对抗该生物的意志DC，而非察觉DC。</p>",
+      "description": "<p>你感受敌人的情绪，以便更好地理解对方。你尝试对一个生物@UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]。与通常的[[/act feint skill=diplomacy dc=will]]不同，你使用交涉代替欺骗，并以该生物的意志DC而非察觉DC作为检定目标。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Diplomacy",
-          "text": "交涉技能受训"
+          "text": "交涉受训"
         }
       ]
     },
     "M6M8IKrkujnabiUv": {
-      "name": "幸运射击 Lucky Shot",
-      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>在激战中，如果没有一点运气相助，再高明的技巧也毫无意义。你的打击对一个目标造成重击时，在掷伤害前，你可以选择将伤害骰池掷两次，并取两次结果中较好的一个。</p>"
+      "name": "幸运一击 Lucky Shot",
+      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>激战中，若没有一点好运站在你这边，再高明的技巧也毫无意义。当你以打击重击目标时，在掷伤害之前，可以选择将伤害骰池掷两次，取较好的结果。</p>"
     },
     "M8Kr3GSzRQFsu8QZ": {
       "name": "喷吐酸蚀胆汁 Spew Acidic Bile",
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你猛烈呕吐，向@Template[type:cone|distance:30]喷出大片胆汁。胆汁对区域内生物造成@Damage[(ceil(@actor.level/2)-2)d6[acid],(ceil(@actor.level/2)-2)d6[poison]|options:area-damage]伤害，受影响生物进行基础反射豁免，对抗你的职业DC或法术DC中较高者。失败时，生物还陷入@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}；大失败则为@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}。11级及此后每两级，酸蚀伤害与毒素伤害各增加1d6。</p>"
     },
     "McIA4MpXdUGv0cNw": {
-      "name": "金属殖装提取器 Metallic Augmentation Xtractor",
-      "description": "<p>你的最新殖装是一套多功能单元，能够加工各种金属以作多种用途，称为金属殖装提取器（MAX，Metallic Augmentation Xtractor）。即使不具有拉西利特族的临时拼装传承，你也能每10分钟一次使用其益处。如果你具有该传承，恢复的生命值改为等于你等级的七倍，而非五倍。</p>"
+      "name": "金属殖装萃取器 Metallic Augmentation Xtractor",
+      "description": "<p>你的最新殖装是一套能加工各类金属、用于多种用途的多功能装置——金属殖装萃取器（Metallic Augmentation Xtractor，简称MAX）。即使没有应急维修拉希尔人传承，你也能每10分钟使用一次其收益。若你拥有该传承，恢复的生命值改为自身等级的7倍，而非5倍。</p>"
     },
     "MmenE1IGPAhn11Hf": {
       "name": "进化适应 Evolved Acclimation",
@@ -13426,7 +13426,7 @@
     },
     "Mq9lERNh4htB5qi6": {
       "name": "进站维修 Pit Stop",
-      "description": "<p>你明白，在激烈竞速或紧张追逐中，没有时间为了维修而减速。你懂得在载具不停下时维护它。你可以对移动中的载具进行维修活动，无需稳定的工作表面。</p>",
+      "description": "<p>你明白，在激烈竞速或紧张追逐中，没有时间为了@UUID[Compendium.pf2e.actionspf2e.Item.bT3skovyLUtP22ME]而减速。你懂得在载具不停下时维护它。你可以对移动中的载具进行维修活动，无需稳定的工作表面。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13436,13 +13436,13 @@
       ]
     },
     "MxDwiosYgMNaANZC": {
-      "name": "专用四足 Exclusively Quadrupedal",
-      "description": "<p>你长期将中间的手臂当作脚使用，已经失去将其当作手臂的能力。你失去@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}动作，不能再处于双足姿态。你的陆地速度增加至40尺。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.u8Fd0gMjCu24MBSd]专长。如果你已经具有稳固架势专长，选择本专长时可以将其重训为另一个族裔专长。</p>",
+      "name": "专行四足 Exclusively Quadrupedal",
+      "description": "<p>你太常将中间手臂当作脚来使用，以至于失去了将其作为手臂使用的能力。你失去@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]动作，且不能再采用双足姿态。你的陆地速度提高至40英尺。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.u8Fd0gMjCu24MBSd]专长。若你已经拥有稳固站姿，选择本专长时可以将它重训为另一个族裔专长。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Consistently Quadrupedal",
-          "text": "始终四足"
+          "text": "惯于四足"
         }
       ]
     },
@@ -13451,13 +13451,13 @@
       "description": "<p>你的脸（如果你有的话）表达情绪的方式和大多数生物都不同，别人很难读懂你的意图和情绪。你的欺骗熟练度变为受训。此外，你还会在[[/act create-a-diversion]]和说谎的欺骗检定中获得+1点环境加值。若你的欺骗熟练度已经自动提升至受训（比如通过你的背景或职业），则改为让你自选的一项技能熟练度提升至受训。</p>"
     },
     "N5GJdLrVfgkHd4hz": {
-      "name": "专注痴迷的研究者 Hyperfixated Researcher",
-      "description": "<p>你在自己的学科中名声远扬，足以凭借声望请崇拜者与同僚帮忙。你可以使用从@UUID[Compendium.sf2e-anachronism.feats.Item.dvNOrgjzXgwvaRjQ]获得的学识技能来@UUID[Compendium.pf2e.actionspf2e.Item.plBGdZhqq5JBl1D8]{搜集信息}。对你所选学科感兴趣的人进行[[/act make-an-impression]]时，你的交涉检定获得+2环境加值。如果该学识技能达到传奇，此环境加值增加至+4。</p>",
+      "name": "极度专注的研究者 Hyperfixated Researcher",
+      "description": "<p>你在自己的学科领域声名远播，甚至可以凭借名声，请仰慕者与同僚帮忙。你可以使用通过@UUID[Compendium.sf2e-anachronism.feats.Item.dvNOrgjzXgwvaRjQ]获得的学识技能@UUID[Compendium.pf2e.actionspf2e.Item.plBGdZhqq5JBl1D8]。向那些对你所选学科感兴趣的人[[/act make-an-impression]]时，你的交涉检定获得+2环境加值。若该学识技能达到传奇，此环境加值增加至+4。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Voracious Reader",
-          "text": "如饥似渴的读者"
+          "text": "博览群书。"
         }
       ]
     },
@@ -13477,21 +13477,21 @@
       "description": "<p>尽管拥有电控机械部件，你仍是活生生的存在；灵魂中跳动着凡人不屈的精神，让你超越血肉与钢铁的界限。你可以每天一次以8环原能内在法术的形式施放@UUID[Compendium.pf2e.spells-srd.Item.4MOew29Z1oCX8O28]{再起时刻}，以100尺内至多6个活物为目标，可以包括自己。它们必须能够听见你以原能咆哮宣示心灵与灵魂本质的声音。</p>"
     },
     "Nx4f7ohsCBAxC6db": {
-      "name": "防御意识 Defensive-Minded",
-      "description": "<p>即使抱着最好的期望，你也清楚现代银河中未作最坏准备会有何等危险。你获得@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}通用专长。使用@UUID[Compendium.pf2e.actionspf2e.Item.cYtYKa1gDEl7y2N0]{防卫}探索活动时，你可以全速移动。</p>"
+      "name": "防备在心 Defensive-Minded",
+      "description": "<p>你十分清楚，在现代银河中，即使心怀最佳期待，没有做好最坏打算仍会面临危险。你获得@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]通用专长。进行@UUID[Compendium.pf2e.actionspf2e.Item.cYtYKa1gDEl7y2N0]探索活动时，你可以全速移动。</p>"
     },
     "O5tTdKomJrPugXbz": {
-      "name": "情绪喷涌 Vibe Eruption",
-      "description": "<p>你让自己沉浸于周围的情绪，使它们溢出，在周身化作宣泄般的原能洪流。你可以每天四次，以4环原能内在法术的形式施放@UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]。每天每次施放此法术时，都必须选择不同的情绪，且该情绪必须与你当前的魂感相符；如果选择恐惧，则必须对应惊奇。</p>"
+      "name": "氛围爆发 Vibe Eruption",
+      "description": "<p>你让自己沉浸于周围的情绪，令它们满溢而出，在你身边爆发为宣泄般的原能洪流。你每天可以将@UUID[Compendium.sf2e-anachronism.spells.Item.wRNRWwCEbmSxbHDl]（vibe check）作为4环原能内在法术施放四次。每天每次施放该法术时，都必须选择不同的情绪，而且必须与你当前的魂感一致（如果选择恐惧，则须对应惊奇）。</p>"
     },
     "O89vJCmW8S3BD8cH": {
-      "name": "魔法校对球 Magic Collate Ball",
-      "description": "<p>你的宝石滚珠具有处理魔法的晶格，能够自动排查并修正魔法公式中的计算错误，防止使用陌生魔法时发生意外。</p>\n<p>你在一项技能上变为受训，其必须对应你从班特里德人的宝石滚珠传承获得的内在法术的根源：奥术对应奥法，原能对应自然，异能对应神秘，神术对应宗教。如果你已在相关技能上受训，则改为在这些技能中的另一项上变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.uR62fVC9FyQAMCO1]{巧取魔法物品}技能专长。</p>",
+      "name": "魔法校验球 Magic Collate Ball",
+      "description": "<p>你的宝石球足中有处理魔法的晶格，能自动排查并修正魔法公式的计算，避免使用陌生魔法时发生意外。</p>\n<p>与你通过宝石球球行族传承获得的内在法术根源对应的技能变为受训：奥术对应奥法，原能对应自然，异能对应神秘，神术对应宗教。若相关技能已经受训，则改为使这些技能中的另一项变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.uR62fVC9FyQAMCO1]技能专长。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Jeweled Orb Bantrid heritage",
-          "text": "班特里德人的宝石滚珠传承"
+          "text": "宝石球球行族传承"
         }
       ]
     },
@@ -13500,73 +13500,73 @@
       "description": "<p>你擅长制造和使用纳米机器，能用它来治疗多种病症。你获得注入纳米机器动作。</p><hr /><p><strong>特殊</strong> 若你具有医疗型SRO传承，则能够每10分钟使用一次注入纳米机器。</p>"
     },
     "O9vr3SRZJPlotj5t": {
-      "name": "蓝色情绪 Blue Mood",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你或15尺内一个你能感知到的盟友，进行攻击检定、豁免检定或技能检定。</p><hr /><p>当事态似乎即将对你或盟友不利时，你唤起自身与反复无常、神秘莫测的运气之间的天生联系。触发此次反应的检定可以重掷，且必须使用第二次结果。</p>"
+      "name": "蓝色情调 Blue Mood",
+      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你或15尺内一名你能感知到的盟友进行攻击掷骰、豁免或技能检定。</p><hr /><p>当事态似乎要对你或盟友不利时，你唤起自身与反复无常、不可思议的运气之间的天生联系。触发此能力的检定可以重掷，且必须使用第二次结果。</p>"
     },
     "OThtiWNxIQ8H9UWu": {
-      "name": "弹跳滚珠 Bouncy Ball",
-      "description": "<p>让足部滚珠直接落在地上，你便能借助动量向前弹起。如果你在一次跳跃结束时落地，无论是[[/act high-jump]]、[[/act long-jump]]还是@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}，你都可以用一个单动作跳高或跳远，但不能在此活动中行走。</p><hr /><p><strong>特殊</strong>如果你具有@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]{迅速跳跃}技能专长，第二次跳高或跳远的运动检定获得+2环境加值。</p>",
+      "name": "弹跳球 Bouncy Ball",
+      "description": "<p>让球足直接着地后，你可以借助动量向前弹跳。如果你在一次跳跃结束时落在地面上（无论是[[/act high-jump]]、[[/act long-jump]]还是@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]），就可以用一个动作进行跳高或跳远，但不能作为该活动的一部分行走。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.pf2e.feats-srd.Item.ZBhvJ9O8MvBFAlhq]技能专长，你第二次跳高或跳远的运动检定获得+2环境加值。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Bouncy Orb Bantrid heritage",
-          "text": "班特里德人的弹力滚珠传承"
+          "text": "弹性球球行族传承"
         }
       ]
     },
     "OUqHXfEaD3hJEaux": {
-      "name": "磁力投射物 Magnetic Projectile",
-      "description": "<p>你迅速翻转磁性足部滚珠一部分的极性，将附着在身上的物品射向敌人。你获得投石索武器组的磁力投射物无武装攻击，射程增量为30尺，造成1d4钝击、穿刺或挥砍伤害，具体类型取决于投出的物品。你必须有一件至少为轻负载的金属物品附着在足部滚珠上，作为此次攻击的弹药，但该物品的任何特定特征或魔法属性都不会影响攻击或伤害。</p>",
+      "name": "磁力投射 Magnetic Projectile",
+      "description": "<p>迅速逆转磁性球足一部分的磁极后，你可以将吸附在身上的物品射向敌人。你获得属于投石索武器组的磁力投射无武装攻击，射程增量为30英尺，造成1d4钝击、穿刺或挥砍伤害，依所投掷的物品决定。你的球足必须吸附一件负载至少为轻量的金属物品，作为此次攻击的弹药；但该物品的具体特征或魔法属性都不会影响此次攻击或伤害。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Magnetic Sweeper",
-          "text": "磁力清扫者"
+          "text": "磁力清扫"
         }
       ]
     },
     "OuyecSkppgvS8bHV": {
-      "name": "古代伊扎尔贡工程学 Ancient Izalguun Engineering",
-      "description": "<p>作为创造伊扎尔兰（Izalraan）先进科技的伊扎尔贡人之一，你对工程实践有着深刻理解。你的手艺技能变为受训。如果你会自动在手艺技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.VxmkzyDr4ShmJnNZ]技能专长。</p>",
+      "name": "古代伊扎古恩工程学 Ancient Izalguun Engineering",
+      "description": "<p>身为创造伊扎尔兰先进科技的伊扎古恩之一，你对工程实践有着深刻理解。你的手艺变为受训。如果你会自动变为手艺受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.VxmkzyDr4ShmJnNZ]技能专长。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Ancient Izalguun heritage",
-          "text": "远古伊扎尔贡人传承"
+          "text": "古代伊扎古恩传承"
         }
       ]
     },
     "P0u6wmM11SfCB76d": {
-      "name": "药毒难侵 Pharmacologically Impervious",
-      "description": "<p>试验各种物质，是侏儒尝试抵御苍白病的常见办法。因此，每一代新生侏儒都更能适应有毒与危险物质。你获得等于你等级一半的毒素抗力，以及对抗疾病和毒素的强韧豁免的+1环境加值。</p>"
+      "name": "药物耐受 Pharmacologically Impervious",
+      "description": "<p>尝试各种物质，是抵御褪色症的一种常见方法。因此，一代又一代的侏儒变得更加耐受有毒及危险的物质。你获得等于你等级一半的毒素抗力，并且对抗疾病与毒素的强韧豁免获得+1环境加值。</p>"
     },
     "P12ds474btjGs9eV": {
-      "name": "开路行走 Groundbreaking Stride",
-      "description": "<p>你与自然的天生联系，让你能够穿过某些环境；这些环境可能拖慢他人，也会妨碍盟友与敌人的移动。如果你是夏生雷弗瑞亚人，你忽略植物造成的非魔法困难地形；如果你是冬生雷弗瑞亚人，则忽略冰雪造成的非魔法困难地形。在上述任一情况下，你都将相应类型的极难地形视为通常的困难地形。</p>",
+      "name": "破障步伐 Groundbreaking Stride",
+      "description": "<p>你与自然的天生联系，让你能穿行于某些会拖慢他人、阻碍敌我双方移动的环境。如果你是夏生雷弗瑞亚人，你忽略植物造成的非魔法困难地形；如果你是冬生，则忽略冰雪造成的非魔法困难地形。无论属于哪一类，你都将对应类型的高等困难地形视为普通困难地形。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "summerborn or winterborn ryphorian heritage",
-          "text": "雷弗瑞亚人的夏生或冬生传承"
+          "text": "夏生雷弗瑞亚人传承或冬生雷弗瑞亚人传承。"
         }
       ]
     },
     "P7RFvoUU2kssme4q": {
       "name": "多臂擒握 Multi-Armed Grab",
-      "description": "<p><strong>需求</strong>你正使用一条或多条当前使用的肢体，使一个生物处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}状态。</p><hr /><p>你动用所有可用肢体牢牢抓紧。你用第二对手臂抓住受擒或束缚的目标。如果处于四足姿态，你会在此动作中自动@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}，转为双足。直到你的下个回合结束，该受擒生物为摆脱你的擒拿而进行的@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}承受–2环境减值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.5KDHxCnc923wtc9M]{效果：多臂擒握}</p>"
+      "description": "<p><strong>需求</strong>你正用一条或多条当前使用的肢体@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{擒拿}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]一个生物。</p><hr /><p>你动用所有能用的肢体紧紧抓住对方。你使用第二对手臂抓住受擒或束缚的目标。如果你处于四足姿态，作为此动作的一部分，你会自动@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]为双足。该受擒生物尝试@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]你的擒拿时，承受–2环境减值，持续至你下一回合结束。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.5KDHxCnc923wtc9M]{效果：多臂擒握}</p>"
     },
     "PMq10P743yGXv2a1": {
       "name": "搜罗食材 Scrounge for Food",
-      "description": "<p>你极擅长将随手找到的东西做成美味佳肴。你获得烹饪学识的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}专长，可以用烹饪学识代替生存来[[/act subsist skill=cooking-lore]]。此外，你获得@UUID[Compendium.pf2e.feats-srd.Item.1Eceqc6zbMj2x0q9]{老厨子}技能专长。</p>"
+      "description": "<p>你非常擅长把随手找到的东西做成美味佳肴。你获得烹饪学识的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]专长。你可以使用烹饪学识代替生存进行[[/act subsist skill=cooking-lore]]。此外，你获得@UUID[Compendium.pf2e.feats-srd.Item.1Eceqc6zbMj2x0q9]技能专长。</p>"
     },
     "PXX62nURxMcWAQwu": {
       "name": "伊扎尔兰采集者学识 Izalraan Gatherer's Lore",
-      "description": "<p>你对植物有深刻理解，很少在这方面犯错。你的生命科学学识与自然技能变为受训。如果你会自动在其中一项技能上受训，例如来自背景或职业，则改为使你选择的另一项技能变为受训。你以生命科学学识或自然对植物@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}的检定大失败时，改为获得失败。</p>",
+      "description": "<p>你对植物了解深入，很少在这方面出错。你的生命科学学识和自然变为受训。如果你会自动在其中一项技能上变为受训（例如通过背景或职业），则改为使另一个自选技能变为受训。用生命科学学识或自然@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆关于植物的知识}时，若检定大失败，则改为失败。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Izalraan Izalguun heritage",
-          "text": "伊扎尔贡人的伊扎尔兰传承"
+          "text": "伊扎尔兰伊扎古恩传承"
         }
       ]
     },
@@ -13602,24 +13602,24 @@
       ]
     },
     "Pr7LsOGoVQlPGCWv": {
-      "name": "始终四足 Consistently Quadrupedal",
-      "description": "<p>长期四肢着地奔跑，使你中间的手臂变得更粗壮有力。处于四足姿态时，你的陆地速度为35尺。即使处于双足姿态，你也不能用中间的肢体持握任何物品，或将其指定为当前使用的双手。</p>",
+      "name": "惯于四足 Consistently Quadrupedal",
+      "description": "<p>长期以四肢奔跑，使你中间的一对手臂变得更加粗壮有力。处于四足姿态时，你的陆地速度为35英尺。即使处于双足姿态，你也不能用中间的肢体拿着物品，或将其指定为当前使用的双手。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You don't have the Galloping Grip feat.",
-          "text": "你没有奔驰持握专长。"
+          "text": "你没有奔行持握专长。"
         }
       ]
     },
     "Py6pLv4wKxeLPSQn": {
-      "name": "联结协同虚招 Bonded Tandem Feint",
-      "description": "<p>你与伙伴擅长合力诱导敌人，使其彻底失去应对。当你或伙伴[[/act feint]]并取得大成功时，目标面对你或联结伙伴对其进行的近战与远程攻击时，还会处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态，持续至你的下个回合结束。</p>",
+      "name": "羁绊协同虚招 Bonded Tandem Feint",
+      "description": "<p>你和伙伴擅长联手诱敌，使敌人彻底失去应对。当你或伙伴[[/act feint]]获得大成功时，直到你的下回合结束，目标对你或羁绊伙伴进行的近战与远程攻击也陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a bond with the Sympathetic Bond feat or dragonkin partner bond feature.",
-          "text": "你通过共感联结专长或龙人的伙伴联结能力，与他人建立了联结。"
+          "text": "你通过共感羁绊专长或龙人的伙伴羁绊特性拥有羁绊。"
         }
       ]
     },
@@ -13658,10 +13658,10 @@
     },
     "QQI5h2C4YPoIOreo": {
       "name": "平衡尾 Balancing Tail",
-      "description": "<p>你已经充分认识到盘卷尾巴的价值，难以想象没有它的生活，恐怕会整天摔倒。幸好，即使在最棘手的情况下，它也能帮助你保持平衡。你进行@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{保持平衡}的特技检定获得+1环境加值，用来抵抗@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}尝试的反射DC也获得+1环境加值。只要尾巴没有持握物品，你身处狭窄表面或不平地面时便不会处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
+      "description": "<p>你已经充分认识到自己抓握尾的好处。没有它的日子简直难以想象——你大概会一直摔跤。幸好，即便在最棘手的情况下，它都能帮你@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]。你在平衡的特技检定上获得+1环境加值，对抗@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]你的尝试时，反射DC获得+1环境加值。只要尾巴没有持握物品，你在狭窄表面或不稳地面上就不会陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>"
     },
     "Qd4qYF4Lzi7dNsU6": {
-      "name": "凶棘臂甲 Dire Armplates",
+      "name": "凶厉臂甲 Dire Armplates",
       "description": "<p>你的臂甲经过大幅强化，布满威吓般竖立的尖锐棘刺。举起臂甲时，你进行[[/act demoralize]]的检定获得+2环境加值。当你以反应对一次近战打击@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}时，会折断一些棘刺，对攻击者造成@Damage[floor(@item.origin.level/3)d8[piercing]]伤害，该攻击者进行基础反射豁免，对抗你的职业DC或法术DC中较高者。大失败时，棘刺嵌入血肉，使该生物额外受到@Damage[floor(@item.origin.level)d4[persistent,bleed]]伤害。12级及此后每三级，穿刺伤害增加1d8，持续穿刺伤害增加1d4。</p>",
       "cnPrerequisites": [
         {
@@ -13683,12 +13683,12 @@
       ]
     },
     "QqUYiPypN4T6eVnD": {
-      "name": "黏液牢缚 Thoroughly Slimed",
-      "description": "<p>喷出的黏液一接触空气便会变稠，具有强大的阻滞能力，甚至可能将敌人困在原地。你使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]{黏液喷射}或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]时，区域内生物必须尝试进行@Check[reflex|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者。失败时，它们陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}状态，持续1轮。大失败时，它们陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙2}与@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}状态，持续1轮。</p>"
+      "name": "黏个彻底 Thoroughly Slimed",
+      "description": "<p>你喷出的黏液接触空气便会变稠，产生可观的阻滞力，甚至可能将敌人锁在原地。使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]时，区域内的生物必须对你的职业DC与法术DC中较高者进行@Check[reflex|against:class-spell]豁免。失败时，@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}，持续1轮。大失败时，@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙2}且@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]，持续1轮。</p>"
     },
     "QyNx2OpuB69ULaYw": {
-      "name": "临阵速学 Quick Study",
-      "description": "<p><strong>触发</strong>你掷先攻。</p><hr /><p>学者可以离开图书馆，图书馆却不会离开学者的脑海，即使局势已转为暴力也是如此。你可以对30尺内一个你正在观察的生物尝试@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}。</p>"
+      "name": "快速研习 Quick Study",
+      "description": "<p><strong>触发</strong>你掷先攻。</p><hr /><p>你可以让学者离开图书馆，却无法让图书馆离开学者——即使事态升级为暴力冲突也一样。你可以针对30尺内一个你正在观察的生物尝试@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]。</p>"
     },
     "R6TO8sWcecA2NT40": {
       "name": "银河旅人 Galactic Traveler",
@@ -13696,7 +13696,7 @@
     },
     "RJBB7n8ElZCLmQv5": {
       "name": "迷惑特技 Confounding Aerobatics",
-      "description": "<p>你成功@UUID[Compendium.pf2e.actionspf2e.Item.Qf1ylAbdVi1rkc8M]{空中机动}时，将特技检定结果与一个在你此次移动中的任何时刻与你邻接的生物的反射DC比较。成功时，该生物面对你在本回合结束前进行的下一次打击时，处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>",
+      "description": "<p>你成功[[/act maneuver-in-flight dc=reflex]]时，将特技检定结果与一个在你此次移动中的任何时刻与你邻接的生物的反射DC比较。成功时，该生物面对你在本回合结束前进行的下一次打击时，处于@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13716,7 +13716,7 @@
     },
     "RSZ9IVp3S0xbAV0y": {
       "name": "巨龙吐息 Draconic Breath",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你不再只是模仿龙人的能量吐息，如今已能引导真正巨龙的力量，喷出强大能量。选择一种与特定巨龙对应的伤害类型。你可以将此能量喷成@Template[cone|distance:15]或@Template[line|distance:30]，造成所选类型的@Damage[14d6[untyped],4d6[persistent,untyped]|options:area-damage]{14d6伤害加上4d6持续伤害}，目标进行@Check[reflex|against:class-spell|basic|options:area-effect,inflicts:frightened]豁免，使用你的职业DC或法术DC中较高者。大失败时，目标还陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}状态。</p>"
+      "description": "<p><strong>频率</strong>每天一次。</p><hr /><p>你已超越模仿龙人能量吐息的程度，学会引导真龙的力量，喷吐其强大能量。选择一种对应特定巨龙的伤害类型（《异形核心》中巨龙的对应资料见《玩家核心》330页表格）。你可以喷吐这股能量，形成@Template[cone|distance:15]或@Template[line|distance:30]，造成所选类型的@Damage[14d6[untyped],4d6[persistent,untyped]|options:area-damage]{14d6伤害与4d6持续伤害}（@Check[reflex|against:class-spell|basic|options:area-effect,inflicts:frightened]豁免，使用你的职业DC或法术DC中较高者）。大失败的目标还陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧2}。</p>"
     },
     "RSkp1CPNemSqoEUx": {
       "name": "挂载点 Hardpoint",
@@ -13749,8 +13749,8 @@
       "description": "<p>你全面升级了机体操作系统，以自身遗传标记克隆出的生物工程部件，系统地替换电控机械部件。你失去科技特征，获得生物科技特征。你已植入体内及未来植入自身的所有电控机械殖装，都失去科技特征，并获得生物科技特征。</p>"
     },
     "RlReZVLpheq1bdfk": {
-      "name": "灵活持握 Flexible Grip",
-      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>额外的拇指让你能迅速调整武器的持握方式，这些武器通常需要更多注意力才能操作。你交互，将一个持握物品的持握方式由单手改为双手，或由双手改为单手。</p>"
+      "name": "灵活握持 Flexible Grip",
+      "description": "<p><strong>频率</strong>每轮一次</p><hr /><p>额外的拇指让你能够迅速改变对武器的控制方式，这对其他人通常需要更多精力。你进行交互，将拿着的一件物品从单手持握改为双手持握，或反之。</p>"
     },
     "Rrl2NPYekwkurnwZ": {
       "name": "区域防御者 Area Defender",
@@ -13785,7 +13785,7 @@
     },
     "SAkw1zr6z8PKV3ZF": {
       "name": "怒意释放 Unleashed Anger",
-      "description": "<p>你释放对局势压抑已久的怒火。你的体型增加至大型，并陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}状态。近战伤害获得+1状态加值。除本段所述外，这不会改变你的速度、触及范围或其他数据。穿戴的装备自动调整大小，适应新形态，但一旦离开你便立即恢复原尺寸。效果持续1轮。你可以维持至多10分钟，但之后必须在通常形态中度过至少10分钟，才能再次使用怒意释放。</p><hr /><p><strong>特殊</strong>如果你是@UUID[Compendium.sf2e-anachronism.heritages.Item.EkcXZdHjO9nDhMRk]{赤血马德罗萨莱人}，可以在使用怒意释放后立即以自由动作使用@UUID[Compendium.sf2e-anachronism.actions.Item.Mfih4GjatO1sw2Ug]{可控狂暴}。如此做时，你的近战伤害获得+2状态加值。</p>"
+      "description": "<p>你将对局势压抑已久的愤怒释放出来。你的体型增至大型，并陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}。你的近战伤害获得+1状态加值。除这里列明的变化外，这不会改变你的速度、触及或其他数据。你穿戴的装备自动调整大小以适应新形态，但若离开你的持有，就会立即恢复原本尺寸。这些效果持续1轮。你可以维持至多10分钟，但之后必须以自然形态度过至少10分钟，才能再次使用怒意释放。</p><hr /><p><strong>特殊</strong>如果你是@UUID[Compendium.sf2e-anachronism.heritages.Item.EkcXZdHjO9nDhMRk]，可以在使用怒意释放后立即用一个自由动作进行@UUID[Compendium.sf2e-anachronism.actions.Item.Mfih4GjatO1sw2Ug]。若如此做，你获得近战伤害的+2状态加值。</p>"
     },
     "SH4dIRXZtdS7LMIY": {
       "name": "口器增生 Enlarged Proboscis",
@@ -13811,7 +13811,7 @@
     },
     "ScyZXD9RG1jVhzU2": {
       "name": "了解观众 Know Your Audience",
-      "description": "<p>你总有一种理解观众的非凡天赋。如果目标对你的态度是不关心或更好，你对其进行[[/act sense-motive rollOption=\"know-your-audience\"]]的察觉检定获得+2环境加值。</p>"
+      "description": "<p>你总有洞悉观众的奇异本领。若目标对你的态度为不关心或更好，你用于[[/act sense-motive rollOption=\"know-your-audience\"]]的察觉检定获得+2环境加值。</p>"
     },
     "SxC0caVZNz4vsxZM": {
       "name": "越野机动 Off-Road Transport",
@@ -13826,24 +13826,24 @@
       "description": "<p>你的皮肉与骨骼已磨损至某些伤害类型不再像你生前那样对它们有效。你获得对特定伤害类型的抗力，等于你等级的一半。噬咬尸族获得挥砍抗力，残缺尸族获得穿刺抗力，蹒跚尸族获得钝击抗力。</p>"
     },
     "TY7Jtspbyg5ALLgS": {
-      "name": "炫耀成性 Show-Off",
-      "description": "<p>炫耀不只是你的行为，更是你本性的一部分。你可以使用表演来[[/act demoralize skill=performance]]、[[/act lie skill=performance]]或[[/act make-an-impression skill=performance]]。如果你刚做出令人赞叹的举动，例如在攻击、豁免或检定中掷出大成功，壮举的余韵未散，你的表演检定获得+2环境加值，持续1分钟。某个举动是否足够惊艳、值得赋予此加值，由GM最终决定。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.JNIAimpO48hgxhfN]</p>"
+      "name": "爱现 Show-Off",
+      "description": "<p>炫耀不只是你会做的事，更是你的一部分。你可以用表演进行[[/act demoralize skill=performance]]、[[/act lie skill=performance]]或[[/act make-an-impression skill=performance]]。若你刚完成令人印象深刻的举动——例如攻击、豁免或检定获得大成功——你在接下来1分钟的表演检定获得+2环境加值，因为人们仍记得你的精彩表现。某个举动是否足以获得此加值，由GM最终决定。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.JNIAimpO48hgxhfN]</p>"
     },
     "TilhFOG89jo02XsE": {
       "name": "滑溜黏液 Slick Mucus",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>当速度至关重要时，你分泌出滑溜的黏液。直到你的回合结束，每当你离开一个方格，便在该方格内使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]{黏液喷射}。如果你处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{束缚}状态，你可以尝试脱逃，并获得+2环境加值。然后你可以行走。这次行走期间，你的速度获得+10尺环境加值。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>需要速度时，你会分泌湿滑的黏液。直到你的回合结束，每当你离开一个方格，都会对该方格使用@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]。如果你正处于@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]或@UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]状态，可以尝试逃脱，并获得+2环境加值。随后你可以行走。在此次行走中，你的速度获得+10尺环境加值。</p>"
     },
     "TvbKI0xTXy6trfRx": {
       "name": "传统守护者 Keeper of Traditions",
       "description": "<p>你深谙族人的历史与习俗，并能利用这些知识影响维萨尼（verthani）同胞及威瑟斯（Verces）的其他公民。你可能是学者或外交官，也可能是纯净者（Pure Ones）的一员。你用社群检定@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}威瑟斯与维萨尼的相关知识时，获得+1环境加值。此外，你对抗维萨尼及威瑟斯其他公民进行的基于魅力的技能检定获得+1环境加值。</p>"
     },
     "U6FUx6R3PgeDpEDK": {
-      "name": "灵敏嗅角 Sensitive Rhinophores",
-      "description": "<p>你拥有一对棒状结构，能品尝周围的空气或水流，让你通过气味察觉他人的存在。你获得距离为30尺的模糊嗅觉；水下时，此距离增加至60尺。如果你处于下风或下游，GM通常会将距离翻倍；上风或上游时则减半。</p>"
+      "name": "敏锐嗅角 Sensitive Rhinophores",
+      "description": "<p>你拥有一对棒状结构，能品尝周围空气或水体的气味，藉此察觉其他生物的存在。你获得范围30尺的不精确嗅觉；在水下时，范围增加至60尺。如果你处于下风处或下游，GM通常会将范围加倍；若位于上风处或上游，则将范围减半。</p>"
     },
     "U7J3bErs8XrVCNmV": {
-      "name": "无尽惯性 Unstoppable Inertia",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>你将陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢}或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]。</p><hr /><p>你拒绝停下脚步，迫使自己突破足以阻止大多数生物的效果。你将触发状态的效果延迟至你的下回合结束。状态被延迟期间，每次你使用移动类动作，都会使该状态再延迟1轮，至多6轮。如果状态具有持续时间，直到延迟结束后才开始计算。此能力结束后，你不能进一步延迟或阻止该状态。</p>"
+      "name": "不可阻挡的惯性 Unstoppable Inertia",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>你将陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]状态。</p><hr /><p>你拒绝停下，突破足以阻止大多数生物的效果。你将触发状态的效果推迟至你下一回合结束。在该状态被推迟期间，每次使用移动动作，你便将其再推迟1轮，最多6轮。如果该状态具有持续时间，只有推迟结束后才开始计算持续时间。此能力结束后，你不能进一步推迟或阻止该状态。</p>"
     },
     "U9AtNbpmav4v6ZPh": {
       "name": "死咬 Latch On",
@@ -13858,7 +13858,7 @@
     },
     "UVgnvpU5ucGXRMfH": {
       "name": "深不可测的悲伤 Unfathomable Sorrow",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>一个敌人使你陷入惊惧，或使你受到持续心灵伤害。</p><hr /><p>你深重的悲伤使来自他人的负面情绪反扑回去。触发生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}，且该敌人的惊惧状态值不能降至1以下，直到你的下回合开始。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐于悲伤，深不可测的悲伤的频率就变为每分钟一次。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人使你陷入惊惧，或使你受到持续心灵伤害。</p><hr /><p>你深沉的悲伤使他人投来的负面情绪反过来倾泻到他们自己身上。触发生物变为@UUID[Compendium.pf2e.conditionitems.Item.TBSHQspnbcqxsmjL]{惊惧1}，而且直到你的下个回合开始，该敌人都无法将惊惧状态降至1以下。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐为悲伤，深不可测的悲伤的频率就是每分钟一次。</p>"
     },
     "UxnOyz4dOECDaEv9": {
       "name": "灾厄转嫁 Unlucky for Some",
@@ -13873,8 +13873,8 @@
       "description": "<p>你的实光躯体中整合了一件独特武器，可能是刀刃手臂、肩装冷冻炮，或发射闪亮卡通爱心的飞吻攻击。选取此专长时，你获得以下一种自选的无武装攻击。每种攻击均具有无武装特征。</p><ul><li><p>一种造成1d8伤害的近战无武装攻击。</p></li><li><p>一种造成1d6伤害、具有灵巧和娴熟特征的近战无武装攻击。</p></li><li><p>一种造成1d6伤害、射程增量为30尺的远程无武装攻击。</p></li><li><p>一种造成1d4伤害、射程增量为60尺的远程无武装攻击。</p></li></ul><p>做出上述决定后，从以下选项中选择武器造成的伤害类型及对应的武器组：酸蚀（腐蚀武器组）、钝击（斗殴、棒或锤武器组）、寒冷（冷冻武器组）、电击（电击武器组）、火焰（喷焰或激光武器组）、穿刺（斗殴、刀或矛武器组）、挥砍（斗殴、刀或剑武器组），或音波（音波武器组）。</p>\n<p>5级时，每当你用实光武器重击，便获得其重击专精效果。</p>"
     },
     "VjTrdYPBcKEYMMh8": {
-      "name": "多疑哨兵 Paranoid Lookout",
-      "description": "<p>你时刻警惕，绝不肯被打个措手不及，始终留意敌人。无论追踪你的是卡德瑞卡（Kadrical）的代理人还是企业间谍，只要它们现身，你都准备好迅速行动。在进行@UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]{侦察}探索活动时掷先攻，你可以掷两次并取较好结果。</p>"
+      "name": "疑惧哨兵 Paranoid Lookout",
+      "description": "<p>你时刻警惕，不愿被打个措手不及，总在留意敌人。无论追捕你的是卡德瑞卡的代理人还是企业间谍，只要他们出现，你都会准备好迅速行动。你在使用@UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]探索活动期间骰先攻时，可以骰两次并取较高结果。</p>"
     },
     "VsWhJvllZtcdc3pg": {
       "name": "身份模仿 Identity Mimicry",
@@ -13888,8 +13888,8 @@
       ]
     },
     "W6iBEmfickLIHbfk": {
-      "name": "文化融入者 Cultural Integrator",
-      "description": "<p>你对拉西尔（Raxil）以外某个世界的文化格外着迷，并运用融入社群的天赋，成为该文化传统的一部分。你获得@UUID[Compendium.pf2e.feats-srd.Item.ihN8gkHSdPG9Trte]{异族情谊}通用专长，以及一个所选族裔的1级族裔专长。</p>"
+      "name": "文化融入 Cultural Integrator",
+      "description": "<p>你对拉西尔以外某个世界的文化格外着迷，并运用融入社群的才能，融入了这一文化的传统。你获得@UUID[Compendium.pf2e.feats-srd.Item.ihN8gkHSdPG9Trte]（Adopted Ancestry）通用专长，以及所选族裔的一个1级族裔专长。</p>"
     },
     "WASztmz1VA4HJAMQ": {
       "name": "化学鉴赏家 Chemical Connoisseur",
@@ -13904,7 +13904,7 @@
     },
     "WYdQ9BcYXGILgVOp": {
       "name": "复古科技 Retrotech",
-      "description": "<p>你或许不记得过去，但内心的某个部分天生理解大断层（Gap）之前古代科技的基本布局与用户界面。选择计算机或手艺之一成为受训。如果你已在两项技能上受训，则改为在一项与科技有关的学识技能上受训。你使用计算机、手艺或驾驶进行@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]{回忆知识}检定，以辨识大断层之前设计的古代科技时，获得+2环境加值。</p>"
+      "description": "<p>你或许不记得过去，但你内心的某一部分天生就理解古老的大断层前科技的基本布局与用户界面。选择计算机或手艺，该技能变为受训。若两者均已受训，则改为使一项与科技有关的学识技能变为受训。使用计算机、手艺或驾驶进行@UUID[Compendium.pf2e.actionspf2e.Item.1OagaWtBpVXExToo]检定，以辨识大断层前设计的古代科技时，你获得+2环境加值。</p>"
     },
     "Wc0MPfCQkXe8FWZV": {
       "name": "甩脱 Shake 'Em Off",
@@ -13934,7 +13934,7 @@
     },
     "XqF4tIIUWvWI00cC": {
       "name": "录制达人 Hit Record",
-      "description": "<p>你时刻都在录制，追求完美的拍摄角度或精彩音频片段。你可以在进行其他探索活动的同时进行直播探索活动。此外，只要你自上次尝试赚取收入以来已录制至少8小时素材，你使用这些影像进行@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{赚取收入}的检定（例如表演或信息圈学识）便获得+1环境加值。若你在表演上达到大师，此加值增加至+2；达到传奇时，增加至+3。</p>",
+      "description": "<p>你时刻都在录制，追求完美的拍摄角度或精彩音频片段。你可以在进行其他探索活动的同时进行@UUID[Compendium.sf2e-anachronism.actions.Item.n2QwzNZLrpVnM58K]探索活动。此外，只要你自上次尝试赚取收入以来已录制至少8小时素材，你使用这些影像进行@UUID[Compendium.pf2e.actionspf2e.Item.QyzlsLrqM0EEwd7j]{赚取收入}的检定（例如表演或信息圈学识）便获得+1环境加值。若你在表演上达到大师，此加值增加至+2；达到传奇时，增加至+3。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -13944,13 +13944,13 @@
       ]
     },
     "Y0JmiMh4SKti5Kgk": {
-      "name": "万有理论 Theory of Everything",
-      "description": "<p>你以虔诚的信仰探求信息，因而对广泛的主题有所洞见与理解。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}技能专长。每日准备期间，你可以重新审视洞见的语境，更换任何额外学识技能专长所选择的学识技能；但如果该学识正被用作某项永久角色选项的先决条件，而新学识无法满足该条件，则不能更换。</p>",
+      "name": "万物理论 Theory of Everything",
+      "description": "<p>你以热烈虔诚的态度获取信息，因此能洞察并理解广泛的主题。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]（Additional Lore）技能专长。在每日准备时，你可以重新梳理领悟，为自己的任意额外学识技能专长更换所选学识技能；但若该专长正被用作某个永久角色选项的先决条件，而新选的学识技能无法满足该条件，则不能更换。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "legendary in one or more Lore skills, follower of Yaraesa",
-          "text": "一项或更多学识技能达到传奇，信奉亚莱纱（Yaraesa）"
+          "text": "一项或更多学识技能达到传奇熟练度；亚莱纱的追随者"
         }
       ]
     },
@@ -13981,13 +13981,13 @@
       ]
     },
     "YS5Kia3d15gzwIpi": {
-      "name": "维系链接 Hold the Link",
-      "description": "<p>你受到心灵伤害时，那种痛苦令你久久难忘，但你已学会抓住痛苦，与心灵攻击者分享，让它明白其中滋味。你使用@UUID[Compendium.sf2e-anachronism.feats.Item.9ETgzl8CPIJ5NjAA]反应并结算其效果后，目标生物对抗心灵效果的豁免受到–1状态减值，且获得等于你等级一半的对心灵效果的弱点，直到你的下回合结束。</p><hr /><p><strong>特殊</strong>如果目标对心灵伤害具有抗力（但并非免疫），则改为在持续时间内失去该抗力。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.WV7zGeEKrGlL7XlH]{效果：维系链接}</p>",
+      "name": "维系连接 Hold the Link",
+      "description": "<p>心灵伤害带来的痛苦难以忘怀，但你已学会抓住痛苦，与心灵攻击者分享，让其体会。使用@UUID[Compendium.sf2e-anachronism.feats.Item.9ETgzl8CPIJ5NjAA]反应并结算效果后，目标生物对心灵效果的豁免承受–1状态减值，并获得等于你等级一半的心灵效果弱点，持续至你的下回合结束。</p><hr /><p><strong>特殊</strong>若目标具有心灵伤害抗力（而非免疫），则改为在持续时间内失去该抗力。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.WV7zGeEKrGlL7XlH]{效果：维系链接}</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Shared Reverb",
-          "text": "共振回响"
+          "text": "共享回响"
         }
       ]
     },
@@ -13997,7 +13997,7 @@
     },
     "YgalgcgrAZcjb6SY": {
       "name": "猎手而非猎物 The Hunter, Not the Hunted",
-      "description": "<p>马拉塔（Marata）最凶猛的掠食者也是最狡猾的猎手，试图隐匿时几乎不留痕迹。你在自然地形中用于[[/act hide]]和[[/act sneak]]的检定获得+1环境加值，并在自然地形中用于@UUID[Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk]{掩盖行踪}和[[/act track]]的生存检定获得+1环境加值。你始终视为正在掩盖踪迹，即使在探索模式下选择了其他活动。</p>"
+      "description": "<p>马拉塔最凶猛的掠食者，也往往是最狡猾的猎手，隐蔽行踪时几乎不留痕迹。你在自然地形中[[/act hide]]和[[/act sneak]]时获得+1环境加值，在自然地形中@UUID[Compendium.pf2e.actionspf2e.Item.SB7cMECVtE06kByk]和[[/act track]]的生存检定上也获得+1环境加值。即使探索模式中选择了其他活动，你也始终视为正在掩盖踪迹。</p>"
     },
     "YrECz496dqJ1TBWQ": {
       "name": "光学升级 Optical Upgrade",
@@ -14038,8 +14038,8 @@
       "description": "<p>你有个加固底盘，能在不干扰你移动、也不增大你体型的前提下保护你的机体。在你进行每日准备时，能在外底盘上涂抹特殊配方的涂层或添加额外的加固材料。这种涂层会赋予你硬度，数值等同于你的等级的一半（向上取整）。每日你第一次由于重击而承受伤害或者生命值降低至一半或更少时，这种涂层便会遭到损耗，使得你失去该专长提供的硬度，直至你再次进行每日准备为止。</p>"
     },
     "ZCUlkA6hxTljqfMX": {
-      "name": "不懈滚行 Relentless Roller",
-      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你将陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙}、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭}、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢}或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]。</p><hr /><p>面对无力感，你将躁动不安化为永不止步、越行越快的渴望，即使感觉迟缓也不例外。你的各项速度获得+20尺状态加值，持续1轮。</p>"
+      "name": "不息滚动 Relentless Roller",
+      "description": "<p><strong>频率</strong>每小时一次</p>\n<p><strong>触发</strong>你将陷入@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]、@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]状态。</p><hr /><p>面对无力的处境，你将躁动转化为不停加速的执念，即使身体迟缓也不例外。你的所有速度获得+20英尺状态加值，持续1轮。</p>"
     },
     "ZJ6t9InRjOYY5NEm": {
       "name": "不倦学子 Insatiable Student",
@@ -14047,12 +14047,12 @@
     },
     "ZLM5cShTu3qWQBet": {
       "name": "长尾 Long Tail",
-      "description": "<p>你训练自己利用卷握尾巴的额外触及，将其转化为优势。你可以用尾巴进行交互，以拾起、传递或拿取物品，距离比双手通常的触及远至多5尺。你可以将尾巴持有的物品松开，放入相邻方格。你持用的@UUID[Compendium.sf2e-anachronism.equipment.Item.KA4zMLBuYb3DgUe6]{尾刃}获得长触及特征。</p>",
+      "description": "<p>你通过训练，学会利用抓握尾更远的触及范围，并将这一特点转化为优势。你可以用尾巴交互，拾取、递送或拿取物品，其距离比双手通常的触及范围远5英尺。你可以将尾巴持握的物品放开到一个相邻方格中。你持用的@UUID[Compendium.sf2e-anachronism.equipment.Item.KA4zMLBuYb3DgUe6]获得长触及特征。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "expert in Survival",
-          "text": "生存技能专家"
+          "text": "生存专家。"
         }
       ]
     },
@@ -14086,19 +14086,19 @@
     },
     "aPdE8ly9vQWxiRDC": {
       "name": "独立LFAN Independent LFAN",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p>你的LFAN中有一套初级人工智能，可以启动它来加快基于LFAN的活动。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}，持续1分钟。你只能将额外动作用于以LFAN持有的武器进行打击、通过LFAN与物体交互，或执行具有LFAN特征的动作。</p><hr /><p><strong>特殊</strong>如果你具有@UUID[Compendium.sf2e-anachronism.feats.Item.HMrxQvSTPSbaUmUd]专长，可以将额外动作用于[[/act disarm]]、[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]。</p>"
+      "description": "<p><strong>频率</strong>每天一次。</p>\n<p>你的LFAN内置基础人工智能，激活后能加快以LFAN进行的活动。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]，持续1分钟。这一额外动作只能用于以LFAN持握的武器打击、用LFAN与物体交互，或执行具有LFAN特征的动作。</p><hr /><p><strong>特殊</strong>若你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.HMrxQvSTPSbaUmUd]专长，还可用该额外动作[[/act disarm]]、[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]。</p>"
     },
     "aRYbvlWhIpnMUZVJ": {
       "name": "殖装狂入门 Augmented Dedication",
       "description": "<p>你每为身体增添一项定制改造，都会加深与自身肉体的联系。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长。你的植入上限增加两个。</p>"
     },
     "adDVh2HLP9Msx8zI": {
-      "name": "滚滚向前 On A Roll",
-      "description": "<p>没有什么能阻止你前进。每当你使用具有移动特征的动作，便对抗将施加@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{禁足}、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{麻痹}、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{缓慢}或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]状态的效果的豁免获得+2环境加值，直到你的下回合结束。如果你将陷入疲乏、禁足、麻痹、缓慢或被压制，且持续至少2轮，将其持续时间减少1轮。</p>"
+      "name": "滚动不停 On A Roll",
+      "description": "<p>没有什么能阻止你前进。每次使用带有移动特征的动作时，你对抗会造成@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]、@UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]、@UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]、@UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]或@UUID[Compendium.sf2e-anachronism.conditions.Item.enA7BxAjBb7ns1iF]状态的效果的豁免获得+2环境加值，持续至你下一回合结束。当你将陷入持续至少2轮的疲乏、禁足、麻痹、缓慢或被压制状态时，将该持续时间缩短1轮。</p>"
     },
     "adHRTL5l1CVCiPhB": {
       "name": "分享好运 Spread the Wealth",
-      "description": "<p>为何把所有好运都留给自己？当你是个活生生的幸运符时，就该与朋友分享成功，尤其在他们需要援手之际。你进行协助时，只要所用技能的熟练度至少为专家，协助的失败和大失败就改为视作成功。</p>"
+      "description": "<p>为什么把好运全留给自己？身为活生生的幸运符，把成功分给朋友很重要，尤其在他们需要援手时。你协助时，只要所用技能至少为专家，协助的失败与大失败都改为成功。</p>"
     },
     "auYgbiGDpvqSHWgK": {
       "name": "惊异变色 Startling Shift",
@@ -14113,7 +14113,7 @@
     },
     "bE6Xd0d2319oUpOE": {
       "name": "活体飞弹 Living Missile",
-      "description": "<p><strong>触发</strong>你在与一个敌人相邻的位置结束移动。</p>\n<p><strong>需求</strong>你正使用科技物品（例如喷气背包或跳跃喷射器）飞行。</p><hr /><p>你头朝前冲向敌人，对其进行[[/act shove skill=acrobatics]]，以特技检定代替通常的运动检定。成功或大成功时，即使你没有飞行速度，也可以改为以飞行而非行走跟上目标。</p>",
+      "description": "<p><strong>触发</strong>你在与一个敌人相邻的位置结束移动。</p>\n<p><strong>需求</strong>你正使用一件科技物品进行@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]（例如@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]）。</p><hr /><p>你头朝前冲向敌人，对其进行[[/act shove skill=acrobatics]]，以特技检定代替通常的运动检定。成功或大成功时，即使你没有飞行速度，也可以改为以飞行而非行走跟上目标。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14123,32 +14123,32 @@
       ]
     },
     "bOdXpqwOBEJQkqh4": {
-      "name": "沃尔拉斯之库的淬炼 Hardened in the Vault",
-      "description": "<p>你的肉体在沃尔拉斯之库（Vault of Vorlath）锻造而成，塑造你的是曾遭受残酷实验的雇佣兵。你获得@UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{顽强}专长。每日一次，如果你用于移除持续伤害的纯骰检定失败，你可以用自由动作重掷检定并取较高结果；这是幸运效果。</p>",
+      "name": "堡中锤炼 Hardened in the Vault",
+      "description": "<p>你的身体由曾遭残酷实验的佣兵们在沃拉斯堡锤炼而成。你获得@UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]（Diehard）专长。每天一次，若你移除持续伤害的纯骰检定失败，可以用自由动作重掷并取较高结果；这是幸运效果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "vorlathi worlanisi heritage",
-          "text": "沃拉斯沃拉尼西人传承"
+          "text": "沃拉斯沃兰人传承"
         }
       ]
     },
     "bRZsZmonloMTwjcE": {
-      "name": "原能活力 Primal Vitality",
-      "description": "<p>尽管你与第一世界（First World）的先祖渊源可能已相隔甚远，其中的某点火花依然在你体内跃动，使你与生命产生超自然的强大联系。你行走两次，可以穿过其他生物的空间而无需[[/act tumble-through]]。你穿过其空间的生物中，由你选择的生物恢复@Damage[@actor.level[healing]]生命值，等于你的等级。具有虚能治疗的生物将此视作虚能效果。移动结束时，你获得等于自身等级的临时生命值，持续1分钟。</p>"
+      "name": "原能生机 Primal Vitality",
+      "description": "<p>不论你与源自第一世界的血脉相隔多远，它的一点火花仍在你体内跳动，使你与生命之间拥有超自然的强大联系。你行走两次，并能穿过其他生物的占据空间，无须[[/act tumble-through]]。你可以选择你所穿过占据空间的生物，使其恢复等于@Damage[@actor.level[healing]]的生命值。具有虚能治疗的生物将其视为虚能效果。移动结束时，你获得等于你等级的临时生命值，持续1分钟。</p>"
     },
     "beddIQRraCn5ZDJv": {
       "name": "火晶射线 Fire Crystal Beam",
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你启动整合在体内的魔法科技水晶，使其射出一道120尺长的异界能量线，撕裂时空结构。你对线形区域内的生物造成@Damage[10d6[force]]伤害。区域内每个生物必须尝试一次@Check[fortitude|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong>该生物受到一半伤害，且你将其传送至线形区域内自选的未占用空间，距离至多15尺。</p>\n<p><strong>失败</strong>该生物受到全额伤害，且你将其传送至线形区域内自选的未占用空间，距离至多30尺。</p>\n<p><strong>大失败</strong>该生物受到双倍伤害，陷入@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑1}，且你将其传送至线形区域内任意自选的未占用空间。</p>"
     },
     "bhs6rPptJgMDZ9X0": {
-      "name": "老练预备 Expert Set-Up",
-      "description": "<p><strong>触发</strong>你掷先攻。</p><hr /><p>无论出于耐心分析还是一时灵感，你都做好了战斗准备。你可以交互取出一件武器，或进行快步。</p>",
+      "name": "巧妙准备 Expert Set-Up",
+      "description": "<p><strong>触发</strong>你骰先攻。</p><hr /><p>无论源于耐心分析还是灵光一现，你都已准备好战斗。你可以进行交互拔出一件武器，或者快步。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Lime-blooded Madrosarai heritage or Stone-blooded Madrosarai heritage",
-          "text": "青柠血马德罗萨莱人传承或石血马德罗萨莱人传承"
+          "text": "青色血马德罗萨莱人传承或石血马德罗萨莱人传承"
         }
       ]
     },
@@ -14177,22 +14177,22 @@
     },
     "bzi25VsEWKHgpotV": {
       "name": "广谱火力排斥装置 Wide-Spectrum Artillery Repulsion Device",
-      "description": "<p>你将广谱火力排斥装置（Wide-Spectrum Artillery Repulsion Device，简称WARD）整合进LFAN，发出能量以吸收来袭投射物。WARD默认始终启动，但你可以用一个交互动作关闭或重新启动它。WARD生效期间，你因远程攻击受到的任何伤害，先作用于力场护盾的生命值，再作用于你的生命值（包括临时生命值）。如果一次攻击使WARD降至0点生命值，你受到剩余伤害，WARD关闭，并且在10分钟内不能再次启动。你的WARD具有@Damage[39[healing]]生命值，并在你的回合开始时恢复@Damage[6[healing]]生命值。15级及之后每2级，WARD的总生命值增加3，每次恢复的生命值增加1。</p>"
+      "description": "<p>你在LFAN中整合了广谱火力排斥装置（Wide-Spectrum Artillery Repulsion Device，简称WARD），能够释放能量吸收来袭投射物。WARD默认持续开启，但你可以用一个交互动作关闭或重新开启。当WARD开启时，你将受到的任何远程攻击伤害，都先扣除力场的生命值，再扣除你的生命值（包括临时生命值）。若一次攻击使WARD降至0生命值，你承受溢出的伤害，WARD关闭，且10分钟内无法再次激活。WARD有@Damage[39[healing]]生命值，在你的回合开始时恢复@Damage[6[healing]]生命值。15级及之后每2级，WARD的总生命值增加3，每次恢复量增加1。</p>"
     },
     "bzrvvxwRs9XMn1hN": {
       "name": "上下夹攻 Above and Below",
-      "description": "<p>你与搭档利用体型差异，智取敌人。当你与体型不同的盟友夹击同一个敌人时，该敌人对抗[[/act disarm]]、[[/act feint]]、[[/act reposition]]、[[/act shove]]、[[/act trip]]和[[/act tumble-through]]尝试的DC受到–2环境减值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.lx8R8RLgmxIEkT04]{效果：上下夹攻}</p>",
+      "description": "<p>你与伙伴利用体型差异压制敌人。当你与一名体型不同的盟友夹击同一敌人时，该敌人对抗[[/act disarm]]、[[/act feint]]、[[/act reposition]]、[[/act shove]]、[[/act trip]]和[[/act tumble-through]]尝试的DC承受–2环境减值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.lx8R8RLgmxIEkT04]{效果：上下夹攻}</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a bond with the Sympathetic Bond feat or dragonkin partner bond feature.",
-          "text": "你通过共感联结专长或龙人的伙伴联结能力，与他人建立了联结。"
+          "text": "你通过共感羁绊专长或龙人的伙伴羁绊特性拥有羁绊。"
         }
       ]
     },
     "cHPV1WCH2KrRRiNj": {
       "name": "内耳震感 Inner Ear Temblor",
-      "description": "<p>只要对方移动哪怕一寸，都逃不过你的耳朵。你获得30尺距离的朦胧震动感知。也就是说，你能用耳朵判断是否有生物存在，但无法定位其具体位置。没有移动或不发出声音的生物（例如受到沉默术效果影响的生物），对你仍处于无踪状态。</p>"
+      "description": "<p>只要移动哪怕一寸，就逃不过你的耳朵。你获得30尺震动感知，作为模糊感官。这意味着你能用耳朵判断是否有生物存在，却无法确定其位置。未曾移动或不发出声音的生物（例如受到沉默术影响者），对你仍处于无踪状态。</p>"
     },
     "cP4Z99D13zYZICaC": {
       "name": "纳米医疗防护 Nanomedical Safeguards",
@@ -14259,8 +14259,8 @@
       ]
     },
     "dDKlUGlhc1XKrCE0": {
-      "name": "天生飞车手 Natural Born Speedster",
-      "description": "<p>你一生追逐高速的刺激，驾驶快车自然再合适不过。你在驾驶上受训。如果你已在驾驶上受训，改为在一项与载具有关的学识技能上受训，例如赌博学识、星舰学识、旅行学识或载具学识。你获得@UUID[Compendium.pf2e.feats-srd.Item.K2R1xGTgBnSCDMUl]{特快司机}技能专长。</p>"
+      "name": "天生极速客 Natural Born Speedster",
+      "description": "<p>你一直追逐高速的刺激，驾驶快速载具自然也适合你。你的驾驶变为受训。如果驾驶已经受训，则改为使一项与载具相关的学识技能变为受训，例如赌博学识、星舰学识、旅行学识或载具学识。你获得@UUID[Compendium.pf2e.feats-srd.Item.K2R1xGTgBnSCDMUl]技能专长。</p>"
     },
     "dPszYiqwUW3UyYrZ": {
       "name": "伊扎尔兰领袖的巧思 Izalraan Leader's Ingenuity",
@@ -14269,7 +14269,7 @@
         {
           "index": 0,
           "expected": "Izalraan Izalguun heritage",
-          "text": "伊扎尔贡人的伊扎尔兰传承"
+          "text": "伊扎古恩的伊扎尔兰传承"
         }
       ]
     },
@@ -14304,28 +14304,28 @@
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你在核心中加入了自动修复子程序，以应对严重损伤。你禁用实光投影，并获得快速治疗10，持续1分钟或直到你投影实光躯体，以先发生者为准。</p>"
     },
     "dmaqP4LrdCoXNzvc": {
-      "name": "伊扎尔贡独奏乐团 One-Izalguun Band",
-      "description": "<p>你用多条肢体同时演奏两件或更多乐器，创造自己的旋律、对位旋律与和声，打动观众。你获得@UUID[Compendium.pf2e.feats-srd.Item.lFwfUvH2708rl6i3]{精湛演技}技能专长，可以将其收益用于键盘、打击、弦乐、合成器和管乐器。</p>",
+      "name": "一人乐队 One-Izalguun Band",
+      "description": "<p>你使用多条肢体同时演奏两种或更多乐器，自行奏出旋律、对位旋律与和声，给观众留下深刻印象。你获得@UUID[Compendium.pf2e.feats-srd.Item.lFwfUvH2708rl6i3]技能专长，且可以将其收益用于键盘、打击、弦乐、合成器及管乐器。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Performance",
-          "text": "表演技能受训"
+          "text": "表演受训"
         }
       ]
     },
     "dvNOrgjzXgwvaRjQ": {
-      "name": "如饥似渴的读者 Voracious Reader",
-      "description": "<p>一个主题引起兴趣时，你会尽可能了解它，也能转眼间转向新主题。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}专长。每日准备期间，如果你能访问信息圈或任何相关学习资料，可以更换额外学识专长所选择的学识技能（包括通过额外学识施加给该学识的任何额外技能提升）。由于这次选择的熟练度是暂时的，你不能用它满足专长等永久角色选项的先决条件。</p>"
+      "name": "博览群书 Voracious Reader",
+      "description": "<p>当某个话题引起你的兴趣，你就会尽可能了解它的一切，但也能一转眼便将兴趣转向新的主题。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]专长。每日准备时，只要你能使用信息圈或任何相关学习资料，就可以更换通过额外学识专长选定的学识技能（包括用额外学识赋予该学识技能的所有额外技能提升）。由于这种选择提供的熟练度是临时的，你不能用它满足永久角色选项（例如专长）的先决条件。</p>"
     },
     "eDinWONqcztZYAhb": {
       "name": "同步行动 Synchronized Action",
-      "description": "<p>你骑乘羁绊伙伴投入战斗的本领进一步提升，彼此如同一体同心。当你以羁绊伙伴为坐骑时，你在回合开始时获得3个动作，而非通常的2个。</p>",
+      "description": "<p>你骑着羁绊伙伴投入战斗的本领更上一层楼，仿佛同体同心。当你将羁绊伙伴作为坐骑骑乘时，你在回合开始获得三个动作，而非通常的两个。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Bonded Rider",
-          "text": "龙绊骑手"
+          "text": "羁绊骑手。"
         }
       ]
     },
@@ -14334,13 +14334,13 @@
       "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>你将部分硬光转向一个生物的眼睛，试图使其目眩。你选择的一个30尺内生物必须进行@Check[fortitude|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者。</p>\n<p><strong>失败</strong>该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}状态，持续1轮。</p>\n<p><strong>大失败</strong>该生物目眩3轮。</p>"
     },
     "ejdm893xxpz5Aulz": {
-      "name": "奥术吞噬 Arcane Consumption",
-      "description": "<p>你的血液会吞噬奥术魔法。每当你成功豁免敌人的有害法术或魔法效果时，你获得等于该法术环阶的临时生命值；如果该魔法效果并非法术，则改为等于其等级（如果该法术或特征为奥术，则获得的临时生命值加倍）。你在该效果结算前获得这些临时生命值，持续至你的下一回合结束。</p>",
+      "name": "吞噬奥术 Arcane Consumption",
+      "description": "<p>你的血液吞噬奥术魔法。每当你成功通过对抗敌人有害法术或魔法效果的豁免时，你获得等于法术环级的临时生命值；若魔法效果不是法术，则等于该效果的等级（如果该法术或特征为奥术，则获得的临时生命值翻倍）。你在效果结算之前获得这些临时生命值，持续至你下一回合结束。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Magic Fortification",
-          "text": "魔法防御"
+          "text": "魔法加固"
         }
       ]
     },
@@ -14349,8 +14349,8 @@
       "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong>你因故障状态而进行的一次纯骰检定失败或大失败。</p><hr /><p>经过反复试错，你将核心编程为能够诊断并修复故障系统。重骰触发的纯骰检定，并使用较好的结果。</p>"
     },
     "ewMWv9hHpQosX1cl": {
-      "name": "滚行典范 Roll Model",
-      "description": "<p>你将自己的足部滚珠打造成一件活生生的时装艺术品，成为年轻班特里德人口中的滚行潮人。无论你作为名角将其融入惊艳的表演，还是用它打动那些可能从未见过班特里德人的人，旁人总会忍不住赞赏你的品味与风格。</p>\n<p>你可以选择在交涉受训并获得@UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]{集体印象}技能专长，或在表演受训并获得@UUID[Compendium.pf2e.feats-srd.Item.xqAdXRd2gSQcqp5E]{动人表演}技能专长。如果你已经在其中一项技能受训，就必须选择另一项技能，但可以从这两个技能专长中任选一个。如果你已经在两项技能均受训，则改为在另一项自选技能受训，并可以从这两个技能专长中任选一个。</p>"
+      "name": "滚动典范 Roll Model",
+      "description": "<p>你将球足打造成一件活生生的高级时装艺术品，成为年轻球行族口中的“球星”。无论你身为天后，将它融入令人惊叹的表演，还是用它给可能从未见过球行族的人留下深刻印象，人们都不由得赞叹你的品位与风格。</p>\n<p>你可以使交涉变为受训并获得@UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]技能专长，或使表演变为受训并获得@UUID[Compendium.pf2e.feats-srd.Item.xqAdXRd2gSQcqp5E]技能专长。如果其中一项技能已经受训，你必须选择另一项技能，但可以任选上述两个技能专长之一。如果两项技能均已受训，则改为使另一个自选技能变为受训，并任选上述两个技能专长之一。</p>"
     },
     "fRxIpJltFrK4qgm0": {
       "name": "殖装调和 Augmented Harmony",
@@ -14364,12 +14364,12 @@
       ]
     },
     "fYtsCuzDegGcU0ht": {
-      "name": "梦境庇所 Dream Sanctuary",
-      "description": "<p>你可以将一部分缥缈的梦境领域拉入现实，为你和盟友提供一定的安全保障。你可以每天一次，将@UUID[Compendium.sf2e-anachronism.spells.Item.ASOR3qVrjqStL4Ph]作为3环奥术内在法术施放，但其中附带一名完全依据你的心意构造的商贩（一经选定便无法更改）。你可以向此侍者订购物品，物品等级不得超过你等级的一半（向上取整）。只要你支付了费用，这些物品就会在12小时持续时间结束或你解除该法术时出现。</p>"
+      "name": "梦境庇护所 Dream Sanctuary",
+      "description": "<p>你能够将缥缈梦境领域的一部分拉入现实，为自己和盟友提供一些安全保障。你每天可以将@UUID[Compendium.sf2e-anachronism.spells.Item.ASOR3qVrjqStL4Ph]（cozy crashpad）作为3环奥术内在法术施放一次，不过其中会附带一名完全按照你心意构造的商贩（但一经选定，就不能更改）。你可以向这位侍者订购物品，物品等级不得超过你等级的一半（向上取整）。只要支付费用，这些物品就会在法术12小时持续时间结束时，或你解消法术时出现。</p>"
     },
     "fwYmXKpwBFfeddIa": {
       "name": "我听到的可不是这样 That's Not What I Heard",
-      "description": "<p>你试图说服某人，相信你在信息圈上看到了关于其本人的恶劣传言。选择30尺内的一个目标，进行@Check[society|against:will]检定，对抗其意志DC。</p><hr /><p><strong>大成功</strong>目标分心，意志豁免与交涉检定受到–3状态减值，持续1分钟。目标可以花费一个具有操作特征的单动作，查看通讯器或其他计算机，以提前结束此效果；也可以由另一个生物协助查看设备来结束此效果。</p>\n<p><strong>成功</strong>如同大成功，但减值为–2。</p>\n<p><strong>大失败</strong>目标不在乎你的指控，或知道你在说谎，你因此名声扫地。你的欺骗、交涉与社群检定受到–2环境减值，持续1分钟。</p>",
+      "description": "<p>你试图说服某人，相信你在信息圈上看到了关于其本人的恶劣传言。选择30尺内的一个目标，进行@Check[society|against:will]检定，对抗其意志DC。</p><hr /><p><strong>大成功</strong>目标分心，意志豁免与交涉检定受到–3状态减值，持续1分钟。目标可以花费一个具有操作特征的单动作，查看通讯器或其他计算机，以提前结束此效果；也可以由另一个生物协助查看设备来结束此效果。</p>\n<p><strong>成功</strong>如同大成功，但减值为–2。</p>\n<p><strong>大失败</strong>目标不在乎你的指控，或知道你在说谎，你因此名声扫地。你的欺骗、交涉与社群检定受到–2环境减值，持续1分钟。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.IlVz4LajxYcjwBIV]</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14384,7 +14384,7 @@
     },
     "gEzRzxUUdYQY6aio": {
       "name": "音波同步 Sonic Sync",
-      "description": "<p>你的水晶以共振抵御某些效果，但这往往会扰乱你的魂感。你获得音波抗力5。此外，如果你对造成伤害的音波效果的豁免大失败，你可以用一个自由动作，将魂感改为另一种情绪。</p>"
+      "description": "<p>你的晶体通过共振提供对特定效果的防御，但它们也常常扰乱你的魂感。你获得音波抗力5。此外，如果你对某个造成伤害的音波效果的豁免大失败，可以用自由动作将魂感改变为另一种情绪。</p>"
     },
     "gGlbqs4gEOLrQLwT": {
       "name": "写实外貌 Realistic Appearance",
@@ -14392,16 +14392,16 @@
     },
     "gL7QwV7dZ0tXXBZw": {
       "name": "狂野魂感 Wild Soulfeel",
-      "description": "<p>你如同第一世界的居民一样善变。当你使用同时具有情绪与莫伊舒人特征的动作时，必须立即将魂感调谐为另一种情绪。如果该动作具有持续时间，则改为持续至你的回合结束。你可以尝试通过@Check[flat|dc:15|showDC:all]来保持相同的情绪调谐，但如果失败，该动作的频率就变为每小时一次。</p>"
+      "description": "<p>你像第一世界的居民一样变化无常。使用同时具有情绪与莫伊舒族特征的动作时，你必须立刻将魂感调谐为另一种情绪。如果该动作具有持续时间，其持续时间改为直到你的回合结束。你可以尝试进行@Check[flat|dc:15|showDC:all]，成功便能维持原来的情绪调谐；但若失败，该动作的频率变为每小时一次。</p>"
     },
     "gPtuMm7pHkBy6c3L": {
       "name": "顽强耐力 Stubborn Endurance",
-      "description": "<p>你极难被杀死。你的恢复检定DC等于9+你的@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]{濒死}值；如果你具有@UUID[Compendium.pf2e.feats-srd.Item.AmP0qu7c5dlBSath]{健壮}通用专长，则等于8+你的濒死值。此外，每当有人用通常会使你虚弱一周的魔法（例如@UUID[Compendium.pf2e.spells-srd.Item.IkGYwHRLhkuoGReG]{死者复活}或@UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO]{复活术}仪式）令你复生时，你不受该状态影响。</p>",
+      "description": "<p>你格外难以被杀死。你的恢复检定DC等于9＋@UUID[Compendium.pf2e.conditionitems.Item.yZRUzMqrMmfLu0V1]状态值；若你拥有@UUID[Compendium.pf2e.feats-srd.Item.AmP0qu7c5dlBSath]通用专长，则为8＋濒死状态值。此外，每当有人使用通常会让你衰弱一周的魔法使你复生（例如@UUID[Compendium.pf2e.spells-srd.Item.IkGYwHRLhkuoGReG] raise dead 或@UUID[Compendium.pf2e.spells-srd.Item.kqhPt9344UkcGVYO] resurrect 仪式），你不会遭受这种状态。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Teal-blooded Madrosarai heritage",
-          "text": "马德罗萨莱人的青血传承"
+          "text": "蓝绿色血马德罗萨莱人传承"
         }
       ]
     },
@@ -14437,7 +14437,7 @@
     },
     "h94lF8h8WUREzJh3": {
       "name": "龙族熏陶 Draconic Influence",
-      "description": "<p>为了与巨龙邻居建立平等的友谊，许多雷弗瑞亚人学会了化为它们庞大有翼的形态。你可以每天一次，将@UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]{巨龙形态}作为6环原能内在法术施放。每次施放此内在法术时，你都必须变为同一种战斗形态，该形态在选择此专长时选定。达到17级时，你可以在施法时将此法术升阶至8环。</p>"
+      "description": "<p>为了与巨龙邻居建立平等友谊，许多雷弗瑞亚人学会了化为其庞大的有翼形态。你可以每天一次施放6环原能内在法术@UUID[Compendium.pf2e.spells-srd.Item.5c692cCcTDXjSEzk]（dragon form）。每次施放此内在法术，你必须变成同一种战斗形态，在选取本专长时决定。17级时，你可以在施放时将其升至8环。</p>"
     },
     "hEisOLfq9mtR11wK": {
       "name": "精密调校 Finely Tuned",
@@ -14452,7 +14452,7 @@
     },
     "hNaPDQHAfBvL1fbP": {
       "name": "系统过载 System Overload",
-      "description": "<p>你从体内产生压倒性的电流，将自己笼罩在使附近科技设备故障的火花风暴中。你可以每小时一次，将@UUID[Compendium.sf2e-anachronism.spells.Item.5cMDrC3jX1yrxOzh]作为7环奥术内在法术施放。拉西利特族及拉西利特族科技设备免疫此法术，且你可以选择最多4个方格，将其排除在法术区域之外。</p>"
+      "description": "<p>你从体内释放强大电流，让自己淹没在火花风暴中，使附近科技设备失灵。你可以每小时一次施放7环奥术内在法术@UUID[Compendium.sf2e-anachronism.spells.Item.5cMDrC3jX1yrxOzh]（overload systems）。拉希尔人及其科技设备免疫此法术，你还可以选择最多4格，将其排除在法术区域之外。</p>"
     },
     "hQCWOsj8T33bblyk": {
       "name": "液压活塞 Hydraulic Pistons",
@@ -14463,19 +14463,19 @@
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你超频核心与其移动子程序，使自己快到仿佛一切都慢了下来。1分钟内，你的各项速度获得+10尺状态加值，且你@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}。你每轮的额外动作只能用于行走。</p><hr /><p><strong>特殊</strong>如果你具有光束跃进专长，你可以用快进获得的额外动作进行光束跃进或行走；以此方式光束跃进时，不计入光束跃进的使用频率。</p>"
     },
     "hwLr68PBz4akXGtt": {
-      "name": "磁力清扫者 Magnetic Sweeper",
-      "description": "<p>你的磁性足部滚珠会吸附散落的金属物品，供你稍后取用。每当你离开一个方格时，你可以用足部滚珠拾起一件无人携带、主要由金属制成且负载为1或更轻的物品。你的足部滚珠可容纳4负载的物品，且其中前2负载的物品不计入你的负重上限。这些物品视为已收纳，必须取出后才能使用。</p>",
+      "name": "磁力清扫 Magnetic Sweeper",
+      "description": "<p>你的磁性球足会拾取散落的金属物品，供你随后取用。每当你离开一个方格时，都可以用球足拾取其中一件无人持用、负载不超过1且主要由金属制成的物品。你的球足可以容纳总计4负载的物品，其中前2负载不计入你的负载上限。这些物品视为收起，必须取出才能使用。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Magnetic Orb Bantrid heritage",
-          "text": "班特里德人的磁性滚珠传承"
+          "text": "磁性球球行族传承"
         }
       ]
     },
     "iDjru7A40S1ShMtX": {
       "name": "增幅故障 Amplify Glitch",
-      "description": "<p>你的身体积蓄原能，可以释放出来使科技设备失灵。对20尺内所有具有科技特征且处于故障状态的生物、危害与物品，进行@Check[nature|against:fortitude]检定。DC等于该生物或危害的强韧DC，或携带该物品的生物的强韧DC；若物品无人携带，则基于其物品等级确定。无论结果如何，每个目标随后都暂时免疫增幅故障1天。</p><hr /><p><strong>大成功</strong>目标的故障状态值增加4。</p>\n<p><strong>成功</strong>目标的故障状态值增加2。</p>",
+      "description": "<p>你的身体积蓄原能，可以释放出来使科技设备失灵。尝试一次@Check[nature|against:fortitude]检定，对抗20尺内所有陷入@UUID[Compendium.sf2e-anachronism.conditions.Item.6A2QDy8wRGCVQsSd]状态的生物、危害和科技物品。DC等于该生物或危害的强韧DC，或携带该物品的生物的强韧DC；若物品无人携带，则基于其物品等级确定。无论结果如何，每个目标随后都暂时免疫增幅故障1天。</p><hr /><p><strong>大成功</strong>目标的故障状态值增加4。</p>\n<p><strong>成功</strong>目标的故障状态值增加2。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14485,7 +14485,7 @@
       ]
     },
     "iDokrsmjTue1ucCf": {
-      "name": "疾行残影 Distant Blur",
+      "name": "远方残影 Distant Blur",
       "description": "<p>你全力疾行时，身形化为一道模糊残影。当你处于@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}，且该状态来自@UUID[Compendium.sf2e-anachronism.feats.Item.ydQ7gfZubVug7xLK]时，每当你行走，你都会获得@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}，持续至你的下一回合开始。与其他具有明显视觉表现的隐蔽效果一样，你无法用此隐蔽来@UUID[Compendium.pf2e.actionspf2e.Item.XMcnh4cSI32tljXa]{躲藏}或@UUID[Compendium.pf2e.actionspf2e.Item.VMozDqMMuK5kpoX4]{潜行}。</p>",
       "cnPrerequisites": [
         {
@@ -14496,12 +14496,12 @@
       ]
     },
     "iF9ooxjm0bDEzVoK": {
-      "name": "血中诞生 Blood Born",
-      "description": "<p>你的魔法血液不愿流失。你结束持续流血伤害的纯骰检定DC从15降至10；获得特别恰当的协助后，则从10降至5。</p>"
+      "name": "血脉天赋 Blood Born",
+      "description": "<p>你的魔法血液抗拒流出体外。你用于结束持续流血伤害的纯骰检定DC从15降低至10；获得特别合适的协助后，则从10降低至5。</p>"
     },
     "iGqkmqV3v3J2xb8E": {
-      "name": "炫目张扬 Aggressively Ostentatious",
-      "description": "<p>你的光子魔法华丽耀眼，令人眼花缭乱。当生物对你施放的具有光亮特征的法术豁免失败或大失败时，它还会@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}1轮。</p>"
+      "name": "炫光夺目 Aggressively Ostentatious",
+      "description": "<p>你的光子魔法绚丽夺目，令人@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]。当一个生物对抗你施放的具有光亮特征的法术时，若豁免失败或大失败，还会目眩1轮。</p>"
     },
     "iUdoilRjGH6dI9qI": {
       "name": "涂抹胆汁 Coat in Bile",
@@ -14523,8 +14523,8 @@
       ]
     },
     "j4FWjXVW0KHYPDKl": {
-      "name": "科技尝鲜者 Early Adopter",
-      "description": "<p>尖端科技虽然最近才传入你的母星，但你初次拿到新玩意和新设备时，就已展现出驾轻就熟的天赋。你在工艺受训。如果你会自动在工艺受训（例如来自背景或职业），则改为在另一项自选技能受训。你对科技物品[[/act recall-knowledge skill=crafting]]的工艺检定获得+1环境加值。</p>"
+      "name": "抢先尝鲜 Early Adopter",
+      "description": "<p>虽然尖端科技最近才来到你的家园世界，你却已经证明，新的小玩意与设备一到手，你就能自如使用。你的手艺技能变为受训。如果你会自动获得手艺受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你在使用手艺[[/act recall-knowledge skill=crafting]]{回忆有关科技物品的知识}时，检定获得+1环境加值。</p>"
     },
     "jDlSj1ff2wfs8zpS": {
       "name": "GG-OS框架 GG-OS Frame",
@@ -14539,8 +14539,8 @@
       "description": "<p>你的核心能够悬浮，使你的实光躯体得以飞行。你获得等于自身速度的飞行速度。当你禁用实光投影时，你的核心悬浮在离地3尺处，而非掉落地面。</p><hr /><p><strong>特殊</strong>如果你是悬浮广告活体全息影像，则改为获得等于自身速度+10尺的飞行速度。</p>"
     },
     "jLcgJnDgWMkD2HF3": {
-      "name": "老练领袖 Practiced Leader",
-      "description": "<p>对于你已驾轻就熟的任务，你的指导能为盟友提供非凡的帮助。当盟友@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]{跟随专家}并选择你作为专家时，如果你在该技能达到专家，他们获得+3环境加值；如果你至少达到大师，则获得+4环境加值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.yNCAi4KGVSur8i26]{效果：老练领袖}</p>"
+      "name": "老练领队 Practiced Leader",
+      "description": "<p>对你驾轻就熟的任务，你的指引能给盟友带来格外出色的帮助。当盟友@UUID[Compendium.pf2e.actionspf2e.Item.tfa4Sh7wcxCEqL29]并选择你作为专家时，若你该技能为专家，他们获得+3环境加值；若你至少为大师，则获得+4环境加值。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.yNCAi4KGVSur8i26]{效果：老练领袖}</p>"
     },
     "jMC51FPWzsQS4SGU": {
       "name": "过度热心 Overly Helpful",
@@ -14551,8 +14551,8 @@
       "description": "<p>你的殖装隐藏在实验室培育的皮肉或合成替代品下，让你能不引起怀疑地装作未经改造的生物。你在欺骗受训。如果你已经在欺骗受训（例如来自背景或职业），则改为在一项自选技能受训。此外，其他生物会将你视为未安装殖装的本族裔成员，不会意识到你是改造人或具有科技特征。生物若以察觉检定[[/act seek dc=deception]]，成功对抗你的欺骗DC，就会注意到科技部件；但除非它大成功或专门在寻找改造人，否则它多半会认为你只是安装了殖装。</p>"
     },
     "jUJLVRsEVLVXEIh0": {
-      "name": "四手杂耍 Quad Juggle",
-      "description": "<p>当你使用@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}动作时，你可以@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]，并将任意数量的物品收起或在各手之间交换。</p>"
+      "name": "四臂腾挪 Quad Juggle",
+      "description": "<p>当你进行@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]动作时，你可以@UUID[Compendium.sf2e-anachronism.actions.Item.oW81CfM9ebxXnrw3]，并收起任意数量的物品，或在自己的手之间交换任意数量的物品。</p>"
     },
     "jVVdDiHZiozKOwzv": {
       "name": "喷气推进器 Jet Thrusters",
@@ -14560,16 +14560,16 @@
     },
     "jXhvrnNJgpU6LmXG": {
       "name": "马拉塔健将 Maratan Athlete",
-      "description": "<p>为了穿行于马拉塔的荒野，你对身体的要求比大多数人更高。你在运动受训。如果你会自动在运动受训（例如来自背景或职业），则改为在另一项自选技能受训。坠落时，你可以用尾巴@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]{抓住边缘}，以运动（[[/act grab-an-edge skill=athletics]]）检定取代特技。</p>"
+      "description": "<p>为了穿行马拉塔荒野，你对身体的要求比多数人都高。你的运动技能变为受训。如果你会自动获得运动受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。坠落时，你可以用尾巴@UUID[Compendium.pf2e.actionspf2e.Item.3yoajuKjwHZ9ApUY]，并以运动（[[/act grab-an-edge skill=athletics]]）检定代替特技检定。</p>"
     },
     "jdhywreq2TuKsytW": {
       "name": "猎手之角 Horns of the Hunter",
-      "description": "<p>虽然你的心灵能力仍远不如古老的沃拉尼西同族，但你已磨炼角锥的灵敏度，能够利用周围环境中游离的思绪，更准确地定位猎物。你的模糊思想感知范围增加至30尺，且你对会思考且并非免疫心灵效果的生物[[/act track rollOption=\"horns-of-the-hunter\"]]时获得+2环境加值。</p>",
+      "description": "<p>虽然你的心灵能力仍远逊古代同族，但你磨炼了锥角的敏感度，能够更好地根据周围环境游离的思绪定位猎物。你的不精确思维感知范围提高至30尺，[[/act track rollOption=\"horns-of-the-hunter\"]]不免疫心灵效果的有思维生物时获得+2环境加值。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "surithic worlanisi heritage",
-          "text": "苏里斯沃拉尼西人传承"
+          "text": "苏里斯沃兰人传承"
         }
       ]
     },
@@ -14586,7 +14586,7 @@
     },
     "jiNuKNa9NcU27Bh2": {
       "name": "制造者 Fabricator",
-      "description": "<p>你知道如何将通用聚合物放入创造胶囊，配置并打印出科技物品。你必须拥有该物品的配方，才能在创造胶囊中制造它，并支付等于物品材料价格的通用聚合物；根据手艺检定结果，减少所用材料。与通常的制造不同，此过程以分钟而非天计时（取决于所用创造胶囊的品级），但你无法花费额外时间继续制作物品。成功制造物品时，创造胶囊会被消耗，但检定失败或大失败时不会。你无需@UUID[Compendium.sf2e-anachronism.feats.Item.mX0Xl6wY1WmhyuVO]技能专长，就能使用制造者制作科技物品；但除非你具有@UUID[Compendium.pf2e.feats-srd.Item.xWY5omyIcILNR7y1]{魔法手艺}，否则无法使用制造者制造魔法装备。</p>",
+      "description": "<p>你知道如何将通用聚合物放入创造胶囊，配置并打印出科技物品。你必须拥有该物品的配方，才能在创造胶囊中制造它，并支付等于物品材料价格的通用聚合物；根据手艺检定结果，减少所用材料。与通常的@UUID[Compendium.pf2e.actionspf2e.Item.rmwa3OyhTZ2i2AHl]不同，此过程以分钟而非天计时（取决于所用创造胶囊的品级），但你无法花费额外时间继续制作物品。成功制造物品时，创造胶囊会被消耗，但检定失败或大失败时不会。你无需@UUID[Compendium.sf2e-anachronism.feats.Item.mX0Xl6wY1WmhyuVO]技能专长，就能使用制造者制作科技物品；但除非你具有@UUID[Compendium.pf2e.feats-srd.Item.xWY5omyIcILNR7y1]{魔法手艺}，否则无法使用制造者制造魔法装备。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14597,27 +14597,27 @@
     },
     "ju2Q5JLFgt0yHgWy": {
       "name": "守秘者 Secret-Keeper",
-      "description": "<p>你保守秘密的本领令人惊叹。如果你相信某个秘密只为至多10人所知，那么在为保护此秘密而@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]{说谎}时，你的欺骗检定获得+4环境加值。当你使用欺骗[[/act lie]]时，即使受到强迫你说真话的法术或效果影响，也不会因此使欺骗检定受到减值。每当你受到试图从你身上获取秘密的效果影响时，包括任何读心或使你被控制的效果，你都可以尝试反制该效果，以你的欺骗调整值作为反制调整值，反制环阶等于你等级的一半（向上取整）。你每轮只能尝试反制每个效果一次。</p>"
+      "description": "<p>你保守秘密的本领令人惊叹。当你为了保护一个自认为知情者不超过10人的秘密而@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]时，欺骗检定获得+4环境加值。你使用欺骗[[/act lie]]时，即使正受到迫使你说真话的法术或效果影响，也不会因此承受欺骗检定减值。每当你受到试图从你身上套取秘密的效果影响，包括读取思想或使你被控制的效果时，你都可以尝试反制该效果，以欺骗调整值作为反制调整值，反制环级等于你等级的一半（向上取整）。你每轮只能对每个效果尝试反制一次。</p>"
     },
     "k9Ond3NZoghg9SEw": {
-      "name": "实用神学家 Practical Theologian",
-      "description": "<p>对你而言，研究与信仰是一体两面，一者的成长也意味着两者共同成长。你在一项自选学识技能受训。每当你在宗教的熟练等级提升至专家或更高时，你选择的学识技能也获得该新的熟练等级。</p>",
+      "name": "实务神学家 Practical Theologian",
+      "description": "<p>对你而言，研究与宗教是一体两面，一方的进步就意味着双方的进步。你选择的一项学识技能变为受训。每当你的宗教熟练度提高至专家或更高等级时，所选学识技能也获得该新的熟练等级。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Religion",
-          "text": "宗教技能受训"
+          "text": "宗教受训"
         }
       ]
     },
     "kH48T33jjdb8v38K": {
-      "name": "内置数据储存 Cyber Storage",
-      "description": "<p>你比大多数人更进一步，升级了身体，增添内置数据访问功能。即使你没有装备通讯单元，你也总是视为拥有可用的@UUID[Compendium.sf2e-anachronism.equipment.Item.fClhrG92Zi4k14Hq]。</p>\n<p>你可以用一个具有操作特征、耗时1分钟的活动，将一块@UUID[Compendium.sf2e-anachronism.equipment.Item.HxaKRfVbL1ZyGcu1]整合进一条手臂。你可以用一个交互动作取出或收起此物品。收起时，其他生物不会自动看到此内置物品，必须主动[[/act seek]]才能找到，且所有为此进行的检定受到–2环境减值。持用该物品期间，它无法被@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]{卸武}，且你无法将其丢弃或松开；你必须交互以将物品收纳，并空出该手。执意取走该物品的生物仍能做到，但需要花费1分钟拆除物品，或对你的手臂施以极端暴力，例如直接移除部分肢体。你同一时间只能内置一块数据板，但可以用此1分钟活动替换数据板，或更换其存放的手臂。</p>",
+      "name": "赛博储藏 Cyber Storage",
+      "description": "<p>你比多数人更进一步，为身体升级了内置的数据接入装置。即使没有装备@UUID[Compendium.sf2e-anachronism.equipment.Item.fClhrG92Zi4k14Hq]，你也始终视为有可用的通讯器。</p>\n<p>你可以进行一个具有操作特征的1分钟活动，将一个@UUID[Compendium.sf2e-anachronism.equipment.Item.HxaKRfVbL1ZyGcu1]整合入任意一条手臂中。你可以用交互动作取出或收起该物品。物品收起时，其他生物不会自动看见它，必须主动[[/act seek]]才能发现；他们为此进行的任何检定都承受–2环境减值。你持用该物品时，它不能被@UUID[Compendium.pf2e.actionspf2e.Item.Dt6B1slsBy8ipJu9]，而且你也不能将其丢弃或放开；必须交互收起物品，才能腾出那只手。执意取出物品的生物仍然可以办到，但需要花费1分钟将其拆除，或对你的手臂施加极端暴力，例如直接切除部分肢体。你同一时间只能整合一个数据板，不过可以用上述1分钟活动替换数据板，或将其换至另一条手臂。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Ha Quoia Maraquoi heritage",
-          "text": "哈阔亚马拉魁族传承"
+          "text": "哈阔亚马拉猴人传承。"
         }
       ]
     },
@@ -14641,13 +14641,13 @@
       "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>你想出一个独特巧妙的方法来完成任务，花费更长时间以取得更好结果。@UUID[Compendium.pf2e.actionspf2e.Item.EEDElIyin4z60PXx]一个仅需单动作，且通过技能检定完成或衡量成功程度的技能动作，例如用特技检定[[/act balance]]、用医疗检定[[/act treat-poison]]，或用隐秘检定[[/act hide]]。为此技能检定掷骰两次，并使用较好的结果。</p>"
     },
     "kjJmFQy2kJ30QHdu": {
-      "name": "落毛乱舞 Shedding Flurry",
-      "description": "<p><strong>触发</strong>你被一次近战攻击重击。</p><hr /><p>你迅速应对危险，身体抖动震颤，抖落些许毛发，即使最老练的战士也会因此失准。进行@Check[flat|dc:17]。成功时，该次攻击变为普通命中。</p>",
+      "name": "飞毛乱舞 Shedding Flurry",
+      "description": "<p><strong>触发</strong>你受到一次近战攻击的重击。</p><hr /><p>你迅速应对危险，身体抖动震颤，脱落的毛发甚至能干扰最老练战士的攻击。尝试@Check[flat|dc:17]。若成功，该次攻击变为普通命中。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "winterborn ryphorian heritage",
-          "text": "冬生雷弗瑞亚人传承"
+          "text": "冬生雷弗瑞亚人传承。"
         }
       ]
     },
@@ -14671,8 +14671,8 @@
       "description": "<p>你触及了表情符号引人入胜的魔力。你可以随意施放<em>颜文字</em>，作为异能内在戏法。戏法会升阶至等于你等级一半（向上取整）的法术环阶。</p>"
     },
     "mD36216cjxV6n6aO": {
-      "name": "老练旅人 Veteran Traveler",
-      "description": "<p>你旅行多年，比大多数人更清楚道路不总是铺好的，也未必畅通，甚至可能尚未修建。你在自然或生存受训。如果你已在这两项技能均受训，则改为在另一项自选技能受训。从下列类型中选择一种地形：泥泞、岩石、沙地、斜坡或灌丛。你忽略此类困难地形或不平地面。</p>"
+      "name": "资深旅人 Veteran Traveler",
+      "description": "<p>多年旅行让你比多数人更清楚，道路不一定铺好了，也不一定畅通，甚至可能还没修出来。你的自然或生存变为受训。若两者均已受训，则改为另一项自选技能受训。从泥泞、岩石、沙地、斜坡或灌木丛中选择一种地形。你忽略该类型的困难地形或不稳地面。</p>"
     },
     "mJGZQ0U74omYjXxO": {
       "name": "护身尖翻 Shielding Kickflip",
@@ -14686,19 +14686,19 @@
       ]
     },
     "mRCdIo4Jho6TSX1x": {
-      "name": "猎物的警觉 Prey's Attendance",
-      "description": "<p>你惯于让眼柄独立转动，以便更好地留意威胁。这让你能兼顾周围一切、掌控战场。你获得全方位视觉，能够看向所有方向，且不会被夹击。</p>",
+      "name": "猎物警觉 Prey's Attendance",
+      "description": "<p>你练习过让眼柄各自独立移动，以更好地警戒威胁。这使你能关注附近的一切，掌握战场局势。你获得全域视野，可以看见所有方向，并且不会被夹击。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "master in Perception",
-          "text": "察觉大师"
+          "text": "察觉达到大师熟练度"
         }
       ]
     },
     "mSgtQIIB9MMgdS4R": {
-      "name": "加倍或归零 Double Or Nothing",
-      "description": "<p>你的好运非凡。就像前辈中那些最伟大的沃拉尼西幸运操纵者，你即使在使用好运后，也能维持与幸运的联系。你可以每天使用幸运数字两次，而非一次。</p>",
+      "name": "翻倍或归零 Double Or Nothing",
+      "description": "<p>你真是走了大运。像前辈中最伟大的沃兰人运气操纵者一样，即使已经动用过，你也能保留与好运的联系。你每天可以使用幸运数字两次，而非一次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14708,17 +14708,17 @@
       ]
     },
     "mYTMttJyABf20KSk": {
-      "name": "缓伤体构 Forgiving Anatomy",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>你本应受到钝击或音波伤害。你能够利用无脊椎身体的内部物理特性，将自身损伤降至最低。</p><hr /><p>你对触发的伤害获得抗力10，且不会因该攻击或该攻击触发的任何能力而获得笨拙、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]{耳聋}、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心}或@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]{震慑}状态。</p><hr /><p><strong>特殊</strong>如果你具有@UUID[Compendium.sf2e-anachronism.feats.Item.X3BtZ3OY5OMzF9WF]（钝击或音波），则改为对该攻击获得抗力20。</p>"
+      "name": "耐受躯体 Forgiving Anatomy",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>你将要受到钝击或音波伤害。</p><hr /><p>你能利用无脊椎身体内部的物理特性，尽量减轻伤害。你对触发伤害获得抗力10，而且不会因该攻击，或由该攻击触发的任何能力，获得笨拙、@UUID[Compendium.pf2e.conditionitems.Item.9PR9y0bi4JPKnHPR]、@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]或@UUID[Compendium.pf2e.conditionitems.Item.dfCMdR4wnpbYNTix]状态。</p><hr /><p><strong>特殊</strong>如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.X3BtZ3OY5OMzF9WF]（钝击或音波），则改为对该攻击获得抗力20。</p>"
     },
     "msYPIg3pWgcmtaGj": {
-      "name": "极速无法传授 You Can't Teach Speed",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>有时，你需要无视自身极限，再跑快一点。情况危急时，你可以汲取内在力量，逼迫身体跑得比平时更快。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，持续3轮。额外动作只能用于[[/act long-jump]]或行走。</p>",
+      "name": "神速难传 You Can't Teach Speed",
+      "description": "<p><strong>频率</strong>每日一次。</p><hr /><p>有时，你必须无视自身极限，再跑快一点。危急时刻，你可以调动内在力量，迫使身体跑得比平常更快。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态，持续3轮。额外动作只能用于[[/act long-jump]]或行走。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Sprinter",
-          "text": "短跑健将"
+          "text": "短跑健将。"
         }
       ]
     },
@@ -14731,13 +14731,13 @@
       "description": "<p>你自幼听着达米尔与伊奥沃的故事长大。这两个早已毁灭的萨瑟蝶人母星，如今只存在于传说、破碎的岩石和你同胞的心中。你分别获得针对达米尔学识、伊奥沃学识与流散带学识的@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}通用专长。</p>"
     },
     "nW4q0gcpet3fvA7I": {
-      "name": "共情疗愈 Empathetic Healing",
-      "description": "<p>你与伙伴的羁绊让你切身感受到对方的痛楚，更容易治疗其伤势。你获得@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{战地医疗}专长，即使你不满足先决条件，但除非你在医疗受训，否则只能对羁绊伙伴使用此专长。当你成功使用@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{战地医疗}或@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}时，羁绊伙伴恢复的生命值获得环境加值：DC20时为5生命值，DC30时为10生命值，DC40时为15生命值。</p>",
+      "name": "共情疗伤 Empathetic Healing",
+      "description": "<p>你与伙伴的羁绊使你真正感受到其痛苦，因此更容易处理其伤势。即使不满足先决条件，你也获得@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]专长；但除非医疗受训，否则只能对羁绊伙伴使用。当你成功使用@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]或@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]时，羁绊伙伴恢复的生命值获得环境加值：DC20时增加5，DC30时增加10，DC40时增加15。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a bond with the Sympathetic Bond feat or dragonkin partner bond feature.",
-          "text": "你通过共感联结专长或龙人的伙伴联结能力，与他人建立了联结。"
+          "text": "你通过共感羁绊专长或龙人的伙伴羁绊特性拥有羁绊。"
         }
       ]
     },
@@ -14747,42 +14747,42 @@
     },
     "nWPQHjgZXKGVqePz": {
       "name": "灵活殖装 Flexible Augmentations",
-      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长，并可以选择一件价格不超过500信用点的殖装。你可以在每日准备期间替换以此专长选择的殖装，但新殖装必须始终属于相同类型（因此生物工程殖装不能替换电控机械殖装）。为计算替换殖装时的价差，以此专长选择的任何殖装都视为至少价值500信用点。</p>",
+      "description": "<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长，并能选择价值不超过500信用点的殖装。每日准备期间，你可以更换由此专长选择的殖装，但新殖装必须始终属于同一类型（例如生物工程殖装不能替换电控机械殖装）。更换殖装计算差价时，由此专长选择的任何殖装都视为至少价值500信用点。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Hyper-augmented Raxilite heritage",
-          "text": "超改造拉西利特族传承"
+          "text": "高度改造拉希尔人传承。"
         }
       ]
     },
     "nf2JM0LKDyv0W1b6": {
-      "name": "没看上去那么糟 Not as Bad as it Looked",
-      "description": "<p><strong>频率</strong>每天两次</p>\n<p><strong>触发</strong>你或一个你能看见的15尺内盟友，在豁免检定或技能检定中掷出大失败。</p><hr /><p>即使你或盟友仿佛已经耗尽好运，情况也没看起来那么糟。触发的大失败改为失败。</p>"
+      "name": "没看起来那么糟 Not as Bad as it Looked",
+      "description": "<p><strong>频率</strong>每天两次</p>\n<p><strong>触发</strong>你或15尺内一名你能看见的盟友，在豁免或技能检定中掷出大失败。</p><hr /><p>即使你或盟友似乎耗尽了好运，事情也没有看上去那么糟。触发此能力的大失败改为失败。</p>"
     },
     "nkQ1LJzshyVvausv": {
       "name": "光束跃进 Light Hop",
       "description": "<p><strong>频率</strong>每天一次</p><hr /><p>在最短暂的一瞬，你能化作一束光移动。你将自己（及所有穿戴和握持的物品）传送至60尺内一个你能看见、未被占据的空间。</p>"
     },
     "o8BH5yV2GOd2e57e": {
-      "name": "超级英雄式落地 Superhero Landing",
-      "description": "<p>你将坠落的冲击分散至宽大的身体各处，缓冲撞击。将坠落距离视为缩短20尺。如果你在运动达到专家，则视为缩短50尺；达到大师则为100尺。如果你在运动达到传奇，无论坠落多远，你总能双脚着地且不会受到伤害。如果你落地时@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}，你也会以四足姿态落地，无论坠落开始时是什么姿态，并丢下中间双臂握持的所有物品，除非你具有@UUID[Compendium.sf2e-anachronism.feats.Item.DEuIMGGhC8p10OpN]或其他能让你以四足形态握持物品的能力。</p>",
+      "name": "超级英雄落地 Superhero Landing",
+      "description": "<p>你利用庞大的体格分散坠落压力，缓冲冲击。将坠落距离视为减少20英尺。如果你的运动为专家，则视为减少50英尺；若为大师，则减少100英尺。若你的运动为传奇，无论坠落多远，你总能站稳着地且不受伤害。如果你@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]着陆，则无论开始坠落时采用什么姿态，都会以四足姿态着陆，并掉落中间手臂拿着的所有物品，除非你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.DEuIMGGhC8p10OpN]或其他允许你在四足姿态拿着物品的能力。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Athletics",
-          "text": "运动技能受训"
+          "text": "运动受训"
         }
       ]
     },
     "oFcXUgHhnrgBoUZi": {
-      "name": "过山车 Roller Coaster",
-      "description": "<p>你对足部滚珠的控制超乎寻常，能提供额外旋转，让自己轻松滑行。快步时，你可以移动10尺而非5尺。只要能支付额外的移动消耗，这就使你能够快步进入困难地形，或在其中快步。</p>",
+      "name": "顺势滑行 Roller Coaster",
+      "description": "<p>你对球足超乎寻常的控制提供了额外的旋转力，让你能够轻松滑行。快步时，你可以移动10英尺而非5英尺。只要能够支付额外的移动消耗，你便可以快步进入困难地形或在其中快步。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Locomotive Bantrid heritage",
-          "text": "疾行班特里德人传承"
+          "text": "疾行球行族传承"
         }
       ]
     },
@@ -14792,15 +14792,15 @@
     },
     "ohQHD3MvHHebLPHU": {
       "name": "你的幸运数字 Your Lucky Number",
-      "description": "<p>你已改善与宇宙中最善变之力的关系，能够以足令全银河羡慕的技艺汲取其力量。每个冒险日开始时，掷1d20。此数值即为你的幸运数字，当你第一次在攻击、检定或豁免中掷出该数值时，将此次骰值视为20。如果你掷出20，你的幸运数字改为1。</p>"
+      "description": "<p>你磨炼了自己与宇宙中最无常力量的关系，能够以银河各地人们都会羡慕的熟练程度运用它。每个冒险日开始时，掷1d20。结果就是你的幸运数字；当天你首次在攻击、检定或豁免中掷出该数字时，将其视为20。若你掷出20，幸运数字改为1。</p>"
     },
     "oj7DcReA5hDyNPRF": {
       "name": "完美殖装 Augmented Perfection",
       "description": "<p>你的殖装突破了极限。你的植入上限增加2。你获得奇迹启动动作。</p>"
     },
     "omtxyI6QejE6PF1A": {
-      "name": "挣动脱逃 Bucking Escape",
-      "description": "<p><strong>触发</strong>你尝试@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]{逃脱}失败，但并非大失败。</p><hr /><p>你剧烈扭动，试图摆脱困境。重骰触发的[[/act escape]]尝试，并使用第二次结果。</p>"
+      "name": "猛烈挣脱 Bucking Escape",
+      "description": "<p><strong>触发</strong>你尝试@UUID[Compendium.pf2e.actionspf2e.Item.SkZAQRkLLkmBQNB9]失败，但并非大失败。</p><hr /><p>你猛烈扭动，试图摆脱困境。你重骰触发的[[/act escape]]尝试，并使用第二次结果。</p>"
     },
     "onFpn2IPCZEm5mBb": {
       "name": "不要死！ Don't You Die on Me",
@@ -14819,11 +14819,11 @@
     },
     "pFUM3t3zJzqqrBLc": {
       "name": "狩猎大师 Master Hunter",
-      "description": "<p>对马拉魁族而言，听觉是一种全身体验。大多数同族能以超敏锐的听觉，极为精确地感知周围世界，而你已更进一步。专注于流过皮肤上数千个感受器的振动，你便能捕捉最轻微的动作，并借此找出隐藏的敌人。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.ILoviAz7qaWDLhBL]{皮肤听觉}变为精确感官。</p>"
+      "description": "<p>对于马拉猴人而言，听觉是一种全身的体验。大多数同族能够利用极其敏锐的听力，精确掌握周围世界的动静，而你将这种能力提升到了新的境界。专注于掠过皮肤上数千个感受器的振动，你便能捕捉最细微的动作，借此找出隐藏的敌人。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.ILoviAz7qaWDLhBL]变为精确感官。</p>"
     },
     "pQOZBfwofLcFdZwx": {
       "name": "修理专家 Repair Expert",
-      "description": "<p>你能将物品修复如新。你在修理物品的手艺检定中成功时，会为该物品额外恢复等于你智力调整值的生命值。此外，你可以使用手艺为构装体@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}，以修理工具组代替医疗包。治疗构装体时，你可以使用手艺代替医疗来使用战地医疗与持续恢复，但仍须满足这些专长的先决条件才能获得它们。</p>",
+      "description": "<p>你能将物品修复如新。你在修理物品的手艺检定中成功时，会为该物品额外恢复等于你智力调整值的生命值。此外，你可以使用手艺为构装体@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}，以@UUID[Compendium.sf2e-anachronism.equipment.Item.vLGDUFrg4yGzpTQX]代替@UUID[Compendium.sf2e-anachronism.equipment.Item.s1vB3HdXjMigYAnY]。治疗构装体时，你可以使用手艺代替医疗来使用@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]与@UUID[Compendium.pf2e.feats-srd.Item.c85a69mB1urW2Se2]，但仍须满足这些专长的先决条件才能获得它们。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14833,8 +14833,8 @@
       ]
     },
     "pb7uyFahptKNx47a": {
-      "name": "直立休憩 Upright Rest",
-      "description": "<p>你以四足姿态睡觉，身体其余部分大体保持直立，让你能轻松穿着护甲入睡。你可以穿着护甲睡过一夜，而不会在次日@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}。如果睡前已处于疲乏状态，护甲也不会妨碍你从疲乏状态恢复。</p>"
+      "name": "直立休息 Upright Rest",
+      "description": "<p>你以四足姿态睡觉，身体其余部分大致直立，因此很容易穿着护甲睡觉。你可以整夜穿着护甲睡眠，而不会在次日@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]。若睡前已经疲乏，护甲也不会妨碍你从疲乏中恢复。</p>"
     },
     "pmVWQPZMjHdwix7g": {
       "name": "节约·重用·回收 Reduce Reuse Recycle",
@@ -14868,26 +14868,26 @@
       "description": "<p><strong>触发</strong> 你使一个科技生物、危害或配有摄像头的科技装备获得故障状态。</p><hr /><p>你知道如何利用科技故障与失灵掩饰自己的存在。只要触发的生物、危害或科技物品仍处于故障状态，你就会对触发的生物、危害，或使用该故障科技物品感知你的生物@UUID[Compendium.pf2e.conditionitems.Item.DmAIPqOBomZ7H95W]{隐蔽}。</p><hr /><p><strong>特殊</strong> 如果你拥有X-HAT火行者框架血统专长，你会改为@UUID[Compendium.pf2e.conditionitems.Item.zJxUflt9np0q4yML]{隐形}，而非隐蔽。</p>"
     },
     "qA0OKTUcfQjaF0vS": {
-      "name": "永恒献身 Eternal Devotion",
-      "description": "<p>每月一次，当你死亡时，你可以选择向一个你认识且自愿的活物唤起自己的献身之情。你的生命精华与该生物牢不可分地绑定，让你在死后继续存在。你的身体立即消失，1个月后，你以最大生命值复活，出现在献身对象30尺内。如果献身对象死亡，你也会立即死亡。如果你死亡且选择不使用此能力，你的灵魂可能会作为幽魂或其他精魂归来，由GM控制。</p>"
+      "name": "永恒奉献 Eternal Devotion",
+      "description": "<p>每月一次，你死亡时可以选择向一个你认识的、自愿的活物献出忠诚。你的生命精华与该生物密不可分地结合，使你得以跨越死亡存续。你的身体立即消失；1个月后，你以满生命值复活，出现在奉献对象30英尺内。若你的奉献对象死亡，你便立即死亡。如果你死亡时选择不使用此能力，你的灵魂可能成为幽灵或其他由GM控制的精魂归来。</p>"
     },
     "qOSWQ8Jxw36SpFl8": {
       "name": "超侏儒主义者 Transgnomanist",
-      "description": "<p>你痴迷于殖装，并以发现强化身体的新用途为傲。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长。每日一次，当你在使用从此专长获得的殖装时尝试技能检定，你可以在该检定上获得+1物品加值。</p>"
+      "description": "<p>你痴迷于殖装，并以发现自己强化后的身体能做到的新事情为傲。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长。每天一次，你使用该专长赋予的殖装时，可以让使用过程中进行的一次技能检定获得+1物品加值。</p>"
     },
     "qQDB5cZ7Q6vTg8qA": {
       "name": "血清海绵 Serum Sponge",
-      "description": "<p>你可以通过一次1分钟的活动，将一份血清或<em>法术安瓿</em>缓缓注入足部滚珠中，储存起来，供身体稍后吸收。你体内一次只能容纳一份血清或<em>法术安瓿</em>。你可以用纤毛挤压滚珠，启动并消耗吸收的液体，无须空闲的手。注入足部滚珠的血清或<em>法术安瓿</em>会逐渐被身体吸收，在24小时后被消耗，且不产生任何效果。</p>",
+      "description": "<p>你可以进行1分钟的活动，将一份血清或<em>法术安瓿</em>缓慢注入球足，储存起来供身体稍后吸收。你的体内同时只能储存一份血清或<em>法术安瓿</em>。你可以用纤毛挤压球足，激活并消耗吸入的液体，无需空闲手。注入球足却未使用的血清或<em>法术安瓿</em>会被身体逐渐吸收，并在24小时后被消耗，不产生任何效果。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Hollow Orb Bantrid heritage",
-          "text": "班特里德人的中空滚珠传承"
+          "text": "空心球球行族传承"
         }
       ]
     },
     "qTVOJcpxkrjHEMqC": {
-      "name": "跳跃专精 Leaping Expertise",
+      "name": "跃动专精 Leaping Expertise",
       "description": "<p>在空中飞跃时控制身体，对你已如本能。你可以花费额外动作，在水平方向上@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}更远的距离。如此做时，每花费一个额外动作，你的跳跃距离上限就提高5尺。此外，你可以朝与刚才行走不同的方向[[/act long-jump]]。</p><hr /><p><strong>特殊</strong> 当你@UUID[Compendium.pf2e.actionspf2e.Item.cS9nfDRGD83bNU1p]{飞行}，使用@UUID[Compendium.sf2e-anachronism.equipment.Item.CIZ3Walj6DmiaJGq]{喷射背包}或@UUID[Compendium.sf2e-anachronism.equipment.Item.rcoxWcmLV9G7HKG0]且双脚着地时，你可以向上弹起，在该移动动作期间使飞行速度提高10尺。</p>",
       "cnPrerequisites": [
         {
@@ -14902,13 +14902,13 @@
       "description": "<p>无论源于热爱探索、渴望自由，还是追求速度，握住载具方向盘或操纵星舰舵盘时，你总是最快乐。你的驾驶变为受训；如果已经受训，则改为专家。你用于@UUID[Compendium.sf2e-anachronism.actions.Item.hsUKPqTdAvWwsqH2]、@UUID[Compendium.sf2e-anachronism.actions.Item.LXqcXRayK58inaKo]、@UUID[Compendium.sf2e-anachronism.actions.Item.7KMyRISNqp7JTzMn]，以及在驾驶席执行星舰动作的驾驶检定获得+1环境加值。导航或规划航线的检定成功时，你改为大成功。</p>"
     },
     "qiMOiW5y6GMrXDaX": {
-      "name": "往昔庇护 Protection of the Past",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong> 你对抗具有虚能特征的法术或效果的豁免将要失败。</p><hr /><p>对你的族人而言，群星之间的黑暗并非一片虚空，而是世世代代的马拉魁族建立起来的巨大能量宝库。当黑暗威胁着要攫住你时，祖先源泉中的力量便会涌出，将你托起。你重掷触发的豁免检定，并获得+1状态加值。你必须采用第二次结果，即使更差也一样。</p>",
+      "name": "先祖庇护 Protection of the Past",
+      "description": "<p><strong>频率</strong>每日一次。</p>\n<p><strong>触发</strong>你对具有虚能特征的法术或效果的豁免将要失败。</p><hr /><p>对于你的族人而言，群星之间的黑暗并非单纯的空虚，而是世世代代马拉猴人积攒的庞大能量的储库。当黑暗即将攫住你时，祖先源泉之力便奔涌而出，将你托起。你重骰触发本反应的豁免，并获得+1状态加值。你必须使用第二次结果，即使它更差。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Roavisha Maraquoi heritage",
-          "text": "罗阿维沙马拉魁族传承"
+          "text": "罗阿维沙马拉猴人传承。"
         }
       ]
     },
@@ -14917,23 +14917,23 @@
       "description": "<p>世界上一切闪亮的东西都需要一个归宿，而世界上的一切都闪闪发光。你找到了在毛皮中制造口袋的方法，让你能更好地藏起正在“解放”的物品。</p>\n<p>你的贼活变为受训。如果贼活已经受训，则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.upMcjxPDgNOLuu7N]{臂装空腔}，作为一个标准化族裔专长。</p>"
     },
     "qvUjR2cqRyKPuwSX": {
-      "name": "新诞者化身 Newborn Incarnate",
-      "description": "<p>你唤出一个影像，呈现赋予你传承力量的新诞者（Newborn）心灵印记。你可以将@UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]{惊骇假面}作为7环异能内在法术，每日施放一次。</p>",
+      "name": "新诞化身 Newborn Incarnate",
+      "description": "<p>你唤出新诞者注入自身传承的心灵印记的形貌。你可以每天一次施放7环异能内在法术@UUID[Compendium.pf2e.spells-srd.Item.O6VQC1Bs4aSYDa6R]（mask of terror）。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Newborn ryphorian heritage",
-          "text": "新诞雷弗瑞亚人传承"
+          "text": "新诞雷弗瑞亚人传承。"
         }
       ]
     },
     "rIbYwjwKOewHiY0i": {
-      "name": "魔法防御 Magic Fortification",
-      "description": "<p>你的血管中流淌着奥术之血，能偏转魔法最恶劣的效果。你对抗奥术法术与效果的豁免检定获得+1环境加值。</p>"
+      "name": "魔法加固 Magic Fortification",
+      "description": "<p>血管中的奥术血液使你能够抵挡魔法最恶劣的影响。你对抗奥术法术与效果的豁免获得+1环境加值。</p>"
     },
     "rWwYSS1CnYNWPxor": {
-      "name": "雷霆震地 Thunderous Slam",
-      "description": "<p><strong>需求</strong>你处于双足姿态。</p><hr /><p>你从双足姿态猛然蹲为四足姿态，力道足以震动周围地面。你@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]{改变姿势}，从双足姿态转为四足姿态。你周围@Template[emanation|distance:10]{10尺}内的每个生物都必须尝试一次@Check[reflex|against:class-spell|options:area-effect,damaging-effect,inflicts:off-guard,inflicts:prone]豁免检定，对抗你的职业DC或法术DC中较高者。</p><hr /><p><strong>大成功</strong>该生物不受影响。</p>\n<p><strong>成功</strong> 该生物@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}，直到你的回合结束。</p>\n<p><strong>失败</strong> 该生物@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}。</p>\n<p><strong>大失败</strong> 该生物倒地，并受到@Damage[1d6[bludgeoning]|options:area-damage]伤害。</p>"
+      "name": "雷霆伏地 Thunderous Slam",
+      "description": "<p><strong>需求</strong>你处于双足姿态。</p><hr /><p>你从双足姿态猛然蹲伏为四足姿态，力量之大足以让周围地面震颤。你通过@UUID[Compendium.sf2e-anachronism.actions.Item.L2k363LraGLUZIgM]从双足变为四足。你周围@Template[emanation|distance:10]内的每个生物必须进行一次@Check[reflex|against:class-spell|options:area-effect,damaging-effect,inflicts:off-guard,inflicts:prone]豁免，DC取你的职业DC或法术DC中的较高者。</p><hr /><p><strong>大成功</strong>：该生物不受影响。</p>\n<p><strong>成功</strong>：该生物陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]，直到你的回合结束。</p>\n<p><strong>失败</strong>：该生物@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]。</p>\n<p><strong>大失败</strong>：该生物倒地，并受到@Damage[1d6[bludgeoning]|options:area-damage]伤害。</p>"
     },
     "rjZdhOFWm7JMUw4t": {
       "name": "虔信者之盾 Devotional's Shield",
@@ -14948,7 +14948,7 @@
     },
     "rlJCgrzPOvCcvpYe": {
       "name": "虚假信息贩子 Disinformation Dealer",
-      "description": "<p>你利用精心挑选的数据和错误信息，说服别人自己研究，并不经意地引导他们在信息圈找到这些内容。你对目标说谎第一次失败时（大失败除外），你会使其相信，你得到的信息有误、数据尚不完整，或者你们都受了误导，目标不会在对抗你后续说谎尝试时获得环境加值。如果你的欺骗为大师，同一次谈话中，你可以在说谎失败两次后才引起怀疑；如果为传奇，则可以失败四次。</p>",
+      "description": "<p>你利用精心挑选的数据和错误信息，说服别人自己研究，并不经意地引导他们在信息圈找到这些内容。你对目标@UUID[Compendium.pf2e.actionspf2e.Item.ewwCglB7XOPLUz72]第一次失败时（大失败除外），你会使其相信，你得到的信息有误、数据尚不完整，或者你们都受了误导，目标不会在对抗你后续说谎尝试时获得环境加值。如果你的欺骗为大师，同一次谈话中，你可以在说谎失败两次后才引起怀疑；如果为传奇，则可以失败四次。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
@@ -14958,27 +14958,27 @@
       ]
     },
     "rzIqdNslqg0kR8Od": {
-      "name": "花期变换者 Floral Shifter",
-      "description": "<p>在开花状态与结籽状态之间切换时，你也会对身体作出其他细微改变，以增强能力。你可以花费1周休整期，在开花状态与结籽状态之间切换。</p>\n<p>处于开花状态时，怡人的香气使你更有魅力。你在用于[[/act make-an-impression options=floral-shifter:flowering traits=olfactory]]的交涉检定上获得+1环境加值；此效果具有嗅觉特征。如果你的交涉为大师，加值提高至+2。处于结籽状态时，你则改为只要处在大气环境中，就免疫坠落伤害。</p>"
+      "name": "花态转换 Floral Shifter",
+      "description": "<p>在开花与结籽状态间转换时，你也会对身体进行其他细微调整，以增强能力。你可以花费1周休整期，在开花与结籽状态间切换。</p>\n<p>开花时，宜人的香气让你更具魅力。用于[[/act make-an-impression options=floral-shifter:flowering traits=olfactory]]的交涉检定获得+1环境加值；此效果具有嗅觉特征。若交涉达到大师，该加值提高为+2。结籽时，你改为只要处于大气中就免疫坠落伤害。</p>"
     },
     "s5x9DRHy3RSw0BxP": {
       "name": "平复情绪 Center Your Emotions",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你稍作停顿，迅速吸一口气，稳定情绪。为你的魂感（soulfeel）选择任意一种情绪状态。</p><hr /><p><strong>特殊</strong> 如果你是选择喜悦的@UUID[Compendium.sf2e-anachronism.heritages.Item.7wp6pQc0ZLbShHgl]{舞蹈之庭莫伊舒人}、选择惊奇的@UUID[Compendium.sf2e-anachronism.heritages.Item.2zafLaWFZJJ1Lcln]{田野之庭莫伊舒人}、选择愤怒的@UUID[Compendium.sf2e-anachronism.heritages.Item.n7PPMZNz1x1UxXNt]{烈焰之庭莫伊舒人}，或选择悲伤的@UUID[Compendium.sf2e-anachronism.heritages.Item.5ClxThmv7Plakmee]{歌谣之庭莫伊舒人}，你可以用自由动作平复情绪。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你停下来，迅速吸一口气，稳定情绪。为你的魂感选择任意一种情绪状态。</p><hr /><p><strong>特殊</strong>若你是选择喜悦的@UUID[Compendium.sf2e-anachronism.heritages.Item.7wp6pQc0ZLbShHgl]、选择惊奇的@UUID[Compendium.sf2e-anachronism.heritages.Item.2zafLaWFZJJ1Lcln]、选择愤怒的@UUID[Compendium.sf2e-anachronism.heritages.Item.n7PPMZNz1x1UxXNt]，或选择悲伤的@UUID[Compendium.sf2e-anachronism.heritages.Item.5ClxThmv7Plakmee]，则可以用自由动作平复情绪。</p>"
     },
     "sDt3LZm2hw1SKex9": {
       "name": "猎手之跃 Hunter's Leap",
-      "description": "<p>跳得好的关键不在速度，也不在技巧，而在于强劲的双腿；你的腿便格外强壮。你获得@UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]{强力跳跃}技能专长，即使不满足先决条件也一样。你将所有坠落距离视为比实际短10尺；如果你在@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]{跳跃}后立即坠落，则视为短40尺。</p>",
+      "description": "<p>跳得好的关键既不是速度，也不是技巧，而是一双强有力的腿。你的双腿格外有劲。你获得@UUID[Compendium.pf2e.feats-srd.Item.HJYQlmGTdtyGWr6a]技能专长，即使不满足其先决条件。你将所有坠落的距离视为比实际距离少10英尺；如果是在@UUID[Compendium.pf2e.actionspf2e.Item.d5I6018Mci2SWokk]后紧接着坠落，则视为少40英尺。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Athletics",
-          "text": "运动技能受训"
+          "text": "运动受训。"
         }
       ]
     },
     "sQYDPBl5LcWzhUpL": {
-      "name": "轻捷跑者 Nimble Runner",
-      "description": "<p>很少有什么地方像马拉塔的灌木地那样危险，不适合奔跑；也很少有人像年轻的马拉魁族那样，将大量时间花在奔跑上。你练就了超凡的落脚技巧，即使最崎岖的地面也能冲过。行走时，忽略最初10尺的非魔法困难地形，或将10尺非魔法高等困难地形视为困难地形。</p>"
+      "name": "灵敏跑者 Nimble Runner",
+      "description": "<p>很少有地方像马拉塔灌木地那样难以奔跑，也很少有人像年轻马拉猴人那样，把那么多时间花在奔跑上。你已经练就了出神入化的落脚技巧，即使地面崎岖，也能飞奔而过。行走时，你忽略最先经过的10英尺非魔法困难地形，或将10英尺非魔法高等困难地形视为困难地形。</p>"
     },
     "sVmi1GToY3K3rvH0": {
       "name": "攀爬钳 Climbing Clamps",
@@ -15016,8 +15016,8 @@
       ]
     },
     "seBRiOMUr1IZYlWy": {
-      "name": "威吓健将 Intimidating Athlete",
-      "description": "<p>你的体格极具威慑力，展示力量便足以震慑敌人。你的运动检定成功或大成功，用于[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]时，你可以用自由动作尝试一次运动（[[/act demoralize skill=athletics]]）或威吓（[[/act demoralize skill=intimidation]]）检定，来@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{挫败士气}30尺内的一个生物。你还获得@UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce]{金刚怒目}技能专长，即使不满足先决条件也一样。</p>"
+      "name": "威势健将 Intimidating Athlete",
+      "description": "<p>你体格惊人，展现力量的举动足以震慑敌人。你进行[[/act grapple]]、[[/act reposition]]、[[/act shove]]或[[/act trip]]的运动检定成功或大成功时，可以用一个自由动作，以运动（[[/act demoralize skill=athletics]]）或威吓（[[/act demoralize skill=intimidation]]）检定对30英尺内的一个生物尝试@UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]。你还获得@UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce]技能专长，即使不满足其先决条件。</p>"
     },
     "sjZxfyj0DghSmAq4": {
       "name": "心如壁垒 Impenetrable Mind",
@@ -15035,13 +15035,13 @@
       "description": "<p>没有眼睛穿透黑暗，你便发展出新颖而富有创意的方式追踪敌人。你通过地面振动感知其他生物移动的能力极为敏锐。你获得30尺范围的震颤感知，作为模糊感官。</p>"
     },
     "t07TTsegeAMBCf8w": {
-      "name": "淘气照明灯 Rascal-Light",
-      "description": "<p>你的LFAN中内置了一支免费的战术型手电筒。使用此手电筒不会妨碍你用双手或LFAN与其他物品交互或持握它们。此外，你获得@UUID[Compendium.sf2e-anachronism.feats.Item.0ZNErs9RICfOw1Nf]技能专长，并可以快速调整手电筒设置，使用计算机代替欺骗来制造歧误。如此做时，制造歧误获得视觉特征。</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=gesture]]</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=trick]]</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=distracting-words]]</p>",
+      "name": "淘气灯 Rascal-Light",
+      "description": "<p>你的LFAN内置一支免费的战术手电筒。使用手电筒不会妨碍你用双手或LFAN与其他物体交互或持握它们。此外，你获得@UUID[Compendium.sf2e-anachronism.feats.Item.0ZNErs9RICfOw1Nf]（Digital Diversion）技能专长，并能快速调整手电筒设置，以计算机代替欺骗来分神；如此做时，分神获得视觉特征。</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=gesture]]</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=trick]]</p>\n<p>[[/act create-a-diversion skill=computers traits=visual variant=distracting-words]]</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "trained in Computers",
-          "text": "计算机技能受训"
+          "text": "计算机受训。"
         }
       ]
     },
@@ -15091,23 +15091,23 @@
       "description": "<p>你可以从信息圈或外部存储单元临时下载额外技能。在每日准备期间，你使一项自选技能变为受训，熟练度持续至下次准备。由于该熟练度是临时的，你无法将其作为技能提升，或专长等永久角色选项的先决条件。</p>\n<p>9级时，所选技能变为专家。17级时，所选技能改为大师。</p>"
     },
     "tw6yZ28XLQFwKxzw": {
-      "name": "宝库卫士 Vault Guard",
-      "description": "<p>你在宝库（Vault）的精锐雇佣兵麾下接受的训练，对身心都极为严酷，却强化了你的体质，留下难得的专长。你曾无数次穿着最沉重的装备操练，因此即使最专门的防护装备也能迅速适应。你的重甲变为受训。每当你获得赋予中甲专家或更高熟练度的职业特性时，也会获得相同的重甲熟练度。</p>",
+      "name": "堡垒卫士 Vault Guard",
+      "description": "<p>堡内精英佣兵给予的训练令你的身心备受磨炼，却锻造了强健体质与少见的专长。你穿着最沉重的装备反复操练，能够迅速适应最专门的防护装备。你的重甲为受训。每当职业特性使你的中甲获得专家或更高熟练度时，重甲也获得相同熟练度。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "vorlathi worlanisi heritage",
-          "text": "沃拉斯沃拉尼西人传承"
+          "text": "沃拉斯沃兰人传承"
         }
       ]
     },
     "u1YOj7YhX8dOQxtF": {
       "name": "恶臭黏液 Stinking Slime",
-      "description": "<p>你的黏液冲击嗅觉感受器。奥沙鲁人（osharu）以外的生物在开始回合时，如果与受到@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]{黏液喷射}或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]影响的任意一格相邻，就必须尝试一次@Check[fortitude|against:class-spell]豁免，对抗你的职业DC或法术DC中较高者。失败时，它们会@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}（大失败时为@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}）。</p>"
+      "description": "<p>你的黏液会冲击嗅觉感受器。非奥沙鲁生物若在回合开始时与任何受@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.F7aBUHwgBVRdyZJe]或@UUID[Compendium.sf2e-anachronism.feats.Item.64rwZGS8fKt8P5Ae]影响的方格相邻，必须对你的职业DC与法术DC中较高者进行@Check[fortitude|against:class-spell]豁免。失败时，@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心1}（大失败时@UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{恶心2}）。</p>"
     },
     "u8Fd0gMjCu24MBSd": {
-      "name": "稳固架势 Solid Stance",
-      "description": "<p>四足站立时，你牢牢踏住地面，格外难以移动。处于四足姿态时，对抗试图对你[[/act reposition]]、[[/act shove]]或[[/act trip]]的尝试，你的强韧DC或反射DC获得+4环境加值。此加值也适用于对抗试图移动你或将你击至@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{倒地}的法术或效果的豁免检定。除起身以外，只要你移动，就会失去此专长的好处，直到你的下个回合开始。</p>"
+      "name": "稳固站姿 Solid Stance",
+      "description": "<p>四足站立时，你牢牢抓地，很难被挪动。处于四足姿态时，你对抗[[/act reposition]]、[[/act shove]]或[[/act trip]]尝试的强韧或反射DC获得+4环境加值。此加值也适用于对抗试图移动你或使你@UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]的法术及效果的豁免。当你进行起立以外的移动时，你失去此专长的收益，直到你下一回合开始。</p>"
     },
     "uBThBhEXSHhD9G9p": {
       "name": "传输病毒 Transmit Virus",
@@ -15125,13 +15125,13 @@
       ]
     },
     "udnAPwdSJtehT7ER": {
-      "name": "电索滚珠 Electrotether Ball",
-      "description": "<p>你迅速旋转磁性滚珠，同时向其中引导原能，便能创造一条电索，将物体和生物拉过战场，包括你自己。</p>\n<p>你可以将@UUID[Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg]作为3环原能内在法术，每日施放两次，但目标改为“一个生物、无人持有的物体或金属结构”。</p>\n<p>如果你以无人持有的物体为目标，立即将其拉进你的方格；如果你有一只空闲手，还可以抓住该物品。如果你以星舰或建筑侧面等金属表面为目标，你会立即移动到该结构处（此移动不会触发基于移动的反应），并[[/act climb]]。</p>",
+      "name": "电索球 Electrotether Ball",
+      "description": "<p>你迅速旋转磁性球足，同时引导原能能量穿过球体，从而制造一道电索，将战场上的物品和生物拉动，也包括你自己。</p>\n<p>你每天可以将@UUID[Compendium.sf2e-anachronism.spells.Item.Cbj7tDkb2ZTp10Cg]（electrotether）作为3环原能内在法术施放两次，但目标改为“一个生物、无人持用的物品或金属结构”。</p>\n<p>若以无人持用的物品为目标，你立即将其拉到自己所在的方格；如果有空闲手，还可以抓住该物品。若以金属表面为目标，例如星舰或建筑的侧面，你立即移动至该结构处（此次移动不触发因移动产生的反应），然后[[/act climb]]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Magnetic Orb Bantrid heritage",
-          "text": "班特里德人的磁性滚珠传承"
+          "text": "磁性球球行族传承"
         }
       ]
     },
@@ -15155,17 +15155,17 @@
       "description": "<p>你永远在线，畅游信息圈、与朋友聊天、浏览社交动态。你的核心内置一台通讯单元，只需心念便能操作，甚至无须出声就能通话。5级时，它还可作为@UUID[Compendium.sf2e-anachronism.equipment.Item.qqjDcCW118ySAlAS]{商用型骇客工具组}使用，8级时则作为@UUID[Compendium.sf2e-anachronism.equipment.Item.dk4qkf4BF7wCPV4u]{先进型骇客工具组}。这不算殖装，并且免疫故障状态。</p>"
     },
     "vCDJybbGPmPErHQV": {
-      "name": "不恕之怒 Unforgiving Fury",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong> 你的一次打击大成功。</p><hr /><p>暴力进一步助燃你的愤怒与韧性。你获得等于魅力调整值的临时生命值，持续至你的下个回合结束。</p><hr /><p><strong>特殊</strong> 只要你的魂感调谐为愤怒，不恕之怒的频率便为每分钟一次。</p>"
+      "name": "不饶之怒 Unforgiving Fury",
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>你的打击大成功。</p><hr /><p>暴力进一步助长了你的怒火与韧性。你获得等于魅力调整值的临时生命值，持续至你的下个回合结束。</p><hr /><p><strong>特殊</strong>只要你的魂感调谐为愤怒，不饶之怒的频率就是每分钟一次。</p>"
     },
     "vKJTKXdrSJMgvNlw": {
-      "name": "俯冲救援 Swooping Rescue",
-      "description": "<p><strong>需求</strong>你至少有一只空手。</p><hr /><p>你俯冲而下，用强壮的纤毛抓住朋友，带着他们飞往安全之处。你飞行两次。在移动期间的任意时刻，你可以[[/act grapple]]触及内的一个自愿盟友。如果你有两只空闲手，或盟友有一只空闲手且已察觉你，你用于@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}盟友的运动检定获得+2环境加值。移动完成后，@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{受擒}状态结束。</p>",
+      "name": "俯冲营救 Swooping Rescue",
+      "description": "<p><strong>需求</strong>你至少有一只空闲手。</p><hr /><p>你俯冲而下，用强壮的纤毛抓住朋友，将其带飞至安全地带。飞行两次。在此次移动的任意时刻，你可以[[/act grapple]]触及范围内的一名自愿盟友。如果你有两只空闲手，或该盟友有一只空闲手且意识到你的存在，你用于@UUID[Compendium.pf2e.actionspf2e.Item.PMbdMWc2QroouFGD]{擒拿}该盟友的运动检定获得+2环境加值。完成移动后，@UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]状态结束。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Winged Bantrid heritage",
-          "text": "班特里德人的有翼传承"
+          "text": "有翼球行族传承"
         }
       ]
     },
@@ -15186,24 +15186,24 @@
       ]
     },
     "vcacDqeCGBqpBp4u": {
-      "name": "汇聚烧蚀 Convergent Ablation",
-      "description": "<p><strong>频率</strong>每天一次</p>\n<p><strong>触发</strong> 你受到酸蚀、寒冷、电击、火焰或音波伤害。</p><hr /><p>你唤起曾影响自己诞生的奇异心灵力量，将其化为保护泡罩，但只能偶尔做到。你获得对触发能量类型的抗力，数值等于你的等级，持续1分钟。此抗力不适用于触发的那次伤害。</p>",
+      "name": "汇聚消融 Convergent Ablation",
+      "description": "<p><strong>频率</strong>每天一次。</p>\n<p><strong>触发</strong>你受到酸蚀、寒冷、电击、火焰或音波伤害。</p><hr /><p>你唤起影响自身诞生的奇异心灵力量，将其化作保护自身的屏障，但这种防护无法频繁使用。你获得等于自身等级的对应触发能量类型抗力，持续1分钟。此抗力不适用于触发它的那次伤害。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Newborn ryphorian heritage",
-          "text": "新诞雷弗瑞亚人传承"
+          "text": "新诞雷弗瑞亚人传承。"
         }
       ]
     },
     "vjushWSqiFbXY5yt": {
-      "name": "龙绊骑手 Bonded Rider",
-      "description": "<p>受旧时代英雄传说启发，你与你的结绊伴侣学会了古老的御龙术。如果结绊伴侣的体型比你大一级，你就可以将其作为坐骑骑乘。如此骑乘时，你们的默契使其在回合开始时获得三个动作，而非通常被另一个玩家角色骑乘时获得的两个动作。你在回合开始时仍只获得两个动作，而非三个。</p>",
+      "name": "羁绊骑手 Bonded Rider",
+      "description": "<p>受昔日英雄传说启发，你与羁绊伙伴学会了古老的骑龙技艺。若羁绊伙伴比你大一个体型类别，你可以将其作为坐骑骑乘。如此骑乘时，你们的同步配合使伙伴在回合开始获得三个动作，而非被其他PC骑乘时通常获得的两个。你的回合开始时仍只获得两个动作，而非三个。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "You have a bond with the Sympathetic Bond feat or dragonkin partner bond feature.",
-          "text": "你通过共感联结专长或龙人的伙伴联结能力，与他人建立了联结。"
+          "text": "你通过共感羁绊专长或龙人的伙伴羁绊特性拥有羁绊。"
         }
       ]
     },
@@ -15219,16 +15219,16 @@
       ]
     },
     "w8qATrrJaeOh8rTH": {
-      "name": "带电血液 Charged Blood",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你唤起奥术之血，使其恢复并激发身体的能量。你恢复@Damage[6d6[healing]]生命值。你还获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}状态，直到你的下个回合结束，额外动作只能用于行走或打击。</p>"
+      "name": "充能之血 Charged Blood",
+      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你唤起奥术血液的力量，使身体重获活力与能量。你恢复@Damage[6d6[healing]]生命值。你还获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态，持续至你下一回合结束，额外动作只能用于行走或打击。</p>"
     },
     "wN5lPE7ec9SF4ciG": {
       "name": "联网者 Networker",
       "description": "<p>你获得短波无线电发射器，只要对方也具备短波通讯能力或者是具有科技特征的构装体，你就能与30尺内的任何此类生物进行无线通讯。这不会让你获得接触它们思想或程序的特殊权限，能传递的信息也不比正常交谈更多。</p>"
     },
     "wqGXGS5Uv81I6NRT": {
-      "name": "魔法凝血剂 Magic Coagulant",
-      "description": "<p>你的血液会协助你，甚至会帮助尝试医治你创伤的人。你可以使用@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{战地医疗}和@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]{治疗伤势}，无须@UUID[Compendium.sf2e-anachronism.equipment.Item.s1vB3HdXjMigYAnY]{医疗包}；盟友对你使用战地医疗或治疗伤势时，也无须医疗包。每天第一次有人对你使用战地医疗或治疗伤势的检定失败或大失败时，血液中的魔法便会凝结以提供帮助，使成功度提高一级，即使你正@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}也一样。</p>"
+      "name": "魔法凝血 Magic Coagulant",
+      "description": "<p>你的血液会协助你，甚至帮助试图治疗你伤势的人。你可以不使用医疗包就进行@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]和@UUID[Compendium.pf2e.actionspf2e.Item.1kGNdIIhuglAjIp9]，盟友对你使用战地医疗或治疗伤势也无需@UUID[Compendium.sf2e-anachronism.equipment.Item.s1vB3HdXjMigYAnY]。每天第一次有人对你进行战地医疗或治疗伤势的检定失败或大失败时，你血液中的魔法会凝聚起来协助治疗，使该检定的成功度提高一级，即使你正处于@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]也一样。</p>"
     },
     "xf3LLDcobMmW0Bwy": {
       "name": "悬浮机体 Hoverbot",
@@ -15242,19 +15242,19 @@
       ]
     },
     "xhiYiTaTlZ3lzzZu": {
-      "name": "洞若观书 Read 'Em Like A Book",
-      "description": "<p><strong>触发</strong> 一个你能感知的敌人进行先攻掷骰。</p><hr /><p>你掌握了在各种情境下识人的技巧，即使在战斗爆发之前也一样。进行察觉掷骰，针对目标[[/act sense-motive]]。成功时，你的先攻结果等于目标先攻加1。大成功时，你的先攻等于目标先攻加2，且目标对你@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}，直到其回合开始。</p>",
+      "name": "看得通透 Read 'Em Like A Book",
+      "description": "<p><strong>触发</strong>一名你能感知到的敌人掷先攻。</p><hr /><p>你已掌握在任何情境下看透他人的技巧，甚至在战斗开始之前也如此。对目标进行用于[[/act sense-motive]]的察觉检定。若成功，你的先攻结果等于目标的先攻加1；若大成功，你的先攻等于目标的先攻加2，且目标在其回合开始前对你@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Know Your Audience",
-          "text": "了解听众"
+          "text": "了解观众"
         }
       ]
     },
     "xiETkup8Lwj4LWAM": {
-      "name": "为倒下者奋战 Fight for the Fallen",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>需求</strong>你与一个处于濒死状态的盟友相距不超过30尺。</p><hr /><p>看见朋友、盟友或伙伴倒下，你怒火中烧。这股愤怒使你的视线如激光般聚焦，让你能完成必须做的事。进行一次打击，攻击掷骰两次，采用较好的结果。</p>"
+      "name": "为倒下者而战 Fight for the Fallen",
+      "description": "<p><strong>频率</strong>每10分钟一次。</p>\n<p><strong>需求</strong>你位于一名濒死盟友的30尺内。</p><hr /><p>看见朋友、盟友或伙伴倒下令你怒火中烧。这股愤怒让你如激光般专注，去做必须做的事。进行一次打击，攻击掷骰两次并取较好的结果。</p>"
     },
     "xlU7zGGieqcMm0GH": {
       "name": "创新科学家 Innovative Scientist",
@@ -15283,24 +15283,24 @@
       ]
     },
     "yElfOaGz9PYaMntF": {
-      "name": "破拆经验 Demolitions Experience",
-      "description": "<p><strong>需求</strong> 你正持用一把造成钝击伤害的近战武器。</p><hr /><p>处理失控的原型机或故障小玩意，有时只能采用传统办法：用扳手狠狠敲打一番。用需求武器，对一个处于故障状态的生物进行一次打击。命中时，你不造成武器的通常伤害，改为造成@Damage[1[bludgeoning]]伤害，并使目标故障数值降低1（重击时降低2）。</p>"
+      "name": "拆解经验 Demolitions Experience",
+      "description": "<p><strong>需求</strong>你正持用一件造成钝击伤害的近战武器。</p><hr /><p>有时，处理失控的原型机或出故障的小玩意，唯一的办法就是用扳手狠狠敲上一通。用符合需求的武器，对一个处于故障状态的生物进行打击。命中时，你不造成武器的正常伤害，而是造成@Damage[1[bludgeoning]]伤害，并使目标的故障值降低1（重击时降低2）。</p>"
     },
     "yKvCJEbGwZ3PaZh0": {
       "name": "吉祥物之力！ Mascot Power!",
-      "description": "<p>你的魂感吸引并绑定了一个生物的精魂。选择此专长时，选择@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]{召唤动物}或@UUID[Compendium.pf2e.spells-srd.Item.hs7h8f4Z1ZNdUt3s]{召唤精类}。你可以将所选法术作为原能内在法术，每日施放一次，环级升阶为你等级的一半，向上取整。</p>"
+      "description": "<p>你的魂感吸引了一个生物的灵魂，并使其与你绑定。选择本专长时，选择@UUID[Compendium.pf2e.spells-srd.Item.4YnON9JHYqtLzccu]（summon animal）或@UUID[Compendium.pf2e.spells-srd.Item.hs7h8f4Z1ZNdUt3s]（summon fey）。你每天可以将所选法术作为原能内在法术施放一次，升阶至你等级的一半（向上取整）。</p>"
     },
     "yMV75EE09t6TZcXT": {
-      "name": "探险助手 Expedition Assistant",
-      "description": "<p>你学习过贾沃姆（Jhavom）某所优秀探险学院的方法，掌握了几种应对危险任务的备用魔法。你可以将@UUID[Compendium.sf2e-anachronism.spells.Item.VynaowCerc7B4yvI]和@UUID[Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa]作为1环神术内在法术，各每日施放一次。</p>"
+      "name": "考察助手 Expedition Assistant",
+      "description": "<p>你学习了贾沃姆某所优秀考察学院的方法，掌握了一些用于危险任务的可靠魔法。你每天可以将@UUID[Compendium.sf2e-anachronism.spells.Item.VynaowCerc7B4yvI]（akashic download）与@UUID[Compendium.sf2e-anachronism.spells.Item.7P4eBdqWcgQJAFCa]（shifting surge）各作为1环神术内在法术施放一次。</p>"
     },
     "yMsxjscW9dGYWwUY": {
       "name": "老练领航员 Practiced Navigator",
       "description": "<p>你曾前往数十个世界中的数百个地方，见识了美丽而奇异的景观。你在导航或规划航线的驾驶检定，或辨别方向的生存检定中成功时，改为大成功。此外，长途旅行期间，你的速度获得+10尺环境加值。</p>"
     },
     "yOpEWedcHPD4axf1": {
-      "name": "持盾护伴 Shield Companion",
-      "description": "<p><strong>需求</strong> 你的触及内有一个盟友。</p><hr /><p>你学习了侍从与记述者的防御战术：他们发现，最好的防御是保护更有能力的盟友。你@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]{举盾}，使一个相邻盟友的AC获得你盾牌的环境加值，而非你自己，只要所选盟友仍与你相邻。这些好处持续至你的下个回合开始，或直到你不再与盟友相邻，以较早发生者为准。如果你拥有@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}专长，则当你已举盾，且所选盟友将受到一次攻击的物理伤害时，可以触发盾牌格挡。以此方式举盾时，你不会获得加值，也无法在你将受到伤害时进行盾牌格挡。</p>"
+      "name": "护盾同伴 Shield Companion",
+      "description": "<p><strong>需求</strong>你的触及范围内有一名盟友。</p><hr /><p>你研究了扈从与纪事者的防御战术，他们发现，最佳防御方式是保护更有能力的盟友。你@UUID[Compendium.pf2e.actionspf2e.Item.xjGwis0uaC2305pm]，将盾牌提供的AC环境加值给予一名相邻盟友，而非自己，前提是所选盟友始终与你相邻。这些益处持续至你的下个回合开始，或你不再与该盟友相邻，以较早者为准。若你拥有@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]专长，则在你举着盾牌、所选盟友将要受到攻击造成的物理伤害时，可以触发盾牌格挡。以这种方式举起盾牌，你自己不会获得加值，也无法在自己将要受到伤害时盾牌格挡。</p>"
     },
     "yWXeUnosRKOKkPLU": {
       "name": "废品匠人 Junk Cobbler",
@@ -15315,32 +15315,32 @@
     },
     "yczQG8ddfMLyaQgq": {
       "name": "LFAN通电 Electrify LFAN",
-      "description": "<p><strong>频率</strong>每小时一次</p><hr /><p>你让电流通过LFAN，使持握的一切都带电。直到你的当前回合结束，你的打击每颗武器伤害骰额外造成@Damage[1d6[electricity]]伤害。</p>"
+      "description": "<p><strong>频率</strong>每小时一次。</p><hr /><p>你让电流穿过LFAN，使持握的一切都带上电。直到当前回合结束，你的打击每个武器伤害骰额外造成@Damage[1d6[electricity]]伤害。</p>"
     },
     "ydQ7gfZubVug7xLK": {
-      "name": "渴求速度 Need for Speed",
-      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你总是转动滚轮，还能绷紧身心，突破通常极限。你@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{迅捷}4轮。每轮的额外动作只能用于行走。</p>"
+      "name": "极速渴望 Need for Speed",
+      "description": "<p><strong>频率</strong>每天一次</p><hr /><p>你的轮子永远转个不停，而你还能压榨身心，突破平常的极限。你获得@UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]状态，持续4轮。每轮的额外动作只能用于行走。</p>"
     },
     "yeHAlXRtNk2cCoHA": {
       "name": "数据检索 Data Retrieval",
       "description": "<p>你可以通过内部上行链路迅速访问数据库，快速增强自己的心智与记忆。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.6ijYGQdQHCdFaDmL]技能专长。你的开源研究频率改为每10分钟一次，而非每小时一次。</p>"
     },
     "yeHzKXQZwfjT12Vi": {
-      "name": "绝不当冤大头 Never the Sucker",
-      "description": "<p>别人或许会沦为不祥征兆或厄运预兆的受害者，你却连最黑暗的消息也能置之不理。运气也许会暂时衰退，让你陷入险境，但你始终可以相信它会帮你扳回局面。每当你的劫数状态将降低1时，改为降低2。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.4yr6PSebbNdw9ofY]{强撑精神}反应。</p>"
+      "name": "从不吃亏 Never the Sucker",
+      "description": "<p>别人可能沦为恶兆或灾祸预言的受害者，你却连最阴暗的征兆都能摆脱。好运也许暂时动摇，让你陷入险境，但你总能相信它会帮你拨乱反正。每当你的毁灭状态将减少1时，改为减少2。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.4yr6PSebbNdw9ofY]反应。</p>"
     },
     "ywE5tzUac8c0WiJK": {
       "name": "与新诞者合一 One with the Newborn",
       "description": "<p>你承认自己与新诞者（Newborn）的联系贯穿现在与永恒，并接纳这位新生小神作为家人。你的宗教变为受训。如果你本来就会自动使该技能变为受训（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}通用专长，用于新诞者学识。</p>\n<p>此外，每天第一次获得濒死状态时，新诞者——或者某种未知力量——会自动使你的伤势稳定。你失去濒死状态，但仍在0生命值时@UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{失去意识}。</p>"
     },
     "z7nGUXpUJBkz2hxz": {
-      "name": "孤注一掷 All In",
-      "description": "<p><strong>需求</strong> 你今天尚未使用幸运数字。</p><hr /><p>你可以牺牲未来的运气，将一切押在此刻的幸运上。在掷骰检定之前，你可以选择消耗幸运数字的两次使用次数，将此次掷骰视为20。此举使你与原初幸运之力的联系紧绷，因此你明天不会获得幸运数字。</p>",
+      "name": "全押 All In",
+      "description": "<p><strong>需求</strong>你今天尚未使用幸运数字。</p><hr /><p>你可以牺牲未来的好运，把一切押在此刻。掷检定前，你可以选择消耗幸运数字的两次使用次数，将此次掷骰视为20。这样做会透支你与原初运气之力的联系，因此你明天没有幸运数字。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Double or Nothing",
-          "text": "要么翻倍，要么归零"
+          "text": "翻倍或归零"
         }
       ]
     },
@@ -15349,35 +15349,35 @@
       "description": "<p><strong>频率</strong> 每日三次</p>\n<p><strong>触发</strong> 你的一次反射豁免失败。</p><hr /><p>你利用实光躯体的可塑性与形状，转向侧面或压扁身体，尝试避开迎面而来的危险。你重掷触发的豁免，并采用较好的结果。</p>"
     },
     "zHoMWc287C6cpVJi": {
-      "name": "震颤调谐 Tremor-Tuned",
-      "description": "<p>你能在风天听见一根针落地，甚至能通过三角定位，粗略判断它是从哪里来的。你的震颤感知变为30尺范围的精确感官。</p>",
+      "name": "震感调谐 Tremor-Tuned",
+      "description": "<p>你能在风中听见落针，甚至粗略判断针来自何方。你的震动感知变为30尺精确感官。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Inner Ear Temblor",
-          "text": "内耳震颤"
+          "text": "内耳震感。"
         }
       ]
     },
     "zU38mtkpwtED7Hp6": {
-      "name": "宏伟灵魂！ Grand Soul!",
-      "description": "<p>你将感官调谐至超越天生极限。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.TqFZu441oj9dqTuv]{情绪感知}变为精确感官，范围提高10尺（可以与@UUID[Compendium.sf2e-anachronism.feats.Item.IjyfyYMloBQHEsjm]标准化族裔专长叠加）。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.N9EDgQPjWcSS6rSb]范围提高至情绪感知的范围。</p>",
+      "name": "宏大心灵！ Grand Soul!",
+      "description": "<p>你已将感官调谐至超越天然极限的程度。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.TqFZu441oj9dqTuv]变为精确感官，范围增加10尺（可与@UUID[Compendium.sf2e-anachronism.feats.Item.IjyfyYMloBQHEsjm]标准族裔专长叠加）。你的@UUID[Compendium.sf2e-anachronism.ancestry-features.Item.N9EDgQPjWcSS6rSb]范围增加至与你的情绪感知相同。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Super Soul!",
-          "text": "超级灵魂！"
+          "text": "超级心灵！"
         }
       ]
     },
     "zYmtszU93ojhuo8r": {
       "name": "水晶球 Crystal Ball",
-      "description": "<p>你的足部滚珠化为万物的映照，让你能放大宇宙各地的景象，将其投射在晶莹的表面上。你可以将@UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]{探知术}作为6环内在法术，每日施放两次，法术根源与你在班特里德人的宝石滚珠传承中选择的戏法相同。以此方式通过<em>探知术</em>获得的视觉信息，会出现在足部滚珠内；听觉信息则会化作声音，从足部滚珠表面传出。</p>",
+      "description": "<p>你的球足成为整个造物世界的倒影，使你能够拉近视角，将宇宙各处的景象投射到水晶球面上。你每天可以将@UUID[Compendium.pf2e.spells-srd.Item.r784cIz17eWujtQj]（scrying）作为6环内在法术施放两次，其根源与你通过宝石球球行族传承选择的戏法相同。以此方式施放<em>探知术</em>所获得的视觉信息会出现在球足内部，听觉信息则会从球足表面以声音形式传出。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Jeweled Orb Bantrid heritage",
-          "text": "班特里德人的宝石滚珠传承"
+          "text": "宝石球球行族传承"
         }
       ]
     },

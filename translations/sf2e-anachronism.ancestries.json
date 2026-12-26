@@ -23,7 +23,7 @@
     },
     "1gJeLPnHFATPQej2": {
       "name": "巫洛格 Urog",
-      "description": "<p><em>巫洛格族是深思熟虑的硅基生命体，以几何图形为灵感，并常常游荡在星际之间，探索星系最神秘问题的答案。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.zPj0jzUVRNQBGevO]{巫洛格}</p>"
+      "description": "<p><em>巫洛格是深思熟虑的硅基生命体，以几何图形为灵感，并常常游荡在星际之间，探索星系最神秘问题的答案。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.zPj0jzUVRNQBGevO]{巫洛格}</p>"
     },
     "23MA5Ee7ExUfzrqk": {
       "name": "卡洛鱼人 Kalo",
@@ -107,7 +107,7 @@
     },
     "WfllaPpt1pxGVMAG": {
       "name": "雷弗瑞亚人 Ryphorian",
-      "description": "<p><em>雷弗瑞亚人是崔阿克斯分布最广的物种，大多数族人具有独特的季节性三态变化，与这颗行星偏心轨道密切相关。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.DW80wzTy6cnkVJ0l]{雷弗瑞亚人}</p>"
+      "description": "<p><em>雷弗瑞亚人是崔阿克斯星球分布最广的物种。他们与母星偏心的公转轨道息息相关，一种独特的季节性三型性影响着大多数族人。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.DW80wzTy6cnkVJ0l]{雷弗瑞亚人}</p>"
     },
     "WmgIz3fJAh4xJ9Gk": {
       "name": "维萨尼 Verthani",
@@ -118,8 +118,8 @@
       "description": "<p><em>灵脑人是一种头骨异常增大且具有内在魔法天赋的类人生物。在灾变摧毁他们的星球之前，他们曾是伊奥克斯的主导物种，如今仅有少数幸存者栖身于孤立的地下堡垒社区，或沦为企业设施中的活体娱乐品。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.SZj7pxMnq5vKtc6K]{灵脑人}</p>"
     },
     "XcmRKGimGvezRawa": {
-      "name": "马拉魁族 Maraquoi",
-      "description": "<p><em>马拉魁族是来自布雷瑟达卫星马拉塔的双足类人生物，重视发展关系网络。他们有七种不同性别，全都参与物种繁殖。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.ekHYCO63kl6TQ5kr]{马拉魁族}</p>"
+      "name": "马拉猴人 Maraquoi",
+      "description": "<p><em>马拉猴人是来自布雷瑟达（Bretheda）卫星马拉塔（Marata）的两足类人生物，重视建立关系网络。他们具有七种不同的性别，每一种都参与其物种的繁衍。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.ekHYCO63kl6TQ5kr]{马拉猴人}</p>"
     },
     "ZDExBZqdqYUtv5dg": {
       "name": "拉申塔人 Lashunta",
@@ -142,8 +142,8 @@
       "description": "<p><em>龙人外貌与龙类似，相当忠诚，他们具有深刻的共情能力，能与另一个生物形成几乎牢不可破的精神纽带，外显为心灵感应和战术协同。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.EybiktinX2zD2k45]{龙人}</p>"
     },
     "lU4TJFs95esViIHI": {
-      "name": "拉西利特族 Raxilite",
-      "description": "<p><em>拉西利特族是微小、重视社区的智慧植物，热衷于科技创新，尤其喜爱以实用工具改造自己的身体。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.88ECFV3AkpR9KUfq]{拉西利特族}</p>"
+      "name": "拉希尔人 Raxilite",
+      "description": "<p><em>拉希尔人是体型微小、重视社群的智慧植物，热衷于技术创新，尤其喜欢用实用工具改造自己的身体。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.88ECFV3AkpR9KUfq]{拉希尔人}</p>"
     },
     "mBsOLC7cRc7nkzV2": {
       "name": "弗拉卡狼人 Vlaka",
@@ -159,7 +159,7 @@
     },
     "q6fTXrRTneiqXs63": {
       "name": "马德罗萨莱人 Madrosarai",
-      "description": "<p><em>马德罗萨莱人是血液蕴含魔法的类人物种，努力控制自己的情绪。他们脑后长眼，信奉社会秩序。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.DYduQDqdZZkaqEcQ]{马德罗萨莱人}</p>"
+      "description": "<p><em>马德罗萨莱人是一种血液蕴含魔法的类人生物，努力控制自己的情绪。他们脑后也长着眼睛，并信奉社会秩序。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.DYduQDqdZZkaqEcQ]{马德罗萨莱人}</p>"
     },
     "tvjMyXjibIywAPh2": {
       "name": "珊瑚人 Copaxi",
@@ -178,16 +178,16 @@
       "description": "<p><em>弗米蚁族是形似巨型蚂蚁的心能昆虫类人生物。他们与拉申塔人和精灵共同生活在卡斯卓韦，但弗米蚁群和拉申塔城邦之间残酷的世代战争仍然在生者的记忆中挥之不去。弗米蚁族不仅仅是巢群意识的组成部分，但他们的社会性和心能联系是他们身份的核心体现。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.fYn4p1tmavPS6Q7B]{弗米蚁族}</p>"
     },
     "62AMzNlZzxTG0oxE": {
-      "name": "莫伊舒人 Moyishuu",
-      "description": "<p><em>莫伊舒人是起源于第一世界、热情洋溢的星际旅行者。这些妖精以喜爱玩乐的探险家与冒险者形象闻名整个星系。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.imfrKhXyiaXIKR7S]{莫伊舒人}</p>"
+      "name": "莫伊舒族 Moyishuu",
+      "description": "<p><em>莫伊舒族是源自第一世界、热情洋溢的星际旅者。这些精类以喜爱玩乐的探索者与冒险者之名，闻名整个星系。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.imfrKhXyiaXIKR7S]{莫伊舒族}</p>"
     },
     "8GXuOAZR2i39RGji": {
-      "name": "伊扎尔贡人 Izalguun",
-      "description": "<p><em>伊扎尔贡人是最初来自荡劫星域、行事隐秘的物种，有着坎坷的过去。很久以前，大多数伊扎尔贡人为了逃离神祇卡德瑞卡的影响，离开了故乡的三恒星系统。这些体型庞大、拥有六肢的族人重视社区与生存，不喜欢谈论自己的历史。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.GSVzCoZrnuXorzkk]{伊扎尔贡人}</p>"
+      "name": "伊扎古恩 Izalguun",
+      "description": "<p><em>伊扎古恩是来自荡劫星域（Scoured Stars）恒星系的神秘物种，过去饱经磨难。很久以前，大多数伊扎古恩离开了自己的三合星恒星系，以逃离神祇卡德瑞卡（Kadrical）的影响。这些身形庞大、长有六肢的人重视社群与生存，不喜欢谈论自己的历史。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.GSVzCoZrnuXorzkk]{伊扎古恩}</p>"
     },
     "FeoOVtm7zVhgxXtg": {
-      "name": "班特里德人 Bantrid",
-      "description": "<p><em>班特里德人最近才从利亚瓦拉的小卫星希布上的停滞中苏醒。他们体型紧凑而粗壮，拥有以致密球体移动的独特生理结构。无论是科技创新还是星际探索，身体与文化都驱使他们不断前进，这种渴望格外强烈。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.0Yl0XhHQoL6WHlqb]{班特里德人}</p>"
+      "name": "球行族 Bantrid",
+      "description": "<p><em>球行族不久前才从利亚瓦拉（Liavara）的小卫星希布（Hibb）上的休眠中苏醒。这种生物体形紧凑而粗壮，具有独特的生理构造，依靠一个致密球体移动。无论是技术创新还是星际探索，他们的身体与文化都受到一股强烈欲望的驱动：不断向前。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.0Yl0XhHQoL6WHlqb]{球行族}</p>"
     },
     "YCt1j4GcD3WsfEvQ": {
       "name": "牛尔人 Nuar",
@@ -202,12 +202,12 @@
       "description": "<p><em>拾荒蜗族最初是废料场中有智慧的拾荒者，通过将周围的物质融入身体来生存。随着废弃科技日益复杂、异星生物日益多样，拾荒蜗族也进化得更加合群而自主。他们对新滋味的渴望，最终战胜了隐居的本能。</em></p>"
     },
     "oKcAbl5mPNkFYhQM": {
-      "name": "沃拉尼西人 Worlanisi",
-      "description": "<p><em>沃拉尼西人是天生幸运的蓝肤类人生物，既可能是生物工程创造的超级士兵，也可能是游牧的冒险勇者，或介于二者之间。散居各地的沃拉尼西人多样而广布，但有一点共识——他们发明了无限牌组。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.dsoLavnmDcpCRjcT]{沃拉尼西人}</p>"
+      "name": "沃兰人 Worlanisi",
+      "description": "<p><em>沃兰人是天生幸运的蓝肤类人生物，可能是生物工程打造的超级士兵、四处漂泊的冒险家，或介于其间的各种人物。散居各地的族人遍布广阔地域、生活千姿百态，但他们都认定一件事：无限牌组是他们发明的。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.dsoLavnmDcpCRjcT]{沃兰人}</p>"
     },
     "r1f3ChFtmCRQ9fMj": {
-      "name": "奥沙鲁人 Osharu",
-      "description": "<p><em>蛞蝓般的奥沙鲁人居住在环境严酷的帕巴克行星。他们虔诚好学，以敬神、聪慧和好奇的天性闻名星系。他们在母星建立了众多享有盛誉的大学城，如今星系内新建的漂流域信标使他们登上了星际舞台。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.jqRBFcXZToPmJiCI]{奥沙鲁人}</p>"
+      "name": "奥沙鲁族 Osharu",
+      "description": "<p><em>形似蛞蝓的奥沙鲁族生活在环境严酷的帕巴克（Pabaq）星球上。他们虔诚信教、勤学不倦，其虔诚、聪慧与好奇的天性闻名整个星系。他们在家园世界建立了许多声名卓著的大学城，如今，该恒星系中新设的漂流信标又将他们推上了星际舞台。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.jqRBFcXZToPmJiCI]{奥沙鲁族}</p>"
     }
   }
 }

@@ -2076,23 +2076,23 @@
         {
           "id": "IobiGMEb9StgDvaU",
           "expectedName": "Raxilite",
-          "name": "拉西利特族",
+          "name": "拉希尔人",
           "expectedDescription": "<p><em>Raxilites are tiny, community-focused sapient plants with a penchant for technological innovation, especially when it comes to augmenting their bodies with useful tools.</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.88ECFV3AkpR9KUfq]{Raxilite}</p>",
-          "description": "<p><em>拉西利特族是体型微小、重视社群的智慧植物，热衷于科技创新，尤其喜欢用实用工具强化自己的躯体。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.88ECFV3AkpR9KUfq]{拉西利特族}</p>"
+          "description": "<p><em>拉希尔人是体型微小、重视社群的智慧植物，热衷于科技创新，尤其喜欢用实用工具强化自己的躯体。</em></p>\n<p>@UUID[Compendium.sf2e-anachronism.journals.JournalEntry.Cf6Ej0OgFpqg2VoF.JournalEntryPage.88ECFV3AkpR9KUfq]{拉希尔人}</p>"
         },
         {
           "id": "uJWU2Y80l7BfsCuw",
           "expectedName": "LFAN",
           "name": "LFAN",
           "expectedDescription": "<p>You have a raxilite-exclusive biotech augmentation called a Lifting Floret Activation Network, or LFAN, attached to your brain stem. It consists of a cluster of artificial vines that are part mechanical and part biological. Your LFAN grants you a reach of 5 feet despite being a Tiny creature. When used together with your hands, your LFAN allows you to hold items, wield weapons, and Interact with objects as if you were a Medium creature with two hands. This augmentation doesn't count against your total implant limit.</p>",
-          "description": "<p>你的脑干连接着一件拉西利特族专属的生物工程殖装，称为抬举花簇激活网络，简称LFAN。它由一簇半机械、半生物的人造藤蔓组成。即使你是超小型生物，LFAN也能赋予你5尺触及。LFAN与你的手配合时，你可以持握物品、持用武器，并与物体交互，如同一个具有双手的中型生物。此殖装不计入你的植入物总上限。</p>"
+          "description": "<p>你的脑干连接着一件拉希尔人专属的生物工程殖装，称为抬举花簇激活网络，简称LFAN。它由一簇半机械、半生物的人造藤蔓组成。即使你是超小型生物，LFAN也能赋予你5尺触及。LFAN与你的手配合时，你可以持握物品、持用武器，并与物体交互，如同一个具有双手的中型生物。此殖装不计入你的植入物总上限。</p>"
         },
         {
           "id": "9nTdsMIkb7Y8jvUX",
           "expectedName": "Next-Gen Raxilite",
-          "name": "次世代拉西利特族",
+          "name": "次世代拉希尔人",
           "expectedDescription": "<p>You come from a family that has adopted the most avant-garde tech. They were always trying out the latest augmentations, undaunted by the potential risks of using untested models. They involved you in this process from the earliest days of your life, installing a new IMAS prototype inside your body when you were a baby. Fortunately, this experiment proved successful. Your cutting-edge IMAS lets you move faster than most other raxilites.</p>\n<p>Your Speed is 30 feet.</p>",
-          "description": "<p>你的家族接受了最前卫的科技，总是尝试最新的殖装，不惧怕未经测试型号的潜在风险。他们在你生命的最初阶段就让你参与这一过程，在你还是婴儿时，便向体内安装了一套新的IMAS原型。幸运的是，这次实验成功了。尖端IMAS使你的移动速度比大多数其他拉西利特族更快。</p>\n<p>你的速度为30尺。</p>"
+          "description": "<p>你的家族接受了最前卫的科技，总是尝试最新的殖装，不惧怕未经测试型号的潜在风险。他们在你生命的最初阶段就让你参与这一过程，在你还是婴儿时，便向体内安装了一套新的IMAS原型。幸运的是，这次实验成功了。尖端IMAS使你的移动速度比大多数其他拉希尔人更快。</p>\n<p>你的速度为30尺。</p>"
         },
         {
           "id": "1XyaqYsL1S248wnI",

@@ -1,5 +1,5 @@
 {
-  "source": "Anachronism 2.5.1 user-provided module",
+  "source": "Anachronism 2.5.2 (sf2e-anachronism-2.5.2/module.zip)",
   "packs": {
     "sf2e-anachronism.actions": {
       "label": "Actions",
@@ -3717,7 +3717,8 @@
         "e6Z1CbTHMfhZRlCx": "Effect: Overclock Bot",
         "nWTTqdpkA3GHbJE9": "Effect: Alteration Array",
         "vub9mkdFUAy1FXwS": "Effect: Ferrofluid Defense",
-        "w8GL7J6aZ60bHIsh": "Effect: Overclock Weapon"
+        "w8GL7J6aZ60bHIsh": "Effect: Overclock Weapon",
+        "IlVz4LajxYcjwBIV": "Effect: That's Not What I Heard"
       }
     },
     "sf2e-anachronism.spell-effects": {
@@ -4118,7 +4119,7 @@
         "GmIZ1LISJhaYJucC": "Pact Enforcer Armor",
         "GmdWyq6QB9n1DHxi": "Undermounted Grenade Launcher (Tactical)",
         "GmnwA4AdqthcOWTI": "Protection Grid (Tactical)",
-        "GoOXgHhuGVz5HCwM": "Myrmidon Siegebreaker",
+        "GoOXgHhuGVz5HCwM": "Myrmidon Siegebreaker Plate",
         "Gvd406aqaxjBcnFI": "Grenade Launcher (Tactical)",
         "H0BKgB6FgVBkQhvp": "Linguistic Coprocessor (Superior)",
         "HHasuyLvKgVdv5r5": "Ossifying Grenade (Tactical)",
@@ -4944,7 +4945,10 @@
         "ztiJjljC29DYhTSv": "Rebound Actuator (Commercial)",
         "zuDBJVIut3VcAvKD": "Glow Up Spell Amp (Tactical)",
         "zyrPSFBAwL58wCUB": "Gill Sheath",
-        "zzNRlflg2JlybDzq": "Cable Line (50 Feet, Commercial)"
+        "zzNRlflg2JlybDzq": "Cable Line (50 Feet, Commercial)",
+        "7KGvCXIXtfG2atj3": "Battlement: Spliced Geneshield",
+        "Ai5cbmiX1XWedmOb": "Battlement: Doshkalani",
+        "uFyjsVIGic28Ed2y": "Battlement: Mediblocker"
       }
     },
     "sf2e-anachronism.deities": {
@@ -5799,6 +5803,13 @@
         "qBu46QizPl7uifU5": "One With the World Soul",
         "tEp37YsTS6rnOYQq": "Legacy Admittance: Gnome",
         "xhPIyGraTCvjqIfW": "Starfinder Condition Removal"
+      }
+    },
+    "sf2e-anachronism.familiar-abilities": {
+      "label": "Familiar Abilities",
+      "type": "Item",
+      "names": {
+        "AoZMs910sBhmdFsM": "Vital Bond"
       }
     }
   }

@@ -4140,17 +4140,17 @@
         },
         {
           "id": "2kDxIl4Ds5nGDwiI",
-          "expectedName": "phase cutlass",
+          "expectedName": "Phase Cutlass",
           "name": "相位弯刀"
         },
         {
           "id": "XhMyIhbe99xqhaSr",
-          "expectedName": "zero pistol",
+          "expectedName": "Zero Pistol",
           "name": "零度手枪"
         },
         {
           "id": "gNLX4AiGe8xeBUnQ",
-          "expectedName": "Implosion grenade (Commercial)",
+          "expectedName": "Implosion Grenade (Commercial)",
           "name": "商用型内爆手雷",
           "description": "<p>启动 <span class=\"action-glyph\">1</span> 区域射击</p>\n<p><strong>重击</strong> @Damage[1[bleed]]</p><hr /><p>内爆手雷利用吞噬者（Devourer）的一小部分力量，产生留下血淋淋伤口的内爆。手雷爆炸时造成1d8点钝击伤害，范围为 @Template[type:burst|distance:5] 并进行 @Check[reflex|against:class|basic] 豁免。</p>",
           "expectedDescription": "<p>Activate <span class=\"action-glyph\">1</span> Area Fire</p>\n<p><strong>Critical</strong> @Damage[1[bleed]]</p><hr /><p>Implosion grenades harness a small piece of the Devourer's power to create an implosion that leaves bloody wounds. When the grenade explodes, it deals 1d8 bludgeoning damage in a @Template[type:burst|distance:5] with @Check[reflex|against:class|basic] save.</p>"
@@ -5007,12 +5007,12 @@
       "items": [
         {
           "id": "rKNjyN4cDxym21On",
-          "expectedName": "solar burst",
+          "expectedName": "Solar Burst",
           "name": "太阳爆发"
         },
         {
           "id": "OyxZHsa5W8UtRXfh",
-          "expectedName": "tentacle",
+          "expectedName": "Tentacle",
           "name": "触手"
         },
         {
@@ -5024,7 +5024,7 @@
         },
         {
           "id": "14pJSW8LVOo91P9c",
-          "expectedName": "Solar explosion",
+          "expectedName": "Solar Explosion",
           "name": "太阳爆炸",
           "description": "<p>光簇体死亡时，躯体再也无法容纳储存的太阳能，因而爆炸，造成@Damage[1d10[fire]|options:area-damage]伤害，影响@Template[type:emanation|distance:10]内的每个生物（@Check[reflex|dc:14|basic]豁免）。</p>",
           "expectedDescription": "<p>When a phosimplex dies, its body can no longer contain the solar energy stored within. It explodes, dealing @Damage[1d10[fire]|options:area-damage] damage to each creature in a @Template[type:emanation|distance:10] (@Check[reflex|dc:14|basic] save).</p>"
@@ -5489,7 +5489,7 @@
         },
         {
           "id": "ZrARME0RQbl1yYSz",
-          "expectedName": "remote glitch",
+          "expectedName": "Remote Glitch",
           "name": "远程故障"
         },
         {

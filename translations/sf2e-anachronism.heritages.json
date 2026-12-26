@@ -17,10 +17,10 @@
     "Mecenaic": "四臂蜗族",
     "Khizar": "奇植族",
     "Verthani": "维萨尼",
-    "Maraquoi": "马拉魁族",
+    "Maraquoi": "马拉猴人",
     "Dwarf": "矮人",
     "Fonqugon": "方贡族",
-    "Raxilite": "拉西利特族",
+    "Raxilite": "拉希尔人",
     "Ryphorian": "雷弗瑞亚人",
     "G'folian": "火蟹族",
     "Talphi": "鼹鼠人",
@@ -127,7 +127,7 @@
     },
     "5BIn9LonvhJz6h7B": {
       "name": "信仰皈依巫洛格 Faith Converted Urog",
-      "description": "<p>你相信，了解宇宙的最佳方法，是向创造宇宙的诸神求教。你的研究很可能引导你离开迪孔，前往精神导师身边，希望最终能直接从诸神那里学习。</p>\n<p>你受训于宗教（若已受训于宗教，则改为另一项自选技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.x7EMZNMavris2aHY]{神学士}专长。你还在@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{学习法术}时获得+1环境加值。</p>"
+      "description": "<p>你相信了解宇宙的最佳途径是求诸于创造它的诸神。你的研究很可能已将你引离迪孔，前往精神导师处，寄望于直接从诸神身上汲取知识。</p>\n<p>你受训于宗教（若你已在宗教上受训，则改为另一项你选择的技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.x7EMZNMavris2aHY]专长。你还在@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]上获得+1环境加值。</p>"
     },
     "5KsI1u0AXUiJYPzv": {
       "name": "发光水獭人 Bioluminescent Brenneri",
@@ -263,7 +263,7 @@
     },
     "DcwazTe2YKN6vLCP": {
       "name": "噬物食质巫洛格 Matter Eater Urog",
-      "description": "<p>覆盖你身体的纤毛仅会从附近物体中吸取维持生命所需的分子，而不会破坏周围物体的完整性。</p>\n<p>你可以靠任何非活体物质维持饱腹，无需使用@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{求生}休整活动。此外，你获得等于自身等级一半的毒素抗力（最低为1）。</p>"
+      "description": "<p>覆盖你躯体的纤毛仅从附近物体中汲取你维持生命所需的分子，而不损害周围物体的完整性。</p>\n<p>你可以从任何非生命物质中维持自身所需，而无需使用@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]休整期行动。此外，你获得等同于你等级一半（最低为1）的毒素抗力。</p>"
     },
     "Dz2ckZBbUuS5bIgQ": {
       "name": "生存专家绍贝德人 Survivalist Shobhad",
@@ -659,7 +659,7 @@
     },
     "bMjnl2xXUsMcFOlJ": {
       "name": "闪电甲虫巫洛格 Lightning Bug Urog",
-      "description": "<p>你的结晶硅基生理结构使你能储存更多电力，而富含锂的饮食则让你能更长时间地保持电荷。</p>\n<p>你获得等于你等级一半的电击抗力（最低为1）。此外，你的纤毛能产生格外强劲的电磁场。电池在你持有期间，每10分钟恢复1充能。</p>"
+      "description": "<p>你的水晶硅基生理构造使你能储存更大容量的电力，而富含锂的饮食则让你能更持久地保持充能状态。</p>\n<p>你获得等同于你等级一半（最低为1）的电击抗力。此外，你的纤毛产生更为强效的电磁场，你每持有一块电池10分钟，该电池便恢复1点充能。</p>"
     },
     "bNR7l0I5yLA8pWbd": {
       "name": "无瑕默思族 Irreproachable Contemplative",
@@ -739,7 +739,7 @@
     },
     "f6RQOiy6f1Onb7R4": {
       "name": "野外研究巫洛格 Field Researcher Urog",
-      "description": "<p>求学让你离开了舒适的居所。幸运的是，你独特的生理结构让你拥有在最恶劣环境中生存的理想手段。</p>\n<p>你可以在任何有大气的环境中@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]{求生}。无论结果如何，你都不会因缺乏食物而陷入@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]{疲乏}状态或面临死亡风险。</p>\n<p>此外，你的硅基生理结构使你能在不宜生存的温度下存活。对你而言，环境效果的严酷程度降低一级（酷寒或酷热变为极寒或极热，极寒或极热变为严寒或炎热，依此类推）。</p>"
+      "description": "<p>你的研究已将你带出了舒适的住所。所幸，你独特的生理构造为你在最恶劣的环境中生存提供了完美的手段。</p>\n<p>你可以在任何大气环境中@UUID[Compendium.pf2e.actionspf2e.Item.49y9Ec4bDii8pcD3]。无论检定结果如何，你都不会因缺乏食物而@UUID[Compendium.pf2e.conditionitems.Item.HL2l2VRSaQHu9lUw]或面临死亡风险。</p>\n<p>此外，你的硅基生物构造使你能在极端温度下生存。环境效果对你而言降低一级（严酷（Incredible）变为极端（Extreme），极端（Extreme）变为严峻（Severe），以此类推）。</p>"
     },
     "fTJTN6C6aVLcbb0n": {
       "name": "荒野星蛸族 Wild Astrazoan",
@@ -919,7 +919,7 @@
     },
     "pHuWTdkQ0AG0ON8w": {
       "name": "晶化外壳巫洛格 Crystal Carapace Urog",
-      "description": "<p>你的晶质外壳比大多数同族更厚，而且你以能提供额外物理防护的方式安置了甲壳。</p>\n<p>你的甲壳视为陶瓷甲组的轻甲，提供+2 AC物品加值，敏捷上限为+2，检定减值为–1，并具有古式、舒适和柔韧特征。护甲专精赋予的抗力为电击抗力。你可以穿戴@UUID[Compendium.sf2e-anachronism.equipment.Item.dnv1OFVU6BpyfAWi]，但不能穿戴其他护甲。你不能安装护甲强化模块。你在此护甲上的熟练等级为受训。</p>"
+      "description": "<p>你的晶化外壳比大多数巫洛格都更为厚实，并以一种能提供额外物理防护的方式安置。</p>\n<p>你的外壳视为陶瓷甲护甲组的轻甲，能赋予AC+2物品加值，具有+2敏捷上限，–1检定减值，并具有古早、舒适和柔韧特征。护甲专精所提供的抗力为电击抗力。你可以穿戴@UUID[Compendium.sf2e-anachronism.equipment.Item.dnv1OFVU6BpyfAWi]，但无法穿戴其他护甲，也无法安装护甲强化模块。你在该护甲上获得受训熟练。</p>"
     },
     "pW3ZVV9zaw7UinHH": {
       "name": "活体大典飞螅族 Living Codex Barathu",
@@ -1015,7 +1015,7 @@
     },
     "wqhlTNfkTdP1oLpC": {
       "name": "魔法涉猎巫洛格 Magic Dabbler Urog",
-      "description": "<p>你试图像研究科学那样解开魔法的秘密。也许你将魔法与科技结合，找到了提升效率的新途径；也许你发现了无需神祇便可引导神能的方法。无论如何，你掌握了一项让生活更轻松的魔法诀窍。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.IEQmMRA1uMPb0rJo]标准化族裔专长。如果你的认识论方法是实证式，则此法术为原能法术；否则为奥术法术。你还在@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]{辨识魔法}和@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]{学习法术}中获得+1环境加值。</p>"
+      "description": "<p>你致力于像对待科学一样解开魔法的秘密。也许你已通过结合魔法与科技发现了新的高效方法，抑或你已探索出无需依赖神明便能引导神术的方法。无论如何，你已解锁了一项魔法技巧，使你的生活更加便捷。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.IEQmMRA1uMPb0rJo]标准族裔专长。若你的认知论为经验主义，则为原能法术；否则为奥术法术。你还在@UUID[Compendium.pf2e.actionspf2e.Item.eReSHVEPCsdkSL4G]和@UUID[Compendium.pf2e.actionspf2e.Item.Q5iIYCFdqJFM31GW]上获得+1环境加值。</p>"
     },
     "x3bIKogWPLix3lCC": {
       "name": "丛林水獭人 Jungle Brenneri",
@@ -1058,44 +1058,44 @@
       "description": "<p>你的心灵不断释放心能杂波，你能够本能地运用它扰乱传入的心灵信号，保护自己免受心智控制和心能攻击。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.qjcTcdQpCVMJcNgi]反应。</p>"
     },
     "0V8DVkahNHdrVc8v": {
-      "name": "有翼班特里德人 Winged Bantrid",
-      "description": "<p>你具有一种罕见突变，使大多数班特里德人用作双手的附肢长成了华丽的翅膀。幸运的是，你的足部滚珠比其他班特里德人的更小，因此腾出了一些纤毛，它们能够协同运作，像一双手一样发挥作用。你的速度为20尺，并获得20尺飞行速度。</p>"
+      "name": "有翼球行族 Winged Bantrid",
+      "description": "<p>你发生了一种罕见变异：大多数球行族用作双手的附肢，在你身上长成了壮丽的翅膀。幸好，你的球足比其他球行族更小，腾出的一部分纤毛能够协同活动，如同一双手。你的速度为20尺，并获得20尺飞行速度。</p>"
     },
     "0XmZvX1XXFnVgJEx": {
-      "name": "太空旅者伊扎尔贡人 Spacefaring Izalguun",
-      "description": "<p>你离开了母星，在银河间漫游。长久的漂泊让你有机会磨练自己的旅行本领。你受训于驾驶。如果你会自动受训于驾驶（例如来自背景或职业），则改为受训于另一项自选技能。如果你用于@UUID[Compendium.sf2e-anachronism.actions.Item.hsUKPqTdAvWwsqH2]或@UUID[Compendium.sf2e-anachronism.actions.Item.LXqcXRayK58inaKo]的驾驶检定取得成功，则改为获得大成功。</p>\n<p>此外，你在旅途中遇见了形形色色的人，也听过大量真假难辨的传闻。你获得@UUID[Compendium.pf2e.feats-srd.Item.1Bt7uCW2WI4sM84P]{可疑知识}技能专长，即使你不满足其先决条件。</p>"
+      "name": "星际旅人伊扎古恩 Spacefaring Izalguun",
+      "description": "<p>你离开母星，在星系中漫游。漫长的漂泊给了你磨炼旅行本领的机会。你的驾驶变为受训。如果你会自动变为驾驶受训（例如通过背景或职业），则改为使另一个自选技能变为受训。进行@UUID[Compendium.sf2e-anachronism.actions.Item.hsUKPqTdAvWwsqH2]或@UUID[Compendium.sf2e-anachronism.actions.Item.LXqcXRayK58inaKo]的驾驶检定成功时，改为大成功。</p>\n<p>此外，你在旅途中遇见了各式背景的人，听过大量真假难辨的传闻。你获得@UUID[Compendium.pf2e.feats-srd.Item.1Bt7uCW2WI4sM84P]技能专长，即使不满足其先决条件。</p>"
     },
     "0k7NTxKij43OQrhz": {
-      "name": "青血马德罗萨莱人 Teal-Blooded Madrosarai",
-      "description": "<p>在马德罗萨莱人的各支血脉中，青色最为常见。这支血脉以最勤勉的劳动者，以及致力于服务本族和卓越国整体需求的人而闻名。这种血液在你的血管中流淌，赋予你更强的韧性，让你能够在履行职责时加以运用。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.actions.Item.NAqdTW3tC0eqGiIq]反应。</p>"
+      "name": "蓝绿色血马德罗萨莱人 Teal-Blooded Madrosarai",
+      "description": "<p>蓝绿色血是马德罗萨莱人中最常见的血脉。人们认为这种血脉代表最尽职的劳动者，以及努力为本族和卓越国更广泛需求服务的人。拥有这种血液，使你能够在履行职责时运用更强的韧性。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.actions.Item.NAqdTW3tC0eqGiIq]反应。</p>"
     },
     "1rbl8mXRTo7Qci3j": {
-      "name": "宝石足部滚珠班特里德人 Jeweled Orb Bantrid",
-      "description": "<p>无论你曾参与魔法实验、诞生在多条魔脉的交汇处，还是以精密的魔法科技替换了足部滚珠，你的足部滚珠都是一块闪烁着魔法共鸣的巨大水晶。</p>\n<p>选择一种魔法源流。你从该源流的法术列表中获得一个戏法，并可随意将其作为所选源流的内在法术施放。戏法升阶至等于你等级一半的环级，向上取整。每当你从班特里德人族裔专长获得内在法术时，将其源流改为你所选的源流。</p>"
+      "name": "宝石球球行族 Jeweled Orb Bantrid",
+      "description": "<p>无论是参与过魔法实验、诞生于多条地脉交汇之处，还是用精密的魔法科技更换了球足，你的球足如今都是一颗与魔法共鸣的巨大闪耀水晶。</p>\n<p>选择一种魔法根源。你获得该根源法术列表中的一道戏法，能够随意将其作为所选根源的内在法术施放。戏法会升阶至你等级一半（向上取整）的环级。每当你从球行族族裔专长获得内在法术时，将其根源改为你所选的根源。</p>"
     },
     "2IlTBsZivUIbF3fm": {
       "name": "虚空隐士侏儒 Void Hermit Gnome",
       "description": "<p>你的祖先曾生活在地下，躲避光明。如今，你把这种本能推向星际尺度的极致，寻找卫星的暗面、最深的环形山和最黑暗的星云——那些社会的喧嚣与光芒无法触及的地方。有些虚空隐士只是想独处，安静地思考深奥的问题；另一些则追逐恶意精类与外神扭曲诡异的知识，深入银河最幽暗的角落。只有你自己知道，你希望在那里找到什么。</p>\n<p>你学会阿克罗语，并受训于神秘。如果你会自动受训于神秘（例如来自背景或职业），则改为受训于一项自选技能。此外，你获得太空特征。</p>"
     },
     "2zafLaWFZJJ1Lcln": {
-      "name": "田野之庭莫伊舒人 Court of Fields Moyishuu",
-      "description": "<p>你的天性是将计划付诸行动，无论是立即朝目标迈进，还是投入多年的追求。</p>\n<p>你受训于交涉。如果你会自动受训于交涉（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]{集体印象}技能专长。此外，每日一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为惊奇，持续1分钟。</p>"
+      "name": "田庭莫伊舒族 Court of Fields Moyishuu",
+      "description": "<p>你的天性是实施计划，无论那是直接通向目标的道路，还是长达数年的追求。</p>\n<p>你的交涉技能变为受训。如果你会自动获得交涉受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.KpFetnUqTiweypZk]（Group Impression）技能专长。此外，每天一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为惊奇，持续1分钟。</p>"
     },
     "3aicexoWTeIgDIwA": {
       "name": "金血马德罗萨莱人 Gold-Blooded Madrosarai",
-      "description": "<p>金色血液充盈你的血管，使皮肤泛起金属光泽，在光照下仿佛会发光。这支血脉常与领导才能和协调他人的能力联系在一起。</p>\n<p>你受训于威吓。如果你会自动受训于威吓（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.gUqvezs2zzoTXFAI]{集体胁迫}技能专长。如果你对类人生物[[/act coerce]]的威吓检定取得大失败，则改为获得失败。</p>"
+      "description": "<p>金色血液流淌在你的血管中，赋予皮肤金属光泽，在光照下仿佛自行发亮。你的血脉常与领导才能和协调他人的能力联系在一起。</p>\n<p>你的威吓变为受训。如果你会自动变为威吓受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.gUqvezs2zzoTXFAI]技能专长。你对类人生物进行[[/act coerce]]的威吓检定大失败时，改为失败。</p>"
     },
     "4cTQ0ri7zisd80s7": {
-      "name": "弹力足部滚珠班特里德人 Bouncy Orb Bantrid",
-      "description": "<p>你的饮食使足部滚珠外包覆了一层富有弹性的材料，就像一颗大橡皮球。无论坠落多远，你都不会受到坠落伤害。</p>"
+      "name": "弹性球球行族 Bouncy Orb Bantrid",
+      "description": "<p>你的饮食使球足外包裹着一层富有弹性的物质，就像一颗大橡胶球。无论坠落多远，你都不会受到坠落伤害。</p>"
     },
     "4qRxhdLHJxODdW9D": {
-      "name": "哈阔亚马拉魁族 Ha Quoia Maraquoi",
-      "description": "<p>有些马拉魁人一生攀爬的都是摩天大楼，而非克瓦什树。你来自哈阔亚这样的都市——那里是马拉塔的星际旅行中心。尽管你的祖先难以想象，你却欣然适应了数字世界的生活。你受训于计算机。如果你会自动受训于计算机（例如来自背景或职业），则改为受训于另一项自选技能。你在大型聚居地和繁忙空间站中@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]时获得+1环境加值。你还获得@UUID[Compendium.sf2e-anachronism.feats.Item.GBGvxPo6rnlEXFMg]技能专长。</p>"
+      "name": "哈阔亚马拉猴人 Ha Quoia Maraquoi",
+      "description": "<p>有些马拉猴人一生攀爬的都是摩天楼，而非克瓦什树。你来自哈阔亚这样的大城市，那里是马拉塔的星际旅行枢纽。虽然祖先绝不会想到这种生活，你却迅速而热情地适应了数字世界。你的计算机技能变为受训。如果你会自动获得计算机受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。在大型聚居地与繁忙空间站@UUID[Compendium.sf2e-anachronism.actions.Item.Yn4jLPVWVE1vtAaF]时，你获得+1环境加值。你还获得@UUID[Compendium.sf2e-anachronism.feats.Item.GBGvxPo6rnlEXFMg]（Hologram Skeptic）技能专长。</p>"
     },
     "5ClxThmv7Plakmee": {
-      "name": "歌谣之庭莫伊舒人 Court of Song Moyishuu",
-      "description": "<p>你的天性充满艺术热情，并与表达这份艺术才能有着内在的联系。</p>\n<p>你受训于表演。如果你会自动受训于表演（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.xqAdXRd2gSQcqp5E]{动人表演}技能专长。此外，每日一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为悲伤，持续1分钟。</p>"
+      "name": "歌庭莫伊舒族 Court of Song Moyishuu",
+      "description": "<p>你天生热爱艺术，与表达这种才能有着内在联系。</p>\n<p>你的表演技能变为受训。如果你会自动获得表演受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.xqAdXRd2gSQcqp5E]（Impressive Performance）技能专长。此外，每天一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为悲伤，持续1分钟。</p>"
     },
     "5F5vfBDx65lK8sru": {
       "name": "星辰侏儒 Stellar Gnome",
@@ -1107,15 +1107,15 @@
     },
     "6M1eN79FjgV4xuQe": {
       "name": "石血马德罗萨莱人 Stone-Blooded Madrosarai",
-      "description": "<p>石血是马德罗萨莱人中颜色较为暗淡的一支血脉，其成员常担任医护人员或哲学家。你总会花时间分析情况，而不会鲁莽行事。</p>\n<p>你可以随意将@UUID[Compendium.sf2e-anachronism.spells.Item.NkvRoN33RbDg3fl9]戏法作为奥术内在法术施放。戏法升阶至等于你等级一半的环级，向上取整。分析目标赋予的状态加值增加1。</p>"
+      "description": "<p>石血是色调较暗淡的马德罗萨莱血脉之一，这些族人常担任医护或哲学家。你总会花时间分析局势，而非贸然反应。</p>\n<p>你可以随意将@UUID[Compendium.sf2e-anachronism.spells.Item.NkvRoN33RbDg3fl9]（analyze target）戏法作为奥术内在法术施放。戏法会升阶至你等级一半（向上取整）的环级。分析目标赋予的状态加值增加1。</p>"
     },
     "7tvoaj5hI1qtZcU3": {
       "name": "教育者活体全息 Educator Living Hologram",
       "description": "<p>你的程序可能负责一边与海洋生物共游，一边讲解自然纪录片；也可能让你成为一只拟人化的噬电兽，向儿童演唱启蒙歌曲。无论你的外貌和最初用途是什么，多年来接受的爱与尊重凝聚成了灵魂。你获得@UUID[Compendium.pf2e.feats-srd.Item.BocFD2KV0qgUC76x]{额外学识}技能专长，以及用于所选学识的@UUID[Compendium.pf2e.feats-srd.Item.W6Gl9ePmItfDHji0]{驾轻就熟}技能专长。</p>"
     },
     "7wp6pQc0ZLbShHgl": {
-      "name": "舞蹈之庭莫伊舒人 Court of Dance Moyishuu",
-      "description": "<p>你主要通过动作表达自己的天性。由于你更专注于自己的动作，而非周围的人，在许多外人看来，你似乎有些冷淡。</p>\n<p>你受训于特技。如果你会自动受训于特技（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.lqdeHNRyaa2EfXXG]技能专长。此外，每日一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为喜悦，持续1分钟。</p>"
+      "name": "舞庭莫伊舒族 Court of Dance Moyishuu",
+      "description": "<p>你的天性主要通过动作表达。由于你更关注自己的动作而非周围的人，许多外人可能觉得你冷淡疏离。</p>\n<p>你的特技技能变为受训。如果你会自动获得特技受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.lqdeHNRyaa2EfXXG]（Crowd Surfing）技能专长。此外，每天一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为喜悦，持续1分钟。</p>"
     },
     "8fOLeyM613JqabRu": {
       "name": "闪光轻灵兽 Shiny Skittermander",
@@ -1126,24 +1126,24 @@
       "description": "<p>对你的创造者而言，你能尽可能快速地从一处抵达另一处是最重要的功能。这不仅意味着你能加速到很高的速度，也意味着你能算出如何在不损伤你精密的部件，也不至于过热停机的前提下，在各种地形与障碍之间迅速穿行。也许你是一台投递无人机，服务于餐饮、货运或医疗运输；也许你是一台信使机器人，被设计用来把高度机密的邮件与公文从一个地点送到另一个地点；也许你是一台侦察机器人，负责远程勘探新世界；又或者，你是为军方工作的间谍，或从事商业间谍活动。你的速度增加5尺。</p>"
     },
     "8yb7RFUk2luzcgYP": {
-      "name": "沃拉斯沃拉尼西人 Vorlathi Worlanisi",
-      "description": "<p>20年前，一群沃拉尼西人反抗了雷沃兰研究所残酷的实验，并建立沃拉斯秘库，如今已是近宇最高效、最成功的佣兵派系之一。这些幸存者接受了电控机械殖装强化与军事战术训练，被塑造成机智而好战的士兵，以战斗本领闻名银河。秘库建立后的这些年里，沃拉斯人招募了沃拉尼西幸运旅者和其他有潜力的士兵，为战斗强化他们的身体、磨练心智，同时使他们免于雷沃兰研究所式的残酷实验。沃拉斯佣兵拒绝依赖运气保护自己，而是努力为最不幸的局面做好准备。你可能曾参与最初的反抗，也可能是后来被招募的成员。</p>\n<p>你的身体经过电控机械定制改造。你受训于手艺。如果你会自动受训于手艺（例如来自背景或职业），则改为受训于另一项自选技能。你还获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]专长。</p>"
+      "name": "沃拉斯沃兰人 Vorlathi Worlanisi",
+      "description": "<p>二十年前，一群反抗雷沃兰研究所残酷实验的沃兰人成立了沃拉斯堡，如今已是近宇（Near Space）效率最高、最成功的佣兵派系之一。这些幸存者接受电控机械改造与军事战术训练，被塑造成狡猾而好斗的士兵，以战斗实力闻名银河。沃拉斯堡成立以来，他们不断招募沃兰人幸运航者与其他有潜力的士兵，改造其身体、磨炼其战斗头脑，却不让他们遭受雷沃兰研究所式的残酷实验。沃拉斯佣兵拒绝依赖运气保护自己，力求连最倒霉的局面都做好准备。你可能参加过最初的反抗，也可能后来才被招募。</p>\n<p>你的身体经过定制的电控机械改造。你的手艺为受训。若你本会自动获得手艺受训（例如来自背景或职业），则改为另一项自选技能受训。你还获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]（Augmented Body）专长。</p>"
     },
     "9v2WwPR8f49W2WoW": {
       "name": "伦贾机械师坚叶族 Runha Mechanic Hardor",
       "description": "<p>你接受过工程训练，可能是为了加入维持多尔乔庞大海水淡化设施运转的工程师队伍，也可能是为了维护族人赖以为生的成千上万套相互连接的其他系统。你受训于手艺。如果你会自动受训于手艺（例如来自背景或职业），则改为受训于另一项自选技能。你获得迅速修理专长。</p>"
     },
     "A2JYyzBHuDSwid8j": {
-      "name": "树冠攀行奥沙鲁人 Canopy Crawler Osharu",
-      "description": "<p>杰尼卡尔的丛林中散布着孤立的研究社群，居住着植物学家、动物学家和生物学家。生活在湿透的雨林深处的人，每天都要面对善于伪装的伏击猎食者、能催眠猎物的食肉植物，以及成群具有心灵感应的两栖啮齿动物。丛林奥沙鲁人身材瘦长，黏性分泌物和附着纤毛使他们成为天生的攀爬者。</p>\n<p>你受训于运动。如果你会自动受训于运动（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.vwX3DQxsk04bTCBq]（25尺）专长。</p>"
+      "name": "树冠攀行奥沙鲁族 Canopy Crawler Osharu",
+      "description": "<p>杰尼卡尔丛林中散布着孤立的研究社群，居住着植物学家、动物学家与生物学家。生活在潮湿雨林深处的人，每天都要应对善于伪装伏击的掠食者、能催眠的食肉植物，以及具有心灵感应的两栖啮齿动物群。丛林中的奥沙鲁族高瘦修长，黏性分泌物与附着纤毛使他们天生善于攀爬。</p>\n<p>你的运动技能变为受训。如果你会自动获得运动受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.feats.Item.vwX3DQxsk04bTCBq]（25尺）专长。</p>"
     },
     "AlbB9NExLsUcdai7": {
       "name": "赭血马德罗萨莱人 Umber-Blooded Madrosarai",
-      "description": "<p>赭色血脉是大断层后出现的较新血脉，其成员拥有强大的心能，似乎与某些连他们自己也无法记起的事件有关。</p>\n<p>你从异能法术列表中获得一个戏法，可以随意将其作为异能内在法术施放。戏法升阶至等于你等级一半的环级，向上取整。将你获得的所有马德罗萨莱人族裔专长中的奥术和奥法，分别替换为异能和神秘，包括所获全部内在法术的源流、专长的特征及其先决条件。</p>"
+      "description": "<p>赭血是在大断层（the Gap）之后才出现的相对较新的血脉，拥有强大的心灵能力，似乎与某些连他们自己也不记得的事件有关。</p>\n<p>你获得异能法术列表中的一道戏法，可以随意将其作为异能内在法术施放。戏法会升阶至你等级一半（向上取整）的环级。你获得的所有马德罗萨莱人族裔专长中，所有“奥术”与“奥法”分别改为“异能”与“神秘”，包括你获得的所有内在法术的根源、专长的特征以及先决条件。</p>"
     },
     "AtXvMEBMrfmOD7lG": {
-      "name": "移居伊扎尔贡人 Resettled Izalguun",
-      "description": "<p>你是众多离开母星、在银河各处寻找新行星定居的伊扎尔贡人之一。你已擅长游走于广阔银河错综复杂的社交环境，同时不暴露自己的来历。</p>\n<p>你受训于欺骗。如果你会自动受训于欺骗（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.B6HbYsLBWb1RR6Fx]{蛊惑人心}技能专长。</p>"
+      "name": "迁居伊扎古恩 Resettled Izalguun",
+      "description": "<p>许多伊扎古恩离开了母星，在星系各处的新行星上定居，你就是其中之一。你已经善于在更广阔星系的社交迷宫中周旋，同时不透露自己的来历。</p>\n<p>你的欺骗变为受训。如果你会自动变为欺骗受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.B6HbYsLBWb1RR6Fx]技能专长。</p>"
     },
     "BFMyN1e4xTscpsSA": {
       "name": "表情裔活体全息 Emojiborn Living Hologram",
@@ -1151,11 +1151,11 @@
     },
     "BegXNMGhK9YivAtW": {
       "name": "夏生雷弗瑞亚人 Summerborn Ryphorian",
-      "description": "<p>你诞生于崔阿克斯漫长的夏季之一。夏生雷弗瑞亚人通常肤色较深、眼睛较大，除内耳外全身无毛。与冬生亲族相比，他们以更具艺术气质、性情多变和思想进步而闻名。你的皮肤还能分泌细腻的油脂，保护你免受最恶劣的酷热危害，并使外貌泛起诱人的光泽，颇受银河媒体刊物欢迎。许多夏生雷弗瑞亚人还会以文身装饰身体。</p>\n<p>你获得等于自身等级一半的火焰抗力（最低为1）。你将环境高温效果视为严酷程度降低一级（酷热变为极热，极热变为炎热，依此类推）。</p>"
+      "description": "<p>你出生在崔阿克斯漫长的夏季之一。夏生雷弗瑞亚人通常肤色较深、眼睛宽大，除耳内外全身无毛；相较冬生族人，他们以更有艺术气质、更轻浮、也更进步而闻名。你的皮肤还能分泌细腻油脂，保护你免受最严重的高温危害，并赋予你富有魅力的光泽外貌，广受银河媒体刊物青睐。许多夏生雷弗瑞亚人还会以纹身装饰身体。</p>\n<p>你获得等于自身等级一半（至少1）的火焰抗力。你将环境高温效果的严重程度视为低一级（酷热视为极热，极热视为炎热，依此类推）。</p>"
     },
     "BmO4C2D61p3YypAL": {
-      "name": "深沼奥沙鲁人 Deepmarsh Osharu",
-      "description": "<p>深沼奥沙鲁人极为孤僻，舍弃社会的舒适、奢华与便利，前往沼泽最深处追求苦修的智慧和挑战。在恶臭泥沼这片原始的生命温床中，新型病原体和有毒动物几乎每天都会出现，只有了解常见危险，才能生存下去。</p>\n<p>你受训于生存。如果你会自动受训于生存（例如来自背景或职业），则改为受训于另一项自选技能。你还获得等于自身等级一半的毒素抗力（最低为1）。</p>"
+      "name": "深沼奥沙鲁族 Deepmarsh Osharu",
+      "description": "<p>深沼奥沙鲁族极为偏爱独居，放弃社会提供的舒适、奢侈与益处，前往最深的沼泽，追求苦修的智慧与挑战。在恶臭泥沼这片原始生命滋生地中，新型病原体和有毒动物几乎每天都会出现，想要存活就必须了解常见危险。</p>\n<p>你的生存技能变为受训。如果你会自动获得生存受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你还获得等于等级一半的毒素抗力（最低1）。</p>"
     },
     "DkMIxqmsFTrebsmd": {
       "name": "孵生萨瑟蝶人 Crèche-Raised Sarcesian",
@@ -1166,16 +1166,16 @@
       "description": "<p>你是某个非人类族裔的构装版本。除了外形所仿照族裔的特征，你还获得仿生人特征。你获得@UUID[Compendium.pf2e.ancestryfeatures.Item.mnhmhOKWLiOD0lev]{构装之躯}能力，但不会获得仿生人的昏暗视觉能力。此外，你的体型类别和触及调整为与所选族裔一致。每当获得族裔专长时，你都可以选择至多13级的仿生人专长、外形所仿照族裔的任何专长，或异种仿生人专长。从你的族裔中选择一种传承，但你不会获得其规则益处。构装族裔（例如仿生人）的成员以及人类，不应选择异种仿生人传承。</p>"
     },
     "EkcXZdHjO9nDhMRk": {
-      "name": "赤血马德罗萨莱人 Red-Blooded Madrosarai",
-      "description": "<p>在马德罗萨莱文化中，赤血马德罗萨莱人常被视为最伟大的战士，并与以可接受、受控的爆发方式宣泄情绪密切相关。深红的血液使你与过去伟大的马德罗萨莱战士建立联系。你努力控制脾气，却能在战斗最激烈时，将其化为纯粹的凶猛攻势。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.actions.Item.Mfih4GjatO1sw2Ug]动作。</p>"
+      "name": "红色血马德罗萨莱人 Red-Blooded Madrosarai",
+      "description": "<p>红色血马德罗萨莱人常被视为本族文化中最出色的战士，与在可接受的控制之下短暂释放情绪密切相关。深红色血液赋予你与昔日伟大马德罗萨莱战士的联系。你难以控制脾气，但可以在激战的顶点，将它释放为纯粹的攻击性。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.actions.Item.Mfih4GjatO1sw2Ug]动作。</p>"
     },
     "FFYDFjloBxT1A7cM": {
-      "name": "苏里斯沃拉尼西人 Surithic Worlanisi",
-      "description": "<p>你钻研祖先在远古使用过的心能技艺。角锥引来的心能共鸣可能令人痛苦，但凭借自律与坚毅，你已重现了祖先狩猎本领的一部分。</p>\n<p>通过专注于猎物留下的心能回响，你能在最恶劣的环境中狩猎和追踪，甚至在太空真空中也不例外。你受训于生存。如果你会自动受训于生存（例如来自背景或职业），则改为受训于另一项自选技能。你拥有@UUID[Compendium.pf2e.feats-srd.Item.urQZwmzg2kS53vd5]{追迹老手}技能专长。此外，你具有范围20尺的模糊思维感知。然而，心能回响带来的心灵伤害弱点提高至等于自身等级的一半（最低为1）。</p>"
+      "name": "苏里斯沃兰人 Surithic Worlanisi",
+      "description": "<p>你钻研祖先在古代使用的心灵技艺。锥角引来的心灵共振可能令人痛苦，但凭借自律与毅力，你已多少重现祖先的狩猎本领。</p>\n<p>专注于猎物留下的心灵回声，你即使在最恶劣的环境——包括太空真空中——也能狩猎和追踪。你的生存为受训。若你本会自动获得生存受训（例如来自背景或职业），则改为另一项自选技能受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.urQZwmzg2kS53vd5]（Experienced Tracker）技能专长。此外，你拥有20尺不精确思维感知。然而，心灵回响带来的心灵伤害弱点提高至自身等级一半（至少1）。</p>"
     },
     "FFxlJfHkeU53fMqC": {
-      "name": "伊扎尔兰伊扎尔贡人 Izalraan Izalguun",
-      "description": "<p>你的祖先与大多数伊扎尔贡人一样，在大断层之前离开荡劫星域，以逃离神祇卡德瑞卡的影响。随后，他们定居在一颗后来被称为伊扎尔兰的行星上。伊扎尔兰上的大多数伊扎尔贡人都从事体力劳动，供养族人。无论是哪种情况，强健颚部的有力噬咬都很实用。</p>\n<p>你获得造成1d6穿刺伤害的颚部徒手攻击，属于搏击武器组，并具有娴熟和无武装特征。</p>"
+      "name": "伊扎尔兰伊扎古恩 Izalraan Izalguun",
+      "description": "<p>你的祖先与大多数伊扎古恩一起，在大断层前离开荡劫星域，逃离卡德瑞卡的影响。之后，他们在一颗后来被称为伊扎尔兰的行星上定居。伊扎尔兰的大多数伊扎古恩从事体力劳动，供养自己的人民。无论哪种情况，强健颚部的有力咬击都很有用。</p>\n<p>你获得颚部无武装攻击，造成1d6穿刺伤害，属于搏击武器组，并具有娴熟和无武装特征。</p>"
     },
     "GUOfV4zlmIhNaaCg": {
       "name": "维修型SRO Repair SRO",
@@ -1199,15 +1199,15 @@
     },
     "JHr8BIUd2QldzANI": {
       "name": "冬生雷弗瑞亚人 Winterborn Ryphorian",
-      "description": "<p>与夏生亲族相比，你的皮肤更厚，外覆层层白色毛发。此外，你的眼睛明显更窄，以免患上雪盲。冬生雷弗瑞亚人传统上以粗犷却近乎固执的忠诚而闻名，尤其重视向他人许下的承诺与誓言。其中一些印象仅仅是刻板印象：同样有许多思想进步的冬生者，为了艺术表达而给毛发染色，不愿始终保持刻板的纯白模样。</p>\n<p>你获得等于自身等级一半的寒冷抗力（最低为1）。你将环境寒冷效果视为严酷程度降低一级（酷寒变为极寒，极寒变为严寒，依此类推）。</p>"
+      "description": "<p>你比夏生同族皮肤更厚，表面覆盖层层白色毛皮。此外，你的眼睛明显更狭长，以避免雪盲。冬生雷弗瑞亚人传统上以粗犷而近乎执拗的忠诚著称，尤其重视对他人许下的承诺与誓言。其中一些印象仅仅是刻板印象；同样有许多思想进步的冬生族人通过染毛表达艺术，而非始终保持古板、纯白的模样。</p>\n<p>你获得等于自身等级一半（至少1）的寒冷抗力。你将环境寒冷效果的严重程度视为低一级（酷寒视为极寒，极寒视为严寒，依此类推）。</p>"
     },
     "JuqBWWB16ekM0Tdf": {
       "name": "娇养异客蜥人 Pampered Ikeshti",
       "description": "<p>你的族群在资源充裕的地区长大，例如大格瓦兹城外受精类影响的森林，或卡斯卓韦、布瑞塞达的卫星马拉塔、普洛尼斯等外星世界。你不习惯挨饿，也不会获得荒原生存者能力。取而代之，你从族裔获得10点生命值，而非6点；你还获得@UUID[Compendium.pf2e.feats-srd.Item.N8Xz5fuW6o7GW124]{快速恢复}通用专长，即使你不满足其先决条件。</p>"
     },
     "KABeb9mZOeeFhbc3": {
-      "name": "泥沼栖居奥沙鲁人 Mire Dweller Osharu",
-      "description": "<p>泥沼地区的居民比更爱钻研学问的同胞更强健，也常舍弃学术研究，转而投身动物学或农业等更贴近自然的领域。你熟悉沼泽的动植物，并能将自然观察所得推广到帕巴克以外的物种上。</p>\n<p>你受训于自然。如果你会自动受训于自然（例如来自背景或职业），则改为受训于另一项自选技能。此外，你对抗植物、毒素和木效果的豁免获得+1环境加值；如果对抗毒素效果的豁免取得成功，则改为获得大成功。</p>"
+      "name": "泥沼居民奥沙鲁族 Mire Dweller Osharu",
+      "description": "<p>泥沼（Mire）地区的居民比醉心学术的同族更加健壮，常常放弃学术追求，转向动物学或农业等更贴近自然的领域。你熟悉沼泽动植物，也能将自然观察所得推广到帕巴克之外的物种。</p>\n<p>你的自然技能变为受训。如果你会自动获得自然受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。此外，你对抗植物、毒素与木效果的豁免获得+1环境加值；若你对毒素效果的豁免掷出成功，则改为大成功。</p>"
     },
     "Kq9eZcNWoSFMYnwP": {
       "name": "虔修维萨尼 Devotional Verthani",
@@ -1243,11 +1243,11 @@
     },
     "SQixiaTh0yh7Dvqa": {
       "name": "交季雷弗瑞亚人 Liminal Ryphorian",
-      "description": "<p>你诞生于崔阿克斯偏心轨道带来的短暂春季或秋季，兼具夏生与冬生者的特征。在现代基因疗法与太空飞行出现之前，交季雷弗瑞亚人比现在更加罕见，被视为神秘而令人敬畏的存在。即使在今天，崔阿克斯一些偏远乡村仍给予他们近似小有名气的名人般的地位。</p>\n<p>你对抗所有寒冷和火焰效果的豁免获得+1环境加值，在13级时提高至+2。此外，你为结束正在承受的持续寒冷和火焰伤害而进行的纯骰检定，其DC从15降低至10；若有适当协助，则降低至5。</p>"
+      "description": "<p>你出生于崔阿克斯偏心轨道带来的短暂春季或秋季，兼具夏生与冬生的特征。在现代基因疗法和太空航行出现以前，交季雷弗瑞亚人比今天还稀少，被视为令人敬畏的神秘存在。即使现在，他们在崔阿克斯一些较偏远的乡村地区也享有类似小明星的地位。</p>\n<p>你对所有寒冷和火焰效果的豁免获得+1环境加值，13级时提高为+2。此外，你结束当前持续寒冷或持续火焰伤害的纯骰检定DC从15降为10；得到适当协助时降为5。</p>"
     },
     "TqR6MAdihjkfJdTu": {
-      "name": "空心足部滚珠班特里德人 Hollow Orb Bantrid",
-      "description": "<p>你或你的父母曾多年采用低热量、高蛋白的饮食。这使你的足部滚珠形成了空心、格架状的细胞结构，更加轻盈，也能浮在水上。</p>\n<p>你获得20尺游泳速度。在任何液体表面移动时，你的游泳速度等于自身速度（若20尺更高，则为20尺）。</p>"
+      "name": "空心球球行族 Hollow Orb Bantrid",
+      "description": "<p>你或你的亲代多年食用低热量、高蛋白的食物。这使你的球足形成了空心的网格状细胞结构，更加轻盈，能够浮在水上。</p>\n<p>你获得20尺游泳速度。在任何液体表面移动时，你的游泳速度等于你的速度（若20尺更高，则为20尺）。</p>"
     },
     "VZsiaoNR2hlyV0Zt": {
       "name": "合成血肉维萨尼 Synthflesh Verthani",
@@ -1266,32 +1266,32 @@
       "description": "<p>并非所有轻灵兽都乐于助人。与人们印象中开朗活泼的轻灵兽相比，你脾气暴躁、举止粗鲁、性情阴郁。你可能不喜欢帮忙，也可能只是按通常的文化标准来看，你提供帮助的方式令人不快。</p>\n<p>你受训于威吓。如果你本就会自动受训于威吓（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.xQMz6eDgX75WX2ce]{金刚怒目}技能专长。</p>"
     },
     "ckS3zXR5NQeoWVp9": {
-      "name": "临时改装拉西利特族 Jury-Rigging Raxilite",
-      "description": "<p>你安装了专门的外科手术模块，能够利用废金属对自己的身体进行紧急修理。</p>\n<p>你选择受训于手艺或医疗（若两者均已受训，则选择另一项技能）。每天一次，你可以花费10分钟，将1负载的废金属送入你的外科手术模块。如果如此做，你恢复@Damage[(@actor.level*5)[healing]]{你等级的五倍}点生命值。通常可以免费轻松取得废金属。</p>"
+      "name": "应急维修拉希尔人 Jury-Rigging Raxilite",
+      "description": "<p>你安装了专门的外科模块，能够利用废金属为身体进行紧急维修。</p>\n<p>你选择手艺或医疗变为受训（若两者均已受训，则选择另一项技能）。每天一次，你可以花费10分钟，将1负载的废金属送入外科模块。若如此做，你恢复等于@Damage[(@actor.level*5)[healing]]{自身等级5倍}的生命值。废金属通常容易免费获取。</p>"
     },
     "evmeDevSkC6RGBMk": {
-      "name": "无运沃拉尼西人 Luckless Worlanisi",
-      "description": "<p>你属于一个规模很小的沃拉尼西人社群，与行星上的其他居民过着截然隔绝的生活。你们住在沃兰最高山脉之下的火山洞窟深处，而不像其他沃拉尼西人那样往来于岛屿之间。你们因锥角较小而被错误地称为“无运者”。在板块位移迫使你们来到地表之前，人们一直将你们视为神话中的祖先，认为这类族人只剩遗迹中埋藏的古老骸骨。</p>\n<p>你比普通沃拉尼西人高大得多，蓝色皮肤因缺少日晒而更苍白，锥角相对于身体也更小。你的体型为中型，起始生命值为8而非6，但长期远离大多数同族使你的灵能退化。你既没有有限心灵感应，也没有灵能回响，且不能选择具有心灵特征的沃拉尼西人族裔专长。此外，在炎热的岩浆隧道中生活多年，使你获得等于等级一半的火焰伤害抗力（最低为1）。</p>"
+      "name": "无运沃兰人 Luckless Worlanisi",
+      "description": "<p>你来自一个小型沃兰人社群，长期与星球其他居民完全隔绝，生活在沃兰最高山脉下方的火山洞窟深处，而非像其他族人一样穿梭于岛屿之间。这些被误称为“无运者”的族人（因锥角较小得名），曾被认为只是神话中的祖先，只能从遗迹埋藏的古骨中找到踪迹，直到板块运动把你们逼上地表。</p>\n<p>你的身材远大于普通族人，缺乏日晒让蓝色皮肤较浅，锥角相对更小。你的体型为中型，初始生命值为8而非6，但与大多数族人长期分离使你的心灵能力退化。你不具有有限心灵感应或心灵回响，也不能选择具有心灵特征的沃兰人族裔专长。此外，多年生活在炽热、岩浆遍布的隧道中，让你获得等于自身等级一半（至少1）的火焰伤害抗力。</p>"
     },
     "ez9OAzaaj7hqaYiO": {
-      "name": "根根奥沙鲁人 Gengen Osharu",
-      "description": "<p>根根奥沙鲁人适应了帕巴克咸海中的海水，在沿岸扩展聚居地的过程中绘制了帕巴克的大陆地图，并因此受到赞誉。在奥沙鲁人中，根根以勇敢闻名，许多著名的奥沙鲁探险家都出自根根社群。根根能水陆两栖，可以无限期地在陆地上生存，但浸泡在水中会令他们放松，因此他们偏好在水域或群岛行星上工作，以便随时游泳。</p>\n<p>你获得20尺游泳速度和两栖特征，能够在水中与空气中呼吸。</p>"
+      "name": "根根奥沙鲁族 Gengen Osharu",
+      "description": "<p>根根奥沙鲁族适应了帕巴克咸海的海水，并在沿海扩展聚居地的过程中，绘制了帕巴克各大陆的地图。根根族人在奥沙鲁族中以大胆著称，许多著名奥沙鲁探索者都出身根根社群。根根族人能够两栖生活，可以无限期生活在陆地上，却觉得浸在水中十分放松，因此偏好在水域或群岛星球工作，以便随时游泳。</p>\n<p>你获得20尺游泳速度，并获得两栖特征，能够在水中和空气中呼吸。</p>"
     },
     "fOGOVY3fYxiBDvHK": {
-      "name": "帕塔吉马拉魁族 Patagi Maraquoi",
-      "description": "<p>帕塔吉（在马拉塔语中也意为“天降死神”）精于从难以想象的高度跃下，以惊人的精准击倒猎物。你的祖先是这些古代马拉魁猎手中最大胆的一群，他们演化出从前臂延伸至小腿的特殊翼膜。平时，这些翼膜紧贴身体两侧，几乎难以察觉；但当你从高处跃下时，它们就会鼓起，减缓你的下落。</p>\n<p>你不会受到坠落伤害，并能控制下降过程，缓慢滑翔落地：在空中每下降5尺，可向前移动至多20尺。只要你每轮至少花费1个动作滑翔且尚未抵达地面，你在回合结束时就仍停留在空中。</p>"
+      "name": "帕塔吉马拉猴人 Patagi Maraquoi",
+      "description": "<p>帕塔吉——马拉塔语中也意为“从天而降的死亡”——精通从不可思议的高处跃下，并以惊人的精准击倒猎物的技艺。你的祖先是这些古老马拉猴人猎手中最为大胆的一群，演化出了从前臂延伸至小腿的特殊翼膜。平时，这些膜贴在体侧，几乎难以察觉；当你从高处跃下时，它们便会鼓起，减缓坠落。</p>\n<p>你不会受到坠落伤害，而且能够控制下降，缓缓滑翔着落向地面，每下降5尺，最多可向前滑翔20尺。只要你每轮至少花费1个动作滑翔，而且尚未触地，就会在回合结束时继续留在空中。</p>"
     },
     "gKSpj4ErXFb9P95v": {
-      "name": "磁性足部滚珠班特里德人 Magnetic Orb Bantrid",
-      "description": "<p>通过富铁饮食、改造和药物的共同作用，你的足部滚珠中形成了带磁性的金属核心。</p>\n<p>你获得等于你速度的攀爬速度，但只能用此攀爬速度攀爬金属表面。即使在零重力下，你也能用陆地速度沿金属表面移动。站在金属表面时，你进行@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{保持平衡}的特技检定获得+2环境加值，用于避免被@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]{移位}或@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]{推撞}的强韧DC也获得+2环境加值。</p>"
+      "name": "磁性球球行族 Magnetic Orb Bantrid",
+      "description": "<p>通过富铁饮食、殖装与药物相结合，你的球足形成了磁性金属核心。</p>\n<p>你获得等于自身速度的攀爬速度，但只能用它攀爬金属表面。即使在零重力下，你也能用陆地速度沿金属表面移动。站在金属表面上时，你用于@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]的特技检定，以及避免被@UUID[Compendium.pf2e.actionspf2e.Item.lOE4yjUnETTdaf2T]或@UUID[Compendium.pf2e.actionspf2e.Item.7blmbDrQFNfdT731]的强韧DC，获得+2环境加值。</p>"
     },
     "gbNshpJlAC1yKd65": {
       "name": "军团雷弗瑞亚人 Legionnaire Ryphorian",
-      "description": "<p>无论你出生在崔阿克斯，还是浩界深处的军事设施，你的家族世代都是天火军团的一员。这支庞大的佣兵团一直如同你的大家庭，其荣誉与手足情谊的观念是你人生的根基。这些军事传统在你早期成长中的影响，甚至超过了左右大多数雷弗瑞亚人生活的正常季节循环。你刻苦训练，为纪律与战斗的生活做好准备，即使最终选择了军团之外的道路。</p>\n<p>你获得@UUID[Compendium.pf2e.feats-srd.Item.BStw1cANwx5baL6d]{护甲擅长}专长。如果你的职业让你受训于所有类型的护甲，则改为受训于运动（若运动已受训，则选择另一项技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}技能专长。</p>"
+      "description": "<p>无论出生在崔阿克斯还是遥远浩界的军事设施，你的家族都已世代效力于天火军团。这家庞大的佣兵公司从来都是你的大家庭，其荣誉与手足情谊观念是你的根基。相比通常影响多数雷弗瑞亚人生活的季节周期，这些军事传统在你的早期成长中影响更大。你接受严格训练，为纪律与战斗的生活做好准备，即使最终选择了军团之外的道路。</p>\n<p>你获得@UUID[Compendium.pf2e.feats-srd.Item.BStw1cANwx5baL6d]（Armor Proficiency）专长。若职业使你所有类型的护甲均为受训，你改为运动受训（若运动已受训，则选择另一项技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]（Shield Block）技能专长。</p>"
     },
     "gpZqW32yBAOrSpqm": {
-      "name": "布马拉沃拉尼西人 Bumalla Worlanisi",
-      "description": "<p>你的母星已成为旅游中心，各地的人们前来观看沃兰著名的比赛，或与银河中最幸运的人一试运气。你可能在顾客永远会输的短签赌场、沃兰首都纳斯塞里的无数剧院和竞技场之一，或群星间任何类似场所工作。你或许曾参加幸运帆船赛，穿越整颗行星，在冲过风暴、越过群山时，对着镜头微笑并摆出夸张的姿势。</p>\n<p>无论身在何处，你总能找到观众。虽然取悦人们是件辛苦事，但你已付出足够努力。你知道如何赢得掌声，也因此积累了一套可能派得上用场的技能。你受训于表演。如果你本就会自动受训于表演（例如来自背景或职业），则改为受训于另一项自选技能。你还获得@UUID[Compendium.pf2e.feats-srd.Item.lFwfUvH2708rl6i3]{精湛表演者}技能专长。</p>"
+      "name": "布马拉沃兰人 Bumalla Worlanisi",
+      "description": "<p>你的母星已成为旅游中心，人们从四面八方来到沃兰，观看著名赛事，或与银河最幸运的人比拼运气。你可能在顾客总是输钱的短签赌场工作，也可能效力于首都纳斯切里（Nasceri）无数剧场与竞技场之一，或群星间类似的场所。也许你参加过横跨整颗星球的幸运帆赛，穿越风暴、翻过山峰时还对镜头微笑，摆出夸张姿势。</p>\n<p>无论身在何处，你总能找到观众。让人们开心虽是苦差事，但你早已为此付出过努力。你知道如何赢得掌声，也从这些经历中学到了可能派上用场的技能。你的表演为受训。若你本会自动获得表演受训（例如来自背景或职业），则改为另一项自选技能受训。你还获得@UUID[Compendium.pf2e.feats-srd.Item.lFwfUvH2708rl6i3]（Virtuosic Performer）技能专长。</p>"
     },
     "hyRCVl3W8iAQZqHi": {
       "name": "侠义轻灵兽 Gallant Skittermander",
@@ -1314,32 +1314,32 @@
       "description": "<p>你被设计为外科医生、护士或@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]兵，或者被指派照护有机生命的健康。你熟悉许多种有机生物的解剖结构，也熟悉它们容易患上的各类病症、疾病与创伤。你的医疗熟练度变为受训。若你的医疗熟练度已经自动提升至受训（比如通过你的背景或职业），则改为让你自选的一项技能熟练度提升至受训。你获得战地医疗技能专长。</p>"
     },
     "lIfJxMR8sjbs9dZR": {
-      "name": "超改造拉西利特族 Hyper-Augmented Raxilite",
-      "description": "<p>通过大规模身体改造，你调整了体形，为改造装置腾出额外空间。这些空间从不会闲置；你总会根据心情和即将面对的挑战，摆弄身体、尝试新的改造。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]通用专长。你在休整期间如同更换专长一般更换此改造时，只需花费3天。</p>"
+      "name": "高度改造拉希尔人 Hyper-Augmented Raxilite",
+      "description": "<p>你经过大规模身体改造，调整了体形，为殖装腾出额外空间。这些空间从不闲置；你总是按心情和即将面对的挑战，不断尝试新殖装。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.feats.Item.sEb6KmjQVdWNTqiu]（Augmented Body）通用专长。在休整期如同更换专长般更换该殖装时，你只需花费3天。</p>"
     },
     "n7PPMZNz1x1UxXNt": {
-      "name": "烈焰之庭莫伊舒人 Court of Flames Moyishuu",
-      "description": "<p>你的天性是立刻、直接地解决问题，即使这意味着身后只留下焦土。</p>\n<p>你受训于威吓。如果你本就会自动受训于威吓（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.ar2DUlvDK4LDcH9J]{快速胁迫}技能专长。此外，每天一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为愤怒，持续1分钟。</p>"
+      "name": "焰庭莫伊舒族 Court of Flames Moyishuu",
+      "description": "<p>你的天性是立刻、直接地解决问题，即便这意味着身后留下一片焦土。</p>\n<p>你的威吓技能变为受训。如果你会自动获得威吓受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.ar2DUlvDK4LDcH9J]（Quick Coercion）技能专长。此外，每天一次，你可以用一个具有专注特征的自由动作，将魂感暂时调谐为愤怒，持续1分钟。</p>"
     },
     "niiajgrBAX0MJdV7": {
-      "name": "罗阿维沙马拉魁族 Roavisha Maraquoi",
-      "description": "<p>只有极少数马拉魁族生来就有直接与祖灵源泉沟通的潜能。你天生拥有罕见的才能，能够借助成千上万马拉魁祖先的知识，寻求建议与指引。你的社群可能对你抱有某种程度的敬意。</p>\n<p>你受训于宗教。如果你本就会自动受训于宗教（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.vOQ6BYpQpHd4IycO]动作。</p>"
+      "name": "罗阿维沙马拉猴人 Roavisha Maraquoi",
+      "description": "<p>只有极少数马拉猴人天生具有直接与祖先源泉交流的潜能。你生来具备这种罕见天赋，能借助成千上万名马拉猴人祖先的知识，获得建议与指引。你的社群可能会对你抱有一定的敬意。</p>\n<p>你的宗教技能变为受训。如果你会自动获得宗教受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.sf2e-anachronism.actions.Item.vOQ6BYpQpHd4IycO]动作。</p>"
     },
     "oJMCbkUe5o1UGWXT": {
-      "name": "祖甲奥沙鲁人 Ancestor's Armor Osharu",
-      "description": "<p>一些现代奥沙鲁人接受奇术遗传改造，重新长出柔韧的臂甲，恢复祖先的部分防御能力。虫群领空骤然逼近帕巴克的宇宙门户，随之而来的尚武热潮席卷了年轻奥沙鲁人，这种改造尤其受到他们追捧。</p>\n<p>你经过大规模改造，长出了祖先那样的鳞状臂甲。你的@UUID[Compendium.sf2e-anachronism.equipment.Item.V4kcwGZw9t2zAW1k]作用如同@UUID[Compendium.sf2e-anachronism.equipment.Item.j66fZJrm1nECG3UM]{商用型皮下装甲}改造，但它是你身体的永久组成部分，不具有科技特征，也不占用改造植入位。你可以如同升级皮下装甲一样，花费信用点升级臂甲。你还获得@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.m4HQ2o5aPxjXf2kY]{盾牌格挡}通用专长。</p>"
+      "name": "祖甲奥沙鲁族 Ancestor's Armor Osharu",
+      "description": "<p>一些现代奥沙鲁族会接受魔法基因改造，重新长出柔韧的臂甲，恢复部分祖先的防御能力。虫群星域突然来到帕巴克的太空门前，掀起了尚武热潮；受此感染的年轻奥沙鲁族尤其热衷这种趋势。</p>\n<p>你经过复杂的改造过程，长出了与祖先相同的鳞状@UUID[Compendium.sf2e-anachronism.equipment.Item.V4kcwGZw9t2zAW1k]。你的臂甲运作如商用型@UUID[Compendium.sf2e-anachronism.equipment.Item.j66fZJrm1nECG3UM]（dermal plating）殖装（《玩家核心》第290页），但它是你身体的永久组成部分，不具有科技特征，也不占用殖装槽。你可以花费信用点，将臂甲如同真皮镀层一样升级。你还获得@UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.m4HQ2o5aPxjXf2kY]通用专长。</p>"
     },
     "ovd3OeznRfR6Kf8n": {
       "name": "寒冰之歌奥德 Song of Ice Ord",
       "description": "<p>在拉泽尔的大多数隧道中，地表的辐射热与地下的地热共同维持着相对舒适的温度。但你在靠近两极或远离地下热源的城镇长大，你的族人不得不适应寒冷。一生在冰冷石道中生活，让你的皮肤更加厚实、体格更加强健。你获得等于等级一半的寒冷抗力（最低为1）。</p>"
     },
     "pZ4NpIQ1WU9ocnRQ": {
-      "name": "恩霍伊特拉马拉魁族 Enhoitra Maraquoi",
-      "description": "<p>你来自马拉塔的海岸，在水中穿梭的速度与在陆地行走一样快。你显然擅长游泳，也能迅速将这项本领运用到零重力环境中。你的爪子比擅长攀爬的马拉魁族更钝、更短，但指间和趾间有坚韧的蹼。漂浮在水中或太空中不会让你失去方向感。你没有攀爬速度。你获得25尺游泳速度。你获得@UUID[Compendium.pf2e.feats-srd.Item.aJUXbe9HJVvv0Mxa]{龟息}通用专长，且在水中或零重力环境中不会陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{措手不及}状态。</p>"
+      "name": "恩霍伊特拉马拉猴人 Enhoitra Maraquoi",
+      "description": "<p>你来自马拉塔海岸，能像在陆地行走一样迅速地穿行水中。你的游泳天赋显而易见，也能迅速将这种技能运用于零重力环境。你的爪子比擅长攀爬的马拉猴人更短、更钝，但手指与脚趾之间长着坚韧的蹼。漂浮于水中或太空中时，你不会迷失方向。你没有攀爬速度。你获得25尺游泳速度。你获得@UUID[Compendium.pf2e.feats-srd.Item.aJUXbe9HJVvv0Mxa]（Breath Control）通用专长，而且在水中或零重力环境中不会陷入@UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]。</p>"
     },
     "pfQudtkYql3nBDPW": {
-      "name": "远古伊扎尔贡人 Ancient Izalguun",
-      "description": "<p>你是一名最近才从停滞状态中苏醒的伊扎尔贡人，仍在适应眼前陌生的新时代。你和其他远古伊扎尔贡人早在大断层之前就生活在阿吉拉4号，使用着早已失落的文明所拥有的高度先进科技；但醒来后的世界与你离开时已大不相同。</p>\n<p>由于处于较早的演化阶段，你的中间肢体比现代伊扎尔贡人更纤细、更轻，通常也更偏好双足姿态。不过，你的手臂更加灵巧，而且你了解伴随自己成长的古代科技。你受训于手艺。如果你本就会自动受训于手艺（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]{迅速修理}技能专长。</p>"
+      "name": "古代伊扎古恩 Ancient Izalguun",
+      "description": "<p>你不久前才从休眠中苏醒，还在适应自己身处的陌生新时代。你和其他古代伊扎古恩早在大断层前就生活在阿吉莱四号，使用着早已失落的文明所拥有的高度先进科技；但你醒来后所见的世界，与离开时已大不相同。</p>\n<p>你来自更早的演化阶段，中间的一对肢体比现代伊扎古恩更纤细轻巧；你也往往更喜欢双足姿态。不过，你的手臂更加灵活，也熟悉伴随自己长大的古代科技。你的手艺变为受训。如果你会自动变为手艺受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]技能专长。</p>"
     },
     "qMqxTpy1a958eHdS": {
       "name": "以太裔维萨尼 Aetherkin Verthani",
@@ -1347,7 +1347,7 @@
     },
     "qljFa37uuA3Ppgdn": {
       "name": "乌卡拉雷弗瑞亚人 Ukara Ryphorian",
-      "description": "<p>你是来自宁大陆的乌卡拉战花之一。这些明星武者自幼离开家庭、放弃社会地位，甚至舍弃性别，接受训练，以华丽而仪式化的战斗表演震撼银河各地的观众。作为宁大陆文化与商业实力的代表，他们既坚忍克己，又光彩夺目。</p>\n<p>你受训于表演。如果你本就会自动受训于表演（例如来自背景或职业），则改为受训于另一项自选技能。选择一件简易或军用近战武器；若你已受训于所有军用武器，也可以选择一件进阶近战武器。当你持用所选武器时，它获得专业（表演）特征。</p>"
+      "description": "<p>你是来自宁城大陆的乌卡拉（ukara）战花之一。这些战士明星离开家庭、社会地位乃至性别，从小接受训练，以华丽而仪式化的战斗表演震撼银河各地观众。作为宁城文化与商业实力的代表，他们既坚忍，又光彩夺目。</p>\n<p>你的表演变为受训。若你本会自动获得表演受训（例如来自背景或职业），则改为另一项自选技能受训。选择一种简易或军用近战武器；若你所有军用武器均已受训，则可改选一种进阶近战武器。你挥用所选武器时，它获得专业（表演）特征。</p>"
     },
     "qnZB3jCDI0LmyJ9e": {
       "name": "滑稽活体全息 Wacky Living Hologram",
@@ -1358,16 +1358,16 @@
       "description": "<p>你从来都坐不住，这也帮助你在棘手局面中避开危险。你的背景可能包括某个停不下来的小动作，或即使在最严肃的时刻，也需要来回踱步。有些人可能觉得你令人不适或心烦，但大多数人已接受你本来的样子。</p>\n<p>你获得@UUID[Compendium.sf2e-anachronism.actions.Item.gS62Drm7DuTrc9Y3]反应。</p>"
     },
     "rFvl8O60yyErO8BK": {
-      "name": "青柠血马德罗萨莱人 Lime-Blooded Madrosarai",
-      "description": "<p>拥有青柠色血液的马德罗萨莱人，常在卓越国及其以外地区创造令人瞩目的发明，推动重大变革。这种血液被视为通往许多职业的门票，尤其是需要与物件打交道的职业。</p>\n<p>你受训于手艺。如果你本就会自动受训于手艺（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]{迅速修理}技能专长。</p>"
+      "name": "青色血马德罗萨莱人 Lime-Blooded Madrosarai",
+      "description": "<p>青色血马德罗萨莱人常创造出令人惊叹的发明，并在卓越国及外界促成巨大变革。人们认为这种血脉能引向许多职业，尤其适合与物件打交道的工作。</p>\n<p>你的手艺变为受训。如果你会自动变为手艺受训（例如通过背景或职业），则改为使另一个自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.ASy9AKEIRxPYUi5o]技能专长。</p>"
     },
     "run8b7mU6gSchXEN": {
-      "name": "瓦利马拉魁族 Vali Maraquoi",
-      "description": "<p>在闪耀之城乌阿特瓦利的阴影下，奉行孤立主义的马拉魁部落训练着希望保存数千年历史与古老生活方式的年轻人。这些孤立主义者学会了不信任外来者，并以惊人的精准使用祖先的工具。你来自一个至少在某种程度上拒绝加入银河社会的部落。</p>\n<p>你受训于战争学识。如果你本就会自动受训于战争学识（例如来自背景或职业），则改为受训于另一项自选技能。你获得一件自选的古式或非电子武器的使用权，并熟悉该武器。在确定熟练度时，你将所选军用武器视为简易武器，或将所选进阶武器视为军用武器。如果你的职业让你受训于所有军用武器或枪械，则可以改为选择一件罕见进阶武器。你获得该武器的使用权，并在确定熟练度时将它视为军用武器。</p>"
+      "name": "瓦利马拉猴人 Vali Maraquoi",
+      "description": "<p>在光辉之城乌阿特瓦利的荫蔽下，孤立主义马拉猴人部落训练那些希望保存数千年历史与古老生活方式的年轻人。这些孤立主义者学会了不信任外人，并能极其精准地使用祖传工具。你的部落至少在一定程度上拒绝了加入星际社会的召唤。</p>\n<p>你的战争学识变为受训。如果你会自动获得战争学识受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得一种自选古早或非电子武器的获取权与熟稔。就熟练度而言，你将该军用武器视为简易武器，或将该进阶武器视为军用武器。如果你的职业使你在所有军用武器或枪械上受训，则可以改为选择一种罕见进阶武器。你获得该武器的获取权，而且在决定熟练度时，将其视为军用武器。</p>"
     },
     "rvNN5532Zzsgxblk": {
-      "name": "游学奥沙鲁人 Itinerant Scholar Osharu",
-      "description": "<p>奥沙鲁人热爱知识、天性谨慎，因而作为领域专家、训练大师和驻地学者，在整个银河都备受欢迎。认为自己可能有意成为星际学者的奥沙鲁人，会先在帕巴克展开一系列旅行，朝访与自身专长有关的重要地点和学府，以检验自己是否喜爱旅行。</p>\n<p>你受训于一项自选学识技能，并受训于社群。如果你本就会自动受训于社群（例如来自背景或职业），则改为受训于另一项自选技能。你获得@UUID[Compendium.pf2e.feats-srd.Item.P9HCz0uR6xPHuw72]{多语言}作为奖励专长。</p>"
+      "name": "游学奥沙鲁族 Itinerant Scholar Osharu",
+      "description": "<p>热爱知识而又谨慎的天性，使奥沙鲁族作为领域专家、资深培训者与驻地学者，在整个星系都备受欢迎。认为自己可能想成为星际学者的奥沙鲁族，会先在帕巴克进行一系列旅行，前往本专业重要的地点与校园朝圣，以检验自己是否喜欢旅行。</p>\n<p>你选择的一项学识技能与社群技能变为受训。如果你会自动获得社群受训熟练度（例如来自背景或职业），则改为使另一项自选技能变为受训。你获得@UUID[Compendium.pf2e.feats-srd.Item.P9HCz0uR6xPHuw72]（Multilingual）作为奖励专长。</p>"
     },
     "sPBX9xGEsFxdUlnn": {
       "name": "胶肢奥罗科兰人 Rubberlimb Orocoran",
@@ -1378,40 +1378,40 @@
       "description": "<p>你是一个死去世界或毁灭文明的孩子，属于因入侵、天灾或战争而覆灭的人类失落分支。你变得谨慎，从同胞破碎的过去中吸取教训，决心打破毁灭性的循环，重新在银河中找到自己的位置。</p>\n<p>当你或盟友使用@UUID[Compendium.pf2e.actionspf2e.Item.kV3XM0YJeS2KCSOb]{侦察}探索活动时，你获得的先攻检定环境加值由+1提高至+2。投掷先攻时，你可以用一个反应站立或快步。</p>\n<p>@UUID[Compendium.sf2e-anachronism.feat-effects.Item.YdijKJgLnRTNQR7v]</p>"
     },
     "taUJfLu4DzO7SEk0": {
-      "name": "锐视拉西利特族 Keen-Sighted Raxilite",
-      "description": "<p>你成长的社群经常在阴暗处工作。你可能曾长时间待在飞行城市舰核心的隧道中，也可能生活在地表，社群在那里协助开采创造科技奇迹所需的关键材料。因此，你年幼时便接受了视觉改造。</p>\n<p>你获得黑暗视觉。</p>"
+      "name": "锐目拉希尔人 Keen-Sighted Raxilite",
+      "description": "<p>你成长的社群经常在阴暗处工作。你可能在飞行城市舰内部的通道中度过了许多时光，也可能住在地表，社群在那里帮助开采制造技术奇迹所必需的原料。因此，你年幼时就接受了视觉改造。</p>\n<p>你获得黑暗视觉。</p>"
     },
     "uWqSWbLLEDZmQzGi": {
       "name": "漂流探索侏儒 Drift Delver Gnome",
       "description": "<p>虽然许多同族仍感受到第一世界的召唤，你却被一个新得多的奇妙事物吸引：三贤一创造的人造位面——漂流域。你的头发闪耀着机械之神位面中变幻莫测的色彩。无论你是对该位面具有超自然感应的三贤一信徒，还是在那里累计航行数月的老练驾驶员，你都能自在地穿梭于这个混沌维度。</p>\n<p>你受训于驾驶。如果你本就会自动受训于驾驶（例如来自背景或职业），则改为受训于一项自选技能。你在漂流域内进行@UUID[Compendium.sf2e-anachronism.actions.Item.hsUKPqTdAvWwsqH2]，或穿越漂流域进行@UUID[Compendium.sf2e-anachronism.actions.Item.LXqcXRayK58inaKo]的驾驶检定获得+1环境加值，且飞往漂流域内目的地或经由漂流域前往目的地所需的旅行时间减少1天。</p>"
     },
     "vaA5HFp4bfvEU86l": {
-      "name": "荡劫星域伊扎尔贡人 Scoured Stars Izalguun",
-      "description": "<p>大多数伊扎尔贡人逃离时，你的祖先留在了荡劫星域星系的母星阿吉拉4号。留下的人不得不放弃主要聚居地；随着幸存者转而过上游牧生活，这些聚居地逐渐沦为废墟，他们只能从旧文明遗迹中回收科技。你习惯了在缺乏合适工具的情况下摆弄科技设备。</p>\n<p>你受训于计算机。如果你本就会自动受训于计算机（例如来自背景或职业），则改为受训于另一项自选技能。你无需@UUID[Compendium.sf2e-anachronism.equipment.Item.qqjDcCW118ySAlAS]{黑客工具包}便可连接计算机并执行@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]动作，而是利用手边现有的工具凑合完成。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.A2T7BjMzvTg8KMMd]反应。</p>"
+      "name": "荡劫星域伊扎古恩 Scoured Stars Izalguun",
+      "description": "<p>大多数伊扎古恩逃离时，你的祖先留在了荡劫星域星系的母星阿吉拉4号。留下的人不得不放弃主要聚居地；随着幸存者转而过上游牧生活，这些聚居地逐渐沦为废墟，他们只能从旧文明遗迹中回收科技。你习惯了在缺乏合适工具的情况下摆弄科技设备。</p>\n<p>你受训于计算机。如果你本就会自动受训于计算机（例如来自背景或职业），则改为受训于另一项自选技能。你无需@UUID[Compendium.sf2e-anachronism.equipment.Item.qqjDcCW118ySAlAS]{黑客工具包}便可连接计算机并执行@UUID[Compendium.sf2e-anachronism.actions.Item.RF8xNJ8QsMwogerB]动作，而是利用手边现有的工具凑合完成。你还获得@UUID[Compendium.sf2e-anachronism.actions.Item.A2T7BjMzvTg8KMMd]反应。</p>"
     },
     "xMH48HHPJ8Nsiuyu": {
-      "name": "疾行班特里德人 Locomotive Bantrid",
-      "description": "<p>你格外擅长操控身体下方数以千计的纤毛，让足部滚珠高速旋转。</p>\n<p>你的速度为30尺。身体出色的平衡能力使你进行@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]{保持平衡}的特技检定获得+2环境加值，用于避免被@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]{摔绊}的反射DC也获得+2环境加值。</p>"
+      "name": "疾行球行族 Locomotive Bantrid",
+      "description": "<p>你特别擅长控制身体底部的数千根纤毛，让球足高速旋转。</p>\n<p>你的速度为30尺。身体出色的@UUID[Compendium.pf2e.actionspf2e.Item.M76ycLAqHoAgbcej]能力使你用于平衡的特技检定，以及避免被@UUID[Compendium.pf2e.actionspf2e.Item.ge56Lu1xXVFYUnLP]的反射DC，获得+2环境加值。</p>"
     },
     "xpkfGTJtUM8KTJUF": {
       "name": "新诞雷弗瑞亚人 Newborn Ryphorian",
-      "description": "<p>新诞者的诞生，以及奥克腾毁灭前逐渐酝酿的这一宇宙事件，对协约世界所在的恒星系乃至整个银河都产生了巨大影响。这一神圣事件引发的灵能冲击波还做到了曾被认为不可能的事：切断了一些雷弗瑞亚人与崔阿克斯季节循环的联系。虽然你身上已不再显露出与祖先母星相连的明显迹象，但你发展出感知他人情绪的灵能倾向，让你更容易信任盟友、识破敌人。</p>\n<p>即使你无法听见，或生物不发出声音，你从缺口耳能力获得的环境加值也依然适用；但若生物既无声又免疫心灵效果，则不适用。此外，你获得@UUID[Compendium.sf2e-anachronism.feats.Item.IXl04yjeeqBiSZiy]专长。</p>"
+      "description": "<p>新诞者的诞生，以及奥克腾（Aucturn）星球毁灭前为这一宇宙事件积蓄的变化，对协约世界太阳系乃至整个银河都造成了巨大影响。这次神圣事件产生的心灵冲击波，还带来了曾被视为不可能的事情：切断部分雷弗瑞亚人与崔阿克斯季节周期的联系。虽然你不再具有与祖先母星相连的明显特征，却形成了感受他人情绪的心灵倾向，使你更容易信任盟友、识破敌人。</p>\n<p>即使无法听见，或对方生物不发声，你的缺刻耳特性给予的环境加值仍适用；但若对方既无声又免疫心灵效果，则不适用。此外，你获得@UUID[Compendium.sf2e-anachronism.feats.Item.IXl04yjeeqBiSZiy]专长。</p>"
     },
     "xwaoFFiRh9q2HFbL": {
       "name": "滤血奥罗科兰人 Bloodfilter Orocoran",
       "description": "<p>你的血液能直接从血流中过滤危险化学物质与毒素，使你能抵御苦难并迅速从疾病中恢复。你获得@UUID[Compendium.pf2e.feats-srd.Item.N8Xz5fuW6o7GW124]{快速恢复}通用专长与@UUID[Compendium.sf2e-anachronism.actions.Item.L0MLZNUoJ6lTlBZu]能力。</p>"
     },
     "z3TgbCGcV0M9pjWY": {
-      "name": "次世代拉西利特族 Next-Gen Raxilite",
-      "description": "<p>你的家族拥抱最前沿的科技。他们总在尝试最新改造，从不畏惧未经验证的型号可能带来的风险。从你出生不久，他们就让你参与其中，在你还是婴儿时便将新的IMAS原型装入你的身体。幸运的是，这次实验成功了。尖端IMAS让你比大多数拉西利特族移动得更快。</p>\n<p>你的速度为30尺。</p>"
+      "name": "次世代拉希尔人 Next-Gen Raxilite",
+      "description": "<p>你的家庭采用最前沿的技术，总是尝试最新殖装，不惧未经检验型号的潜在风险。你生命之初就被纳入其中，婴儿时体内便安装了新的IMAS原型。幸运的是，试验取得了成功。这套尖端IMAS让你比多数族人移动得更快。</p>\n<p>你的速度为30尺。</p>"
     },
     "zZIUI1AFIWzV7UUw": {
-      "name": "幸运旅者沃拉尼西人 Fortunaut Worlanisi",
-      "description": "<p>生活就是旅程，而旅程就是你的生活。你踏上星空漫游银河；由于你的好运，许多飞船都乐于欢迎你这样的幸运旅者登船，将你视为有生命的幸运符。四处漂泊、寻找工作的幸运旅者，从不会失业太久。</p>\n<p>大家都知道，让银河中最幸运的人之一待在身边，可能有利于生意。每到一个新地方，你都懂得如何利用这一点。你受训于交涉。如果你本就会自动受训于交涉（例如来自背景或职业），则改为受训于另一项自选技能。你还获得@UUID[Compendium.pf2e.feats-srd.Item.4RjDxgvNXNl5GG9d]{交际花}技能专长。</p>"
+      "name": "幸运航者沃兰人 Fortunaut Worlanisi",
+      "description": "<p>生活就是旅途，而旅途就是人生。你踏入星空、周游银河；托好运的福，许多舰船都乐于让你登船，欢迎你这位幸运航者、具有智慧的幸运符。寻找工作的漂泊幸运航者绝不会失业太久。</p>\n<p>银河最幸运的人之一在场对生意有好处，这并非秘密；每到新地方，你都懂得如何利用这一点。你的交涉为受训。若你本会自动获得交涉受训（例如来自背景或职业），则改为另一项自选技能受训。你还获得@UUID[Compendium.pf2e.feats-srd.Item.4RjDxgvNXNl5GG9d]（Hobnobber）技能专长。</p>"
     },
     "znrubdU7Jj9x0TAL": {
-      "name": "传承者拉西利特族 Inheritor Raxilite",
-      "description": "<p>你受到一位伟大英雄的影响。你可能从小听着他们的故事长大，也可能在协助他们完成宏大项目时，获得了塑造人生的经历。为了表示敬意，你或许已在自己的名字中加上他们的姓名首字母，或其他与其有关的缩写；也可能正等待完成配得上他们名号的壮举后，再如此做。无论你与这位英雄有怎样的联系，你都希望在其遗产之上继续前行。</p>\n<p>选择英雄擅长的一个领域；你获得所列专长和熟练度。以下为默认选项，GM也可能依据不同背景提供的技能专长，允许其他组合。</p>\n<p><strong>生物工程师：</strong> 你的英雄是生物工程的先驱。他们可能因研究IMAS或LFAN等关键系统而成名，也可能专注于让拉西尔城市悬空的活体飞船的创新。你受训于手艺（若已受训于手艺，则选择另一项技能），并获得用于生命科学的@UUID[Compendium.pf2e.feats-srd.Item.QLeMH5mQgh28sa5o]{独门手艺}技能专长。</p>\n<p><strong>冒险家：</strong> 你的英雄勇于冒险；如果某次危险壮举夺走了他们的生命，那么他们曾经如此。他们可能是未知行星的探索者，或新科技的早期测试员。追随他们的足迹，让你的身体被迫适应在险恶环境中生存。你获得@UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]{顽强}通用专长。</p>\n<p><strong>使节：</strong> 你的英雄是著名外交官，例如最早为拉西尔与其他世界建立联系的使节之一。你受训于社群（若已受训于社群，则选择另一项技能），并获得@UUID[Compendium.sf2e-anachronism.feats.Item.Bi0wdUuHsLxvSqrJ]技能专长。</p>\n<p><strong>星际驾驶员：</strong> 你的英雄是最早展开星际旅行的拉西利特族之一。和他们一样，你喜欢对自己的星舰进行实验，以优化性能。你受训于驾驶（若已受训于驾驶，则选择另一项技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.K2R1xGTgBnSCDMUl]{极速驾驶员}技能专长。</p>\n<p><strong>医师：</strong> 无论作为战地医护、医院创办者，还是药品研发与分销的领导者，你的英雄都通过工作挽救了无数生命。你受训于医疗（若已受训于医疗，则选择另一项技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]{战地医疗}技能专长。</p>\n<p><strong>软件架构师：</strong> 你的英雄开发了创新软件，彻底改变了所在领域。你受训于计算机（若已受训于计算机，则选择另一项技能），并获得@UUID[Compendium.sf2e-anachronism.feats.Item.ifQiKhl0Gt2CM7i9]技能专长。</p>"
+      "name": "继志拉希尔人 Inheritor Raxilite",
+      "description": "<p>你受到一位伟大英雄的影响。也许你听着他们的故事长大，也许协助他们完成某个宏大项目的经历塑造了你。你或许已把其姓名首字母或相关缩写加进自己的名字以示敬意，也可能想等到完成配得上这个名字的事迹后再这样做。无论你与这位英雄有何联系，你都希望继承并发展其遗产。</p>\n<p>选择英雄擅长的一项领域；你获得列出的专长与熟练度。以下为默认选项，GM也可能根据不同背景给予的技能专长，允许其他组合。</p>\n<p><strong>生物工程师 Bioengineer：</strong>你的英雄是生物工程的先驱。他们也许因开发IMAS或LFAN等关键系统而成名，也可能专注于托起拉西尔天空城市的活体舰船。你的手艺变为受训（若手艺已受训，则选择另一项技能），并获得生命科学类别的@UUID[Compendium.pf2e.feats-srd.Item.QLeMH5mQgh28sa5o]（Specialty Crafting）技能专长。</p>\n<p><strong>冒险家 Daredevil：</strong>你的英雄勇于冒险；也可能只是曾经如此，因为某次危险壮举或许已夺去了他们的生命。他们可能是未知星球的探索者，或新技术的最早期测试者。追随其足迹，让你的身体适应了险恶环境以求生存。你获得@UUID[Compendium.pf2e.feats-srd.Item.I0BhPWqYf1bbzEYg]（Diehard）通用专长。</p>\n<p><strong>使节 Emissary：</strong>你的英雄是一位著名外交家，例如最早促成拉西尔与外界接触的使节之一。你的社群变为受训（若社群已受训，则选择另一项技能），并获得@UUID[Compendium.sf2e-anachronism.feats.Item.Bi0wdUuHsLxvSqrJ]（Digital Ambassador）技能专长。</p>\n<p><strong>星际驾驶员 Interstellar Pilot：</strong>你的英雄属于最早展开星际旅行的拉希尔人。和他们一样，你喜欢对星舰进行试验以优化性能。你的驾驶变为受训（若驾驶已受训，则选择另一项技能），并获得@UUID[Compendium.pf2e.feats-srd.Item.K2R1xGTgBnSCDMUl]（Express Driver）技能专长。</p>\n<p><strong>医师 Physician：</strong>你的英雄可能是@UUID[Compendium.pf2e.feats-srd.Item.wYerMk6F1RZb0Fwt]人员、医院创办者，或药品研发与配送的领军者，其工作挽救了无数生命。你的医疗变为受训（若医疗已受训，则选择另一项技能），并获得战地医疗（Battle Medicine）技能专长。</p>\n<p><strong>软件架构师 Software Architect：</strong>你的英雄开发了创新软件，彻底改变了所在领域。你的计算机变为受训（若计算机已受训，则选择另一项技能），并获得@UUID[Compendium.sf2e-anachronism.feats.Item.ifQiKhl0Gt2CM7i9]（Phreaker）技能专长。</p>"
     }
   }
 }
