@@ -6,6 +6,10 @@
     "cnPrerequisites": {
       "path": "system.prerequisites.value",
       "converter": "sf2eAnachronismCnPrerequisites"
+    },
+    "cnAon": {
+      "path": "system",
+      "converter": "sf2eAnachronismCnAonFeat"
     }
   },
   "folders": {
@@ -11647,7 +11651,10 @@
     },
     "wMWu5PgKVYqJlvKG": {
       "name": "剧毒径流 Toxic Runoff",
-      "description": "<p>你分泌的有毒化学物质足以侵害其他生物。每日准备时，你制造两剂拾荒蜗族毒素。这些毒药无法由其他生物正确使用，没有价值，并在你下次每日准备时失效。毒药的豁免DC使用你的职业DC或法术DC中较高者。</p>\n<p><strong>拾荒蜗族毒素</strong>（伤口，毒素）</p>\n<p><strong>豁免检定</strong> @Check[type:fortitude|against:class-spell]</p>\n<p><strong>最大持续时间</strong> 6轮</p>\n<p><strong>阶段1</strong> @Damage[1d6[poison]]伤害，且@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭1}（1轮）</p>\n<p><strong>阶段2</strong> 1d6毒素伤害，力竭1，且@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}（1轮）</p>\n<p><strong>阶段3</strong> @Damage[2d6[poison]]伤害、力竭1和笨拙1（1轮）</p>"
+      "description": "<p>你分泌出足够多的有毒化学物质来影响其他生物。作为你每日准备的一部分，你制作两剂拾荒蜗族毒。这些毒素无法被其他生物正常使用，没有价值，并会在你进行下次每日准备时失去活性。毒素的豁免DC使用你职业DC或法术DC中的较高值。</p>\n<p><strong>拾荒蜗族毒</strong>（伤口，毒素）</p>\n<p><strong>豁免骰</strong>@Check[type:fortitude|against:class-spell]</p>\n<p><strong>最大持续时间</strong>6轮</p>\n<p><strong>阶段1</strong>@Damage[1d6[poison]]伤害与@UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{力竭1}（1轮）</p>\n<p><strong>阶段2</strong>1d6毒素伤害，力竭1与@UUID[Compendium.pf2e.conditionitems.Item.i3OJZU2nk64Df3xm]{笨拙1}（1轮）</p>\n<p><strong>阶段3</strong>@Damage[2d6[poison]]伤害，力竭1与笨拙1（1轮）</p>",
+      "cnAon": {
+        "slug": "toxic-runoff"
+      }
     },
     "wMtr1tpaWvX2dCbg": {
       "name": "表亲成群 Dozens of Cousins",
@@ -12355,7 +12362,11 @@
     },
     "0GtMSZMfgI6eR122": {
       "name": "骤然合拢 Snap Shut",
-      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人的打击命中你，或你尝试进行反射豁免。</p><hr /><p>危险来临时，你本能地将臂甲挡在身前。你丢下所有持握的物品；如果你拥有@UUID[Compendium.sf2e-anachronism.feats.Item.I32QIsNQhioRMmjt]，则改为选择一条手臂，丢下该手臂持握的所有物品。你立即[[/act take-cover]]，并对触发此次反应的攻击获得高等掩蔽的效果。</p>"
+      "description": "<p><strong>频率</strong>每10分钟一次</p>\n<p><strong>触发</strong>敌人以打击命中你，或你进行反射豁免。</p><hr /><p>危急时刻，你凭反射将臂甲猛地挡到身前。你丢下所有持握物品；如果拥有@UUID[Compendium.sf2e-anachronism.feats.Item.I32QIsNQhioRMmjt]{厚重臂甲}，则改为选择一条手臂，丢下该手臂持有的所有物品。你立刻[[/act take-cover]]，并对触发攻击获得高等掩蔽的效果。</p>",
+      "cnAon": {
+        "slug": "snap-shut",
+        "prerequisite": "祖甲奥沙鲁族传承"
+      }
     },
     "0HIYjYkeq3FcMyBh": {
       "name": "好运加注 Press Your Luck",
@@ -13662,14 +13673,18 @@
     },
     "Qd4qYF4Lzi7dNsU6": {
       "name": "凶厉臂甲 Dire Armplates",
-      "description": "<p>你的臂甲经过大幅强化，布满威吓般竖立的尖锐棘刺。举起臂甲时，你进行[[/act demoralize]]的检定获得+2环境加值。当你以反应对一次近战打击@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}时，会折断一些棘刺，对攻击者造成@Damage[floor(@item.origin.level/3)d8[piercing]]伤害，该攻击者进行基础反射豁免，对抗你的职业DC或法术DC中较高者。大失败时，棘刺嵌入血肉，使该生物额外受到@Damage[floor(@item.origin.level)d4[persistent,bleed]]伤害。12级及此后每三级，穿刺伤害增加1d8，持续穿刺伤害增加1d4。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Bulky Armplates",
-          "text": "厚实臂甲"
+          "text": "厚重臂甲"
         }
-      ]
+      ],
+      "cnAon": {
+        "slug": "dire-armplates",
+        "expectedDescription": "<p>Your armplates have been drastically enhanced with sharp quills that bristle menacingly. While your armplate is raised, you gain a +2 circumstance bonus to checks to [[/act demoralize]]. When you @UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{Shield Block} using your reaction against a melee Strike, you break off some of the quills, dealing @Damage[floor(@item.origin.level/3)d8[piercing]] damage to the attacking creature (basic Reflex save against the higher of your class DC or spell DC). On a critical failure, the creature also takes @Damage[floor(@item.origin.level)d4[persistent,bleed]] damage as the quills embed themselves in its flesh. At 12th level and every three levels thereafter, the piercing damage increases by 1d8, and the persistent piercing damage increases by 1d4.</p>",
+        "description": "<p>你的臂甲经过大幅强化，竖起锋利尖刺，威势骇人。举起臂甲时，你的[[/act demoralize]]检定获得+2环境加值。以反应对近战打击使用@UUID[Compendium.pf2e.feats-srd.Item.jM72TjJ965jocBV8]{盾牌格挡}时，你折断部分尖刺，对攻击生物造成@Damage[floor(@item.origin.level/3)d8[piercing]]伤害（对你的职业DC与法术DC中较高者进行基础反射豁免）。大失败时，尖刺嵌入其血肉，还会使该生物受到@Damage[floor(@item.origin.level/3)d4[persistent,bleed]]伤害。12级及此后每3级，穿刺伤害增加1d8，持续穿刺伤害增加1d4。</p>"
+      }
     },
     "QiAgsGKXOEtuqiML": {
       "name": "绘示未来 Paint the Future",
@@ -14101,15 +14116,18 @@
       "description": "<p>为什么把好运全留给自己？身为活生生的幸运符，把成功分给朋友很重要，尤其在他们需要援手时。你协助时，只要所用技能至少为专家，协助的失败与大失败都改为成功。</p>"
     },
     "auYgbiGDpvqSHWgK": {
-      "name": "惊异变色 Startling Shift",
-      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你让皮肤色素以明亮发光的色调脉动、闪烁，使敌人困惑分心。尝试一次@Check[deception|against:will]检定，与@Template[type:emanation|distance:40]内每个生物的意志DC比较。这些生物随后暂时对惊异变色免疫24小时。</p><hr /><p><strong>大成功</strong>只要该生物能看见你，它就因你而@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{迷魂}（除非按该状态的正常规则终止迷魂），并陷入@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}，持续1轮或与迷魂同样长的时间，以较长者为准。</p>\n<p><strong>成功</strong>该生物因你而迷魂1轮，并目眩1轮。</p>\n<p><strong>失败</strong>该生物陷入目眩，持续1轮。</p>\n<p><strong>大失败</strong>该生物不受影响。</p>",
+      "name": "惊骇变色 Startling Shift",
+      "description": "<p><strong>频率</strong>每10分钟一次</p><hr /><p>你让色素以鲜亮、发光的色调脉动闪烁，迷惑并分散敌人的注意力。进行一次@Check[deception|against:will]检定，与@Template[type:emanation|distance:40]内每个生物的意志DC比较。随后，这些生物对惊骇变色暂时免疫24小时。</p><hr /><p><strong>大成功</strong>只要该生物仍能看见你，就会因你陷入@UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{迷魂}（除非按照该状态的通常规则结束迷魂），而且@UUID[Compendium.pf2e.conditionitems.Item.TkIyaNPgTZFBCCuh]{目眩}1轮，或持续至迷魂结束，以较长者为准。</p>\n<p><strong>成功</strong>该生物因你迷魂1轮，而且目眩1轮。</p>\n<p><strong>失败</strong>该生物目眩1轮。</p>\n<p><strong>大失败</strong>该生物不受影响。</p>",
       "cnPrerequisites": [
         {
           "index": 0,
           "expected": "Subtle Coloration",
-          "text": "隐约体色"
+          "text": "微妙变色"
         }
-      ]
+      ],
+      "cnAon": {
+        "slug": "startling-shift"
+      }
     },
     "bE6Xd0d2319oUpOE": {
       "name": "活体飞弹 Living Missile",

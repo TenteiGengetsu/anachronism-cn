@@ -1,4 +1,4 @@
-// Display strings, plus one explicitly requested Commercial Holy Module correction.
+// Localized display strings and scoped Holy Module and ancestry feat corrections.
 // Compendium data is cloned; existing world Documents are never updated here.
 export function translatePrerequisites({value, translation}) {
     if (!Array.isArray(value) || !Array.isArray(translation) || translation.length === 0) return undefined;
@@ -176,6 +176,36 @@ export function translateHolyCommercial({value, translation, source, contextComp
     return result;
 }
 
+// AoN 1663, 1671, 1669 and 2481. Babele can pass a partial compendium index.
+// Return only corrected fields so the translated description and prerequisites survive.
+export function translateAonFeat({value, translation, source, contextCompendium, field, path}) {
+    if (!translation || field !== "cnAon" || path !== "system") return undefined;
+    if (contextCompendium?.metadata?.id !== "sf2e-anachronism.feats" || source.type !== "feat") return undefined;
+    const module = game.modules.get("sf2e-anachronism");
+    if (!module?.active || module.version !== "2.5.2") return undefined;
+    if (value.slug !== undefined && value.slug !== translation.slug) return undefined;
+
+    switch (source._id) {
+        case "Qd4qYF4Lzi7dNsU6": // Dire Armplates
+            if (value.description?.value !== translation.expectedDescription) return undefined;
+            return {description: {value: translation.description}};
+        case "0GtMSZMfgI6eR122": // Snap Shut
+            if (!sameJson(value.prerequisites?.value, [])) return undefined;
+            return {prerequisites: {value: [{value: translation.prerequisite}]}};
+        case "auYgbiGDpvqSHWgK": { // Startling Shift
+            const patch = {};
+            if (value.level?.value === 13) patch.level = {value: 9};
+            const traits = value.traits?.value;
+            if (traits?.includes("traversal") && !traits.includes("visual")) {
+                patch.traits = {value: traits.map(trait => trait === "traversal" ? "visual" : trait)};
+            }
+            return Object.keys(patch).length ? patch : undefined;
+        }
+        case "wMWu5PgKVYqJlvKG": // Toxic Runoff
+            return value.level?.value === 9 ? {level: {value: 5}} : undefined;
+    }
+}
+
 const MODULE_ID = "sf2e-anachronism-zh-cn";
 const LANGUAGES = ["cn", "cn.foundry_chn", "zh", "zh-CN", "zh-cn", "zh-Hans", "zh-hans"];
 let registrationResult = null;
@@ -198,6 +228,7 @@ export function registerLocalization(babele) {
     babele.registerConverter("sf2eAnachronismCnPages", {translate: translatePages});
     babele.registerConverter("sf2eAnachronismCnHolyCommercial", {translate: translateHolyCommercial});
     babele.registerConverter("sf2eAnachronismCnText", {translate: translateDisplayText});
+    babele.registerConverter("sf2eAnachronismCnAonFeat", {translate: translateAonFeat});
     const languages = new Set(LANGUAGES);
     // Core settings and the resolved UI language may not exist during babele.init.
     for (const lang of [game.i18n?.lang]) {

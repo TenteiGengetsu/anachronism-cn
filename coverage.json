@@ -1,5 +1,5 @@
 {
-  "version": "0.3.14",
+  "version": "0.3.15",
   "sourceVersion": "2.5.2",
   "sourceSha256": "db7d0f219cbf1a825d4752f60be9c298191543981aa6e2dc392ae7f7cf46e4ff",
   "wiki": {
@@ -7,8 +7,9 @@
     "accessed": "2026-12-26",
     "mainPages": 6048,
     "dataPages": 4603,
-    "requests": 237,
-    "citedPages": 228
+    "requests": 0,
+    "citedPages": 4,
+    "snapshot": "Reused the 2026-12-26 SF2 Wiki snapshot from 0.3.14."
   },
   "translationFiles": 30,
   "totals": {
@@ -238,34 +239,56 @@
       "changedObjects": 1
     }
   },
-  "changedStringFields": 663,
+  "changedStringFields": 8,
   "liveFoundryTested": false,
   "incrementalUpdate": {
-    "baseCommit": "0007e74e7dd03026c3f067e726c6a1be94ab9f2d",
-    "sourceBaseline": "2.5.1",
-    "objectsWithChanges": 368,
+    "baseCommit": "cc74683cbce2ecae7c3be5f06058908a43bef22a",
+    "sourceBaseline": "2.5.2",
+    "objectsWithChanges": 4,
     "changedByPack": {
-      "actions": 7,
-      "alien-core-bestiary": 3,
-      "ancestries": 10,
-      "ancestry-features": 12,
-      "backgrounds": 1,
-      "equipment": 29,
-      "feat-effects": 16,
-      "feats": 228,
-      "heritages": 54,
-      "iconics": 1,
-      "journals": 1,
-      "paizo-pregens": 1,
-      "secrets-of-the-swarm-bestiary": 1,
-      "starfinder-society-bestiary": 3,
-      "familiar-abilities": 1
+      "feats": 4
     },
-    "displayFieldsChecked": 26476,
-    "wikiDisplayChanges": 622,
-    "retainedTextWithUpdatedMarkup": 41,
-    "unchangedEnglishAdditions": 4,
-    "caseGuardsUpdated": 7
+    "wikiDisplayChanges": 8,
+    "ruleCorrections": 5,
+    "details": [
+      {
+        "id": "Qd4qYF4Lzi7dNsU6",
+        "feat": "凶厉臂甲 Dire Armplates",
+        "wiki": "https://sf2.huijiwiki.com/wiki/Data:Feats-Dire%20Arrmplates.json?oldid=24788",
+        "aon": "https://2e.aonsrd.com/feats/1663-dire-armplates",
+        "changes": [
+          "floor(@item.origin.level)d4 → floor(@item.origin.level/3)d4 (persistent,bleed)"
+        ]
+      },
+      {
+        "id": "0GtMSZMfgI6eR122",
+        "feat": "骤然合拢 Snap Shut",
+        "wiki": "https://sf2.huijiwiki.com/wiki/Data:Feats-Snap%20Shut.json?oldid=24799",
+        "aon": "https://2e.aonsrd.com/feats/1671-snap-shut",
+        "changes": [
+          "[] → 祖甲奥沙鲁族传承"
+        ]
+      },
+      {
+        "id": "auYgbiGDpvqSHWgK",
+        "feat": "惊骇变色 Startling Shift",
+        "wiki": "https://sf2.huijiwiki.com/wiki/Data:Feats-Startling%20Shift.json?oldid=24742",
+        "aon": "https://2e.aonsrd.com/feats/1669-startling-shift",
+        "changes": [
+          "13 → 9",
+          "traversal → visual"
+        ]
+      },
+      {
+        "id": "wMWu5PgKVYqJlvKG",
+        "feat": "剧毒径流 Toxic Runoff",
+        "wiki": "https://sf2.huijiwiki.com/wiki/Data:Feats-Toxic%20Runoff.json?oldid=25118",
+        "aon": "https://2e.aonsrd.com/feats/2481-toxic-runoff",
+        "changes": [
+          "9 → 5"
+        ]
+      }
+    ]
   },
   "validation": {
     "babeleVersion": "2.9.1",
@@ -284,7 +307,27 @@
       "publicNotes": 292,
       "simulatedDefaultToken": 645
     },
-    "scope": "Foundry globals and missing default token names simulated. No live world session."
+    "scope": "Foundry globals and missing default token names simulated. No live world session.",
+    "aonFeats": {
+      "compendiumDocuments": 4,
+      "partialIndexEntries": 4,
+      "unrelatedFeatsUnchanged": 2195,
+      "notchedEarsUnchanged": true,
+      "levelCases": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ]
+    }
   },
   "searchIndexes": {
     "files": [
